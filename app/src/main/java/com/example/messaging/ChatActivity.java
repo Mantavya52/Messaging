@@ -48,6 +48,7 @@ import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.messaging.ui.DialogFonts;
 import com.example.messaging.adapter.ChatAdapter;
 import com.example.messaging.adapter.ContactAdapter;
 import com.example.messaging.data.ScheduledMessageStore;
@@ -672,7 +673,7 @@ public class ChatActivity extends BaseActivity {
                 getString(R.string.option_share_contact_file),
                 getString(R.string.option_share_contact_text)
         };
-        new AlertDialog.Builder(this)
+        DialogFonts.apply(new AlertDialog.Builder(this)
                 .setTitle(R.string.dialog_share_contact_title)
                 .setItems(options, (dialog, which) -> {
                     String insertion;
@@ -691,7 +692,7 @@ public class ChatActivity extends BaseActivity {
                     appendTextToComposer(insertion);
                 })
                 .setNegativeButton(R.string.action_cancel, null)
-                .show();
+                .show());
     }
 
     private void appendTextToComposer(String insertion) {
@@ -1416,7 +1417,7 @@ public class ChatActivity extends BaseActivity {
     }
 
     private void confirmDeleteMessage(@NonNull MessageItem message, int position) {
-        new AlertDialog.Builder(this)
+        DialogFonts.apply(new AlertDialog.Builder(this)
                 .setTitle(R.string.action_delete)
                 .setMessage(message.getBody())
                 .setPositiveButton(R.string.action_delete, (d, which) -> {
@@ -1425,7 +1426,7 @@ public class ChatActivity extends BaseActivity {
                     adapter.removeAt(position);
                 })
                 .setNegativeButton(R.string.action_cancel, null)
-                .show();
+                .show());
     }
 
     private void handleMessageLinkClick(@NonNull String url, @NonNull MessageItem message) {
@@ -1494,7 +1495,7 @@ public class ChatActivity extends BaseActivity {
                 dialCurrentContact();
                 return true;
             } else if (item.getItemId() == 2) {
-                new AlertDialog.Builder(this)
+                DialogFonts.apply(new AlertDialog.Builder(this)
                         .setTitle(R.string.action_delete)
                         .setMessage("Delete this entire conversation?")
                         .setPositiveButton(R.string.action_delete, (d, which) ->
@@ -1504,7 +1505,7 @@ public class ChatActivity extends BaseActivity {
                                 })
                         )
                         .setNegativeButton(R.string.action_cancel, null)
-                        .show();
+                        .show());
                 return true;
             }
             return false;

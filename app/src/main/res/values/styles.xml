@@ -1,56 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Typography Hierarchy (Poppins font family) -->
+    <!-- Typography Hierarchy (system font: SamsungOne on Samsung, Roboto elsewhere) -->
     <style name="TextAppearance.Messaging.ScreenTitle" parent="TextAppearance.Material3.HeadlineSmall">
-        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:textSize">@dimen/text_size_screen_title</item>
         <item name="android:textColor">@color/color_text_primary</item>
         <item name="android:includeFontPadding">false</item>
     </style>
 
     <style name="TextAppearance.Messaging.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
-        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:textSize">@dimen/text_size_toolbar_title</item>
         <item name="android:textColor">@color/color_text_primary</item>
         <item name="android:includeFontPadding">false</item>
     </style>
 
     <style name="TextAppearance.Messaging.ItemTitle" parent="TextAppearance.Material3.TitleMedium">
-        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:textSize">@dimen/text_size_title</item>
         <item name="android:textColor">@color/color_text_primary</item>
         <item name="android:includeFontPadding">false</item>
     </style>
 
     <style name="TextAppearance.Messaging.Body" parent="TextAppearance.Material3.BodyMedium">
-        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
         <item name="android:textSize">@dimen/text_size_body</item>
         <item name="android:textColor">@color/color_text_primary</item>
         <item name="android:lineSpacingExtra">3dp</item>
     </style>
 
     <style name="TextAppearance.Messaging.Preview" parent="TextAppearance.Material3.BodySmall">
-        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
         <item name="android:textSize">@dimen/text_size_preview</item>
         <item name="android:textColor">@color/color_text_secondary</item>
         <item name="android:lineSpacingExtra">3dp</item>
     </style>
 
     <style name="TextAppearance.Messaging.Timestamp" parent="TextAppearance.Material3.LabelSmall">
-        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:fontFamily">sans-serif</item>
         <item name="android:textSize">@dimen/text_size_caption</item>
         <item name="android:textColor">@color/color_text_secondary</item>
     </style>
 
     <style name="TextAppearance.Messaging.Badge" parent="TextAppearance.Material3.LabelSmall">
-        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:textSize">@dimen/text_size_badge</item>
         <item name="android:textColor">@color/color_on_primary</item>
         <item name="android:includeFontPadding">false</item>
     </style>
 
     <style name="TextAppearance.Messaging.AvatarInitial" parent="TextAppearance.Material3.TitleLarge">
-        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="android:fontFamily">sans-serif</item>
         <item name="android:textStyle">bold</item>
         <item name="android:textSize">@dimen/text_size_avatar_letter</item>
         <item name="android:textColor">@color/color_text_avatar_initial</item>
@@ -63,7 +67,8 @@
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
         <item name="android:textAllCaps">false</item>
-        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:textSize">@dimen/text_size_button</item>
         <item name="android:textColor">@color/color_on_primary</item>
         <item name="backgroundTint">@color/color_primary</item>
@@ -76,7 +81,7 @@
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
         <item name="android:textAllCaps">false</item>
-        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
         <item name="android:textSize">@dimen/text_size_chip</item>
         <item name="android:textColor">@color/color_primary</item>
         <item name="strokeColor">@color/color_primary</item>
@@ -122,7 +127,8 @@
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">@dimen/popup_menu_item_height</item>
         <item name="android:background">?attr/selectableItemBackground</item>
-        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:gravity">center_vertical</item>
         <item name="android:paddingStart">@dimen/spacing_lg</item>
         <item name="android:paddingEnd">@dimen/spacing_lg</item>
@@ -130,10 +136,17 @@
         <item name="android:textSize">@dimen/text_size_body</item>
     </style>
 
+    <!-- Bold text for system popup menus and dialog list items -->
+    <style name="TextAppearance.Messaging.PopupItem" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
     <!-- Dialog text button -->
     <style name="Widget.Messaging.DialogButton" parent="">
         <item name="android:background">?attr/selectableItemBackground</item>
-        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:gravity">center</item>
         <item name="android:textColor">@color/color_text_primary</item>
         <item name="android:textSize">@dimen/text_size_button</item>
@@ -147,7 +160,7 @@
         <item name="android:background">?attr/selectableItemBackground</item>
         <item name="android:drawablePadding">@dimen/spacing_xs</item>
         <item name="android:drawableTint">@color/color_icon_tint</item>
-        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
         <item name="android:gravity">center</item>
         <item name="android:textColor">@color/color_text_primary</item>
         <item name="android:textSize">@dimen/text_size_caption</item>

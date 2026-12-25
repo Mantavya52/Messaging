@@ -50,7 +50,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:background="@android:color/transparent"
-                android:fontFamily="@font/poppins"
+                android:fontFamily="sans-serif-medium"
                 android:hint="@string/hint_type_name_or_number"
                 android:imeOptions="actionSearch"
                 android:importantForAutofill="no"

@@ -30,7 +30,7 @@
         android:layout_marginStart="@dimen/spacing_lg"
         android:layout_marginEnd="@dimen/spacing_md"
         android:ellipsize="end"
-        android:fontFamily="@font/poppins"
+        android:fontFamily="sans-serif-medium"
         android:gravity="start|center_vertical"
         android:includeFontPadding="false"
         android:maxLines="1"

@@ -17,8 +17,13 @@
         <item name="android:navigationBarColor">@color/transparent</item>
         <item name="android:windowLightStatusBar">false</item>
         <item name="android:windowLightNavigationBar">false</item>
-        <item name="android:fontFamily">@font/poppins</item>
-        <item name="fontFamily">@font/poppins</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/TextAppearance.Messaging.PopupItem</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/TextAppearance.Messaging.PopupItem</item>
+        <item name="textAppearanceLargePopupMenu">@style/TextAppearance.Messaging.PopupItem</item>
+        <item name="textAppearanceSmallPopupMenu">@style/TextAppearance.Messaging.PopupItem</item>
+        <item name="textAppearanceListItemSmall">@style/TextAppearance.Messaging.PopupItem</item>
         <item name="android:fitsSystemWindows">true</item>
     </style>
 </resources>

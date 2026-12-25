@@ -3,15 +3,15 @@ package com.example.messaging.adapter;
 import android.graphics.Typeface;
 import android.text.SpannableStringBuilder;
 import android.text.Spanned;
+import android.text.TextPaint;
 import android.text.style.ForegroundColorSpan;
-import android.text.style.StyleSpan;
+import android.text.style.MetricAffectingSpan;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
 import androidx.annotation.NonNull;
 import androidx.core.content.ContextCompat;
-import androidx.core.content.res.ResourcesCompat;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.messaging.R;
@@ -230,8 +230,8 @@ public class ConversationAdapter extends RecyclerView.Adapter<ConversationAdapte
             int secondaryTextColor = ContextCompat.getColor(ctx, R.color.color_text_secondary);
             int primaryColor = ContextCompat.getColor(ctx, R.color.color_primary);
             int errorColor = ContextCompat.getColor(ctx, R.color.color_error);
-            Typeface regularFont = ResourcesCompat.getFont(ctx, R.font.poppins_regular);
-            Typeface semiboldFont = ResourcesCompat.getFont(ctx, R.font.poppins_semibold);
+            Typeface regularFont = Typeface.create("sans-serif-medium", Typeface.NORMAL);
+            Typeface mediumFont = Typeface.create("sans-serif", Typeface.BOLD);
 
             if (item.getStatus() == ConversationItem.Status.DRAFT) {
                 String prefix = ctx.getString(R.string.label_draft_prefix);
@@ -242,12 +242,14 @@ public class ConversationAdapter extends RecyclerView.Adapter<ConversationAdapte
                         prefix.length(),
                         Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
                 );
-                ssb.setSpan(
-                        new StyleSpan(Typeface.BOLD),
-                        0,
-                        prefix.length(),
-                        Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
-                );
+                if (mediumFont != null) {
+                    ssb.setSpan(
+                            new CustomTypefaceSpan(mediumFont),
+                            0,
+                            prefix.length(),
+                            Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+                    );
+                }
                 ssb.setSpan(
                         new ForegroundColorSpan(secondaryTextColor),
                         prefix.length(),
@@ -265,6 +267,14 @@ public class ConversationAdapter extends RecyclerView.Adapter<ConversationAdapte
                         prefix.length(),
                         Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
                 );
+                if (mediumFont != null) {
+                    ssb.setSpan(
+                            new CustomTypefaceSpan(mediumFont),
+                            0,
+                            prefix.length(),
+                            Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+                    );
+                }
                 ssb.setSpan(
                         new ForegroundColorSpan(primaryTextColor),
                         prefix.length(),
@@ -277,7 +287,7 @@ public class ConversationAdapter extends RecyclerView.Adapter<ConversationAdapte
                 boolean isUnread = item.getUnreadCount() > 0;
                 binding.tvPreview.setText(item.getPreviewText());
                 binding.tvPreview.setTextColor(isUnread ? primaryTextColor : secondaryTextColor);
-                binding.tvPreview.setTypeface(isUnread ? semiboldFont : regularFont);
+                binding.tvPreview.setTypeface(regularFont);
             }
 
             // Status icons & unread badge
@@ -300,6 +310,24 @@ public class ConversationAdapter extends RecyclerView.Adapter<ConversationAdapte
             } else {
                 binding.btnCopyOtp.setVisibility(View.GONE);
             }
+        }
+    }
+
+    private static final class CustomTypefaceSpan extends MetricAffectingSpan {
+        private final Typeface typeface;
+
+        CustomTypefaceSpan(@NonNull Typeface typeface) {
+            this.typeface = typeface;
+        }
+
+        @Override
+        public void updateMeasureState(@NonNull TextPaint textPaint) {
+            textPaint.setTypeface(typeface);
+        }
+
+        @Override
+        public void updateDrawState(@NonNull TextPaint textPaint) {
+            textPaint.setTypeface(typeface);
         }
     }
 }

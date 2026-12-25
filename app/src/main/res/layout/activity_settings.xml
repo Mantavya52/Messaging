@@ -70,7 +70,8 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/poppins_medium"
+                android:fontFamily="sans-serif"
+                android:textStyle="bold"
                 android:paddingStart="@dimen/screen_padding_horizontal"
                 android:paddingTop="@dimen/spacing_md"
                 android:paddingEnd="@dimen/screen_padding_horizontal"
@@ -207,7 +208,8 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/poppins_medium"
+                android:fontFamily="sans-serif"
+                android:textStyle="bold"
                 android:paddingStart="@dimen/screen_padding_horizontal"
                 android:paddingTop="@dimen/spacing_md"
                 android:paddingEnd="@dimen/screen_padding_horizontal"
@@ -373,7 +375,8 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:fontFamily="@font/poppins_medium"
+                android:fontFamily="sans-serif"
+                android:textStyle="bold"
                 android:paddingStart="@dimen/screen_padding_horizontal"
                 android:paddingTop="@dimen/spacing_md"
                 android:paddingEnd="@dimen/screen_padding_horizontal"

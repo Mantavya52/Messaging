@@ -100,7 +100,6 @@
                 android:gravity="center"
                 android:textColor="@color/color_text_primary"
                 android:textSize="22sp"
-                android:textStyle="bold"
                 tools:text="Courtney Henry" />
 
             <!-- 4 Quick Action Buttons -->
