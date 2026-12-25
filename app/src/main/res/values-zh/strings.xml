@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">请给我发信息。</string>
     <string name="after_call_channel_name">通话后信息</string>
     <string name="after_call_channel_desc">通话结束后显示详情与快捷操作</string>
-    <string name="after_call_permission_title">允许访问电话和通话记录</string>
-    <string name="after_call_permission_message">请授予电话、通话记录和通知权限以显示通话后界面。</string>
+    <string name="after_call_permission_title">允许访问电话</string>
+    <string name="after_call_permission_message">请授予电话和通知权限以显示通话后界面。</string>
     <string name="after_call_permission_allow">允许</string>
     <string name="after_call_permission_required_msg">未授予必要权限，无法启用通话后功能。</string>
     <string name="after_call_overlay_title">显示在其他应用上层</string>

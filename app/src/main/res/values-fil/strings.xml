@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Mag-message ka na lang sa akin.</string>
     <string name="after_call_channel_name">Impormasyon pagkatapos ng tawag</string>
     <string name="after_call_channel_desc">Nagpapakita ng mga detalye pagkatapos ng tawag</string>
-    <string name="after_call_permission_title">Payagan ang telepono at call log</string>
-    <string name="after_call_permission_message">Magbigay ng pahintulot sa Telepono, Call log, at Notification.</string>
+    <string name="after_call_permission_title">Payagan ang telepono</string>
+    <string name="after_call_permission_message">Magbigay ng pahintulot sa Telepono at Notification.</string>
     <string name="after_call_permission_allow">Payagan</string>
     <string name="after_call_permission_required_msg">Hindi ibinigay ang kinakailangang pahintulot.</string>
     <string name="after_call_overlay_title">Ipakita sa ibabaw ng ibang app</string>

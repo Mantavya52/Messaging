@@ -1,16 +1,25 @@
 package com.example.messaging;
 
+import android.content.ActivityNotFoundException;
+import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.net.Uri;
 import android.os.Bundle;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
+import androidx.core.content.FileProvider;
 
 import com.example.messaging.databinding.ActivitySettingsBinding;
 import com.example.messaging.helper.AppPreferences;
 import com.google.android.material.snackbar.Snackbar;
 
+import java.io.File;
+import java.io.FileOutputStream;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -107,9 +116,41 @@ public class SettingsActivity extends BaseActivity {
                 startActivity(new Intent(this, SwipeActionsActivity.class))
         );
 
-        binding.rowRateUs.setOnClickListener(v -> showComingSoon(R.string.settings_rate_us));
-        binding.rowShare.setOnClickListener(v -> showComingSoon(R.string.settings_share_with_friends));
-        binding.rowPrivacyPolicy.setOnClickListener(v -> showComingSoon(R.string.settings_privacy_policy));
+        binding.rowRateUs.setOnClickListener(v -> gotoStore(this));
+        binding.rowShare.setOnClickListener(v -> shareApp());
+        binding.rowPrivacyPolicy.setOnClickListener(v -> Toast.makeText(
+                this, "Privacy Policy", Toast.LENGTH_SHORT).show());
+    }
+
+    private void shareApp() {
+        Bitmap bm = BitmapFactory.decodeResource(getResources(), R.drawable.banner);
+        File f = new File(getExternalCacheDir(), "image.png");
+        try (FileOutputStream outStream = new FileOutputStream(f)) {
+            bm.compress(Bitmap.CompressFormat.PNG, 100, outStream);
+            outStream.flush();
+        } catch (Exception e) {
+            e.printStackTrace();
+            return;
+        }
+        Uri uri = FileProvider.getUriForFile(this, getPackageName() + ".provider", f);
+        Intent shareIntent = new Intent(Intent.ACTION_SEND);
+        shareIntent.setType("image/*");
+        shareIntent.putExtra(Intent.EXTRA_TEXT,
+                "https://play.google.com/store/apps/details?id=" + getPackageName());
+        shareIntent.putExtra(Intent.EXTRA_STREAM, uri);
+        shareIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+        startActivity(Intent.createChooser(shareIntent, "Share Image using"));
+    }
+
+    public static void gotoStore(Context context) {
+        Uri uri = Uri.parse("market://details?id=" + context.getPackageName());
+        Intent myAppLinkToMarket = new Intent(Intent.ACTION_VIEW, uri);
+        try {
+            myAppLinkToMarket.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            context.startActivity(myAppLinkToMarket);
+        } catch (ActivityNotFoundException e) {
+            Toast.makeText(context, "Please Check Internet Connection", Toast.LENGTH_LONG).show();
+        }
     }
 
     private void updateSummaryLabels() {

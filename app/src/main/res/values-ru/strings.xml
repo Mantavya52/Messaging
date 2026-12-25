@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Пожалуйста, напишите мне сообщение.</string>
     <string name="after_call_channel_name">Информация после звонка</string>
     <string name="after_call_channel_desc">Показывает детали и быстрые действия после звонка</string>
-    <string name="after_call_permission_title">Доступ к телефону и журналу вызовов</string>
-    <string name="after_call_permission_message">Для отображения экрана после звонка предоставьте разрешения Телефон, Журнал вызовов и Уведомления.</string>
+    <string name="after_call_permission_title">Доступ к телефону</string>
+    <string name="after_call_permission_message">Для отображения экрана после звонка предоставьте разрешения Телефон и Уведомления.</string>
     <string name="after_call_permission_allow">Разрешить</string>
     <string name="after_call_permission_required_msg">Разрешения не предоставлены. Функция после звонка не включена.</string>
     <string name="after_call_overlay_title">Поверх других приложений</string>

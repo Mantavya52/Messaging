@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Proszę wyślij mi wiadomość.</string>
     <string name="after_call_channel_name">Informacje po połączeniu</string>
     <string name="after_call_channel_desc">Pokazuje szczegóły i szybkie akcje po połączeniu</string>
-    <string name="after_call_permission_title">Dostęp do telefonu i historii</string>
-    <string name="after_call_permission_message">Przyznaj uprawnienia Telefon, Historia połączeń i Powiadomienia, aby wyświetlać ekran po połączeniu.</string>
+    <string name="after_call_permission_title">Dostęp do telefonu</string>
+    <string name="after_call_permission_message">Przyznaj uprawnienia Telefon i Powiadomienia, aby wyświetlać ekran po połączeniu.</string>
     <string name="after_call_permission_allow">Zezwól</string>
     <string name="after_call_permission_required_msg">Nie przyznano wymaganych uprawnień.</string>
     <string name="after_call_overlay_title">Wyświetlanie nad innymi aplikacjami</string>

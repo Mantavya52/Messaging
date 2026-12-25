@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">กรุณาส่งข้อความมานะครับ/คะ</string>
     <string name="after_call_channel_name">ข้อมูลหลังการโทร</string>
     <string name="after_call_channel_desc">แสดงรายละเอียดและการดำเนินการด่วนหลังวางสาย</string>
-    <string name="after_call_permission_title">อนุญาตโทรศัพท์และประวัติการโทร</string>
-    <string name="after_call_permission_message">อนุญาตสิทธิ์โทรศัพท์ ประวัติการโทร และการแจ้งเตือน</string>
+    <string name="after_call_permission_title">อนุญาตโทรศัพท์</string>
+    <string name="after_call_permission_message">อนุญาตสิทธิ์โทรศัพท์และการแจ้งเตือน</string>
     <string name="after_call_permission_allow">อนุญาต</string>
     <string name="after_call_permission_required_msg">ไม่ได้รับสิทธิ์ที่จำเป็น</string>
     <string name="after_call_overlay_title">แสดงทับแอปอื่น</string>

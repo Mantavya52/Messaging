@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Lütfen bana mesaj gönderin.</string>
     <string name="after_call_channel_name">Arama sonrası bilgileri</string>
     <string name="after_call_channel_desc">Arama bittikten sonra ayrıntıları ve hızlı eylemleri gösterir</string>
-    <string name="after_call_permission_title">Telefon ve arama kaydı erişimi</string>
-    <string name="after_call_permission_message">Arama sonrası ekranı için Telefon, Arama kaydı ve Bildirim izinlerini verin.</string>
+    <string name="after_call_permission_title">Telefon erişimi</string>
+    <string name="after_call_permission_message">Arama sonrası ekranı için Telefon ve Bildirim izinlerini verin.</string>
     <string name="after_call_permission_allow">İzin ver</string>
     <string name="after_call_permission_required_msg">Gerekli izinler verilmedi.</string>
     <string name="after_call_overlay_title">Diğer uygulamaların üzerinde göster</string>

@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">メッセージを送ってください。</string>
     <string name="after_call_channel_name">通話後情報</string>
     <string name="after_call_channel_desc">通話終了後に詳細とクイック操作を表示</string>
-    <string name="after_call_permission_title">電話と通話履歴へのアクセス</string>
-    <string name="after_call_permission_message">通話後画面を表示するために、電話、通話履歴、通知の権限を許可してください。</string>
+    <string name="after_call_permission_title">電話へのアクセス</string>
+    <string name="after_call_permission_message">通話後画面を表示するために、電話と通知の権限を許可してください。</string>
     <string name="after_call_permission_allow">許可</string>
     <string name="after_call_permission_required_msg">必要な権限が許可されませんでした。</string>
     <string name="after_call_overlay_title">他のアプリの上に重ねて表示</string>

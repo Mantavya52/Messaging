@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Stuur asseblief \'n boodskap.</string>
     <string name="after_call_channel_name">Na-oproep inligting</string>
     <string name="after_call_channel_desc">Wys oproepbesonderhede en vinnige aksies</string>
-    <string name="after_call_permission_title">Foon- en oproeplogtoegang</string>
-    <string name="after_call_permission_message">Gee Foon, Oproeplog en Kennisgewing toestemmings.</string>
+    <string name="after_call_permission_title">Foontoegang</string>
+    <string name="after_call_permission_message">Gee Foon en Kennisgewing toestemmings.</string>
     <string name="after_call_permission_allow">Laat toe</string>
     <string name="after_call_permission_required_msg">Vereiste toestemmings is nie gegee nie.</string>
     <string name="after_call_overlay_title">Wys oor ander apps</string>

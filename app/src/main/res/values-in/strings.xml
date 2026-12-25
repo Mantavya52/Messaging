@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Tolong kirimkan saya pesan.</string>
     <string name="after_call_channel_name">Info setelah panggilan</string>
     <string name="after_call_channel_desc">Menampilkan detail dan tindakan cepat setelah panggilan</string>
-    <string name="after_call_permission_title">Izinkan akses telepon &amp; log panggilan</string>
-    <string name="after_call_permission_message">Untuk menampilkan layar setelah panggilan, berikan izin Telepon, Log panggilan, dan Notifikasi.</string>
+    <string name="after_call_permission_title">Izinkan akses telepon</string>
+    <string name="after_call_permission_message">Untuk menampilkan layar setelah panggilan, berikan izin Telepon dan Notifikasi.</string>
     <string name="after_call_permission_allow">Izinkan</string>
     <string name="after_call_permission_required_msg">Izin yang diperlukan tidak diberikan.</string>
     <string name="after_call_overlay_title">Tampilkan di atas aplikasi lain</string>

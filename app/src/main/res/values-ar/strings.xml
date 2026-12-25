@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">يرجى إرسال رسالة لي.</string>
     <string name="after_call_channel_name">معلومات ما بعد المكالمة</string>
     <string name="after_call_channel_desc">يعرض تفاصيل المكالمة وإجراءات سريعة بعد انتهائها</string>
-    <string name="after_call_permission_title">السماح بالوصول إلى الهاتف وسجل المكالمات</string>
-    <string name="after_call_permission_message">امنح أذونات الهاتف وسجل المكالمات والإشعارات لعرض شاشة ما بعد المكالمة.</string>
+    <string name="after_call_permission_title">السماح بالوصول إلى الهاتف</string>
+    <string name="after_call_permission_message">امنح أذونات الهاتف والإشعارات لعرض شاشة ما بعد المكالمة.</string>
     <string name="after_call_permission_allow">سماح</string>
     <string name="after_call_permission_required_msg">لم يتم منح الأذونات المطلوبة.</string>
     <string name="after_call_overlay_title">الظهور فوق التطبيقات الأخرى</string>

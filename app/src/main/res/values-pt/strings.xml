@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Por favor, envie uma mensagem.</string>
     <string name="after_call_channel_name">Informações pós-chamada</string>
     <string name="after_call_channel_desc">Mostra detalhes e ações rápidas após a chamada</string>
-    <string name="after_call_permission_title">Permitir telefone e registro</string>
-    <string name="after_call_permission_message">Conceda as permissões de Telefone, Registro e Notificações para exibir a tela pós-chamada.</string>
+    <string name="after_call_permission_title">Permitir telefone</string>
+    <string name="after_call_permission_message">Conceda as permissões de Telefone e Notificações para exibir a tela pós-chamada.</string>
     <string name="after_call_permission_allow">Permitir</string>
     <string name="after_call_permission_required_msg">Permissões necessárias não concedidas.</string>
     <string name="after_call_overlay_title">Sobrepor a outros apps</string>

@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">অনুগ্রহ করে একটি বার্তা পাঠান।</string>
     <string name="after_call_channel_name">কল পরবর্তী তথ্য</string>
     <string name="after_call_channel_desc">কল শেষে বিবরণ ও দ্রুত অ্যাকশন দেখায়</string>
-    <string name="after_call_permission_title">ফোন ও কল লগ অনুমতি</string>
-    <string name="after_call_permission_message">ফোন, কল লগ এবং বিজ্ঞপ্তি অনুমতি দিন।</string>
+    <string name="after_call_permission_title">ফোন অনুমতি</string>
+    <string name="after_call_permission_message">ফোন এবং বিজ্ঞপ্তি অনুমতি দিন।</string>
     <string name="after_call_permission_allow">অনুমতি দিন</string>
     <string name="after_call_permission_required_msg">প্রয়োজনীয় অনুমতি দেওয়া হয়নি।</string>
     <string name="after_call_overlay_title">অন্য অ্যাপের উপরে প্রদর্শন</string>

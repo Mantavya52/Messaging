@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Vui lòng gửi tin nhắn cho tôi.</string>
     <string name="after_call_channel_name">Thông tin sau cuộc gọi</string>
     <string name="after_call_channel_desc">Hiển thị chi tiết và thao tác nhanh sau cuộc gọi</string>
-    <string name="after_call_permission_title">Cấp quyền điện thoại &amp; nhật ký</string>
-    <string name="after_call_permission_message">Cấp quyền Điện thoại, Nhật ký cuộc gọi và Thông báo để hiển thị màn hình sau cuộc gọi.</string>
+    <string name="after_call_permission_title">Cấp quyền điện thoại</string>
+    <string name="after_call_permission_message">Cấp quyền Điện thoại và Thông báo để hiển thị màn hình sau cuộc gọi.</string>
     <string name="after_call_permission_allow">Cho phép</string>
     <string name="after_call_permission_required_msg">Chưa cấp quyền cần thiết.</string>
     <string name="after_call_overlay_title">Hiển thị trên ứng dụng khác</string>

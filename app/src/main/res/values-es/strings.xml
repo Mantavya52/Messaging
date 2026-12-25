@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Por favor, envíame un mensaje.</string>
     <string name="after_call_channel_name">Información tras llamada</string>
     <string name="after_call_channel_desc">Muestra detalles de llamada y acciones rápidas al terminar</string>
-    <string name="after_call_permission_title">Permitir acceso a teléfono y registro</string>
-    <string name="after_call_permission_message">Para detectar llamadas perdidas, sin respuesta y completadas, concede los permisos de Teléfono, Registro de llamadas y Notificaciones.</string>
+    <string name="after_call_permission_title">Permitir acceso al teléfono</string>
+    <string name="after_call_permission_message">Para detectar llamadas perdidas, sin respuesta y completadas, concede los permisos de Teléfono y Notificaciones.</string>
     <string name="after_call_permission_allow">Permitir</string>
     <string name="after_call_permission_required_msg">No se concedieron los permisos requeridos. No se pudo activar la función tras llamada.</string>
     <string name="after_call_overlay_title">Mostrar sobre otras apps</string>

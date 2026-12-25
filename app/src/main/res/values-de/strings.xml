@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Bitte schreib mir eine Nachricht.</string>
     <string name="after_call_channel_name">Nach-Anruf-Informationen</string>
     <string name="after_call_channel_desc">Zeigt Anrufdetails und Schnellaktionen nach dem Anruf</string>
-    <string name="after_call_permission_title">Telefon- &amp; Anruflisten-Zugriff erlauben</string>
-    <string name="after_call_permission_message">Um verpasste, unbeantwortete und beendete Anrufe zu erkennen, erlaube Telefon, Anrufliste und Benachrichtigungen.</string>
+    <string name="after_call_permission_title">Telefonzugriff erlauben</string>
+    <string name="after_call_permission_message">Um verpasste, unbeantwortete und beendete Anrufe zu erkennen, erlaube Telefon und Benachrichtigungen.</string>
     <string name="after_call_permission_allow">Erlauben</string>
     <string name="after_call_permission_required_msg">Erforderliche Berechtigungen nicht erteilt. Nach-Anruf-Funktion nicht aktiviert.</string>
     <string name="after_call_overlay_title">Über anderen Apps einblenden</string>

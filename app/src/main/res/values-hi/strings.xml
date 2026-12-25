@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">कृपया मुझे एक संदेश भेजें।</string>
     <string name="after_call_channel_name">कॉल के बाद की जानकारी</string>
     <string name="after_call_channel_desc">कॉल समाप्त होने पर कॉल विवरण और त्वरित क्रियाएं दिखाता है</string>
-    <string name="after_call_permission_title">फ़ोन और कॉल लॉग एक्सेस की अनुमति दें</string>
-    <string name="after_call_permission_message">मिस्ड, अनुत्तरित और पूर्ण कॉलों का पता लगाने और आफ्टर-कॉल स्क्रीन दिखाने के लिए कृपया फ़ोन, कॉल लॉग और सूचना अनुमति दें।</string>
+    <string name="after_call_permission_title">फ़ोन एक्सेस की अनुमति दें</string>
+    <string name="after_call_permission_message">मिस्ड, अनुत्तरित और पूर्ण कॉलों का पता लगाने और आफ्टर-कॉल स्क्रीन दिखाने के लिए कृपया फ़ोन और सूचना अनुमति दें।</string>
     <string name="after_call_permission_allow">अनुमति दें</string>
     <string name="after_call_permission_required_msg">आवश्यक अनुमतियां नहीं दी गईं। आफ्टर-कॉल सुविधा सक्षम नहीं की जा सकी।</string>
     <string name="after_call_overlay_title">अन्य ऐप्स के ऊपर दिखाएं</string>

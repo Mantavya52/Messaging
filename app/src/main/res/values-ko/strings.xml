@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">메시지로 남겨주세요.</string>
     <string name="after_call_channel_name">통화 후 정보</string>
     <string name="after_call_channel_desc">통화 종료 후 세부 정보 및 빠른 작업 표시</string>
-    <string name="after_call_permission_title">전화 및 통화 기록 권한</string>
-    <string name="after_call_permission_message">통화 후 화면을 표시하려면 전화, 통화 기록, 알림 권한을 허용하세요.</string>
+    <string name="after_call_permission_title">전화 권한</string>
+    <string name="after_call_permission_message">통화 후 화면을 표시하려면 전화 및 알림 권한을 허용하세요.</string>
     <string name="after_call_permission_allow">허용</string>
     <string name="after_call_permission_required_msg">필수 권한이 거부되었습니다.</string>
     <string name="after_call_overlay_title">다른 앱 위에 표시</string>

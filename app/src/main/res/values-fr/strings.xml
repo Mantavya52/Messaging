@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Veuillez m\'envoyer un message.</string>
     <string name="after_call_channel_name">Informations après appel</string>
     <string name="after_call_channel_desc">Affiche les détails et actions rapides après un appel</string>
-    <string name="after_call_permission_title">Autoriser l\'accès téléphone et journal</string>
-    <string name="after_call_permission_message">Pour détecter les appels manqués, sans réponse et terminés, accordez les autorisations Téléphone, Journal d\'appels et Notifications.</string>
+    <string name="after_call_permission_title">Autoriser l\'accès au téléphone</string>
+    <string name="after_call_permission_message">Pour détecter les appels manqués, sans réponse et terminés, accordez les autorisations Téléphone et Notifications.</string>
     <string name="after_call_permission_allow">Autoriser</string>
     <string name="after_call_permission_required_msg">Autorisations requises refusées. Fonction après appel désactivée.</string>
     <string name="after_call_overlay_title">Afficher par-dessus d\'autres apps</string>

@@ -241,8 +241,8 @@
     <string name="after_call_quick_reply_3">Please send me a message.</string>
     <string name="after_call_channel_name">After call information</string>
     <string name="after_call_channel_desc">Shows call details and quick actions when a call ends</string>
-    <string name="after_call_permission_title">Allow phone &amp; call log access</string>
-    <string name="after_call_permission_message">To detect missed, unanswered, and completed calls and display the after-call screen, please grant Phone, Call log, and Notification permissions.</string>
+    <string name="after_call_permission_title">Allow phone access</string>
+    <string name="after_call_permission_message">To detect missed, unanswered, and completed calls and display the after-call screen, please grant Phone and Notification permissions.</string>
     <string name="after_call_permission_allow">Allow</string>
     <string name="after_call_permission_required_msg">Required permissions were not granted. After-call feature could not be enabled.</string>
     <string name="after_call_overlay_title">Display over other apps</string>
