@@ -53,6 +53,7 @@
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:fillViewport="true"
+        android:scrollbars="none"
         android:overScrollMode="ifContentScrolls"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -62,9 +63,8 @@
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:paddingStart="@dimen/screen_padding_horizontal"
+            android:paddingHorizontal="@dimen/screen_padding_horizontal"
             android:paddingTop="@dimen/spacing_xl"
-            android:paddingEnd="@dimen/screen_padding_horizontal"
             android:paddingBottom="40dp">
 
             <!-- Placeholder illustration: replace with img_backup_restore.png exported from Figma -->

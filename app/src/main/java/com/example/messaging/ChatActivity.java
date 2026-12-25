@@ -25,7 +25,6 @@ import android.text.Editable;
 import android.text.InputType;
 import android.text.TextUtils;
 import android.text.TextWatcher;
-import android.view.Gravity;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -43,12 +42,12 @@ import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AlertDialog;
-import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.messaging.ui.DialogFonts;
+import com.example.messaging.ui.MessageShareHelper;
 import com.example.messaging.adapter.ChatAdapter;
 import com.example.messaging.adapter.ContactAdapter;
 import com.example.messaging.data.ScheduledMessageStore;
@@ -947,32 +946,16 @@ public class ChatActivity extends BaseActivity {
         }
     }
 
-    private String buildSelectedText(@NonNull List<MessageItem> selected) {
-        StringBuilder sb = new StringBuilder();
-        for (int i = 0; i < selected.size(); i++) {
-            if (i > 0) {
-                sb.append('\n');
-            }
-            sb.append(selected.get(i).getBody());
-        }
-        return sb.toString();
-    }
-
     private void shareSelectedMessages(@NonNull List<MessageItem> selected) {
-        String text = buildSelectedText(selected);
+        String text = MessageShareHelper.buildSelectedText(selected);
         adapter.clearSelection();
-        Intent shareIntent = new Intent(Intent.ACTION_SEND);
-        shareIntent.setType("text/plain");
-        shareIntent.putExtra(Intent.EXTRA_TEXT, text);
-        startActivity(Intent.createChooser(shareIntent, getString(R.string.menu_share)));
+        MessageShareHelper.share(this, text);
     }
 
     private void forwardSelectedMessages(@NonNull List<MessageItem> selected) {
-        String text = buildSelectedText(selected);
+        String text = MessageShareHelper.buildSelectedText(selected);
         adapter.clearSelection();
-        Intent forwardIntent = new Intent(this, ChatActivity.class);
-        forwardIntent.putExtra(EXTRA_DRAFT_TEXT, text);
-        startActivity(forwardIntent);
+        MessageShareHelper.forward(this, text);
     }
 
     private void updateSelectionUi(int selectedCount) {

@@ -13,7 +13,6 @@
     <string name="action_delete">Usuń</string>
     <string name="action_archive">Archiwizuj</string>
     <string name="action_unarchive">Cofnij archiwizację</string>
-    <string name="action_share">Udostępnij</string>
     <string name="action_block">Zablokuj</string>
     <string name="action_unblock">Odblokuj</string>
     <string name="action_call">Zadzwoń</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Wiadomości</string>
     <string name="title_select_language">Wybierz język</string>
     <string name="tap_to_continue">Dotknij, aby kontynuować</string>
-    <string name="title_set_default_sms">Ustaw jako domyślną aplikację SMS</string>
     <string name="title_archived">Zarchiwizowane</string>
     <string name="title_starred">Oznaczone gwiazdką</string>
     <string name="title_blocked">Zablokowane</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Aby wysyłać i odbierać wiadomości, ustaw jako domyślną aplikację SMS.</string>
     <string name="action_set_default_sms">Ustaw domyślną</string>
 
-    <string name="title_permission_overlay">Wyświetlanie nad innymi aplikacjami</string>
     <string name="desc_permission_overlay">Zezwól na wyświetlanie nad innymi aplikacjami, aby ekran po połączeniu otwierał się automatycznie.</string>
-    <string name="action_allow_overlay">Zezwól</string>
 
     <string name="title_permission_after_call">Wyświetlaj informacje\npo połączeniu</string>
     <string name="label_show_notification">Pokaż powiadomienia</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Wyłącz wyciszenie</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Tak</string>
-    <string name="dialog_no">Nie</string>
     <string name="dialog_archive_title">Zarchiwizować rozmowę?</string>
     <string name="dialog_archive_message">Czy na pewno chcesz zarchiwizować tę rozmowę?</string>
     <string name="dialog_unarchive_title">Cofnąć archiwizację?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Przyznaj uprawnienia Telefon i Powiadomienia, aby wyświetlać ekran po połączeniu.</string>
     <string name="after_call_permission_allow">Zezwól</string>
     <string name="after_call_permission_required_msg">Nie przyznano wymaganych uprawnień.</string>
-    <string name="after_call_overlay_title">Wyświetlanie nad innymi aplikacjami</string>
-    <string name="after_call_overlay_message">Zezwól na wyświetlanie nad innymi aplikacjami, aby ekran otwierał się automatycznie.</string>
-    <string name="after_call_overlay_later">Później</string>
-    <string name="after_call_overlay_open_settings">Otwórz ustawienia</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Przesuń w prawo</string>

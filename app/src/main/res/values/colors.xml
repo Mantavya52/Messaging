@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Base Palette -->
-    <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="transparent">#00000000</color>
 
     <!-- Brand & Accent (Exact Figma Tokens) -->
     <color name="color_primary">#FF007BFF</color>
-    <color name="color_primary_dark">#FF0062CC</color>
-    <color name="color_primary_soft">#FFD3E0F3</color>
     <color name="color_secondary_blue">#FF2075FD</color>
     <color name="color_on_primary">#FFFFFFFF</color>
 
@@ -16,7 +13,6 @@
     <color name="color_background">#FFFFFFFF</color>
     <color name="color_surface">#FFFFFFFF</color>
     <color name="color_surface_variant">#FFF5F5F5</color>
-    <color name="color_surface_subtle">#FFF1F1F1</color>
     <color name="color_surface_pressed">#FFEDEDED</color>
     <color name="color_divider">#FFE8E8EA</color>
     <color name="color_avatar_bg">#FFF5F5F5</color>
@@ -41,10 +37,6 @@
     <color name="color_on_error">#FFFFFFFF</color>
 
     <!-- Settings / Category Icon Accents -->
-    <color name="color_accent_teal">#FF00A0A3</color>
-    <color name="color_accent_green">#FF08C566</color>
-    <color name="color_accent_indigo">#FF4958FB</color>
-    <color name="color_accent_pink">#FFF83495</color>
     <color name="color_accent_orange">#FFFF5B2D</color>
     <color name="color_accent_amber">#FFFF9F1D</color>
 

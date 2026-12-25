@@ -12,6 +12,7 @@
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:fillViewport="true"
+        android:scrollbars="none"
         android:overScrollMode="ifContentScrolls"
         app:layout_constraintBottom_toTopOf="@id/btnSetDefaultSms"
         app:layout_constraintEnd_toEndOf="parent"
@@ -28,9 +29,8 @@
                 style="@style/TextAppearance.Messaging.ToolbarTitle"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="@dimen/screen_padding_horizontal"
+                android:layout_marginHorizontal="@dimen/screen_padding_horizontal"
                 android:layout_marginTop="30dp"
-                android:layout_marginEnd="@dimen/screen_padding_horizontal"
                 android:gravity="center"
                 android:text="@string/title_permission_default_sms"
                 android:textSize="21sp"
@@ -42,9 +42,9 @@
                 android:id="@+id/illustrationContainer"
                 android:layout_width="0dp"
                 android:layout_height="0dp"
-                android:layout_marginStart="27dp"
+                android:layout_marginHorizontal="27dp"
                 android:layout_marginTop="@dimen/spacing_xxl"
-                android:layout_marginEnd="27dp"
+
                 app:layout_constraintBottom_toTopOf="@id/tvDescription"
                 app:layout_constraintDimensionRatio="916:894"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -99,11 +99,6 @@
                     android:id="@+id/ivPermissionAppIcon"
                     android:layout_width="0dp"
                     android:layout_height="0dp"
-
-
-
-
-
                     android:contentDescription="@null"
                     android:scaleType="centerCrop"
                     android:src="@mipmap/ic_launcher"

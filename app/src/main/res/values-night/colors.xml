@@ -4,7 +4,6 @@
     <color name="color_background">#FF121212</color>
     <color name="color_surface">#FF1E1E1E</color>
     <color name="color_surface_variant">#FF2A2A2A</color>
-    <color name="color_surface_subtle">#FF242424</color>
     <color name="color_surface_pressed">#FF333333</color>
     <color name="color_divider">#FF2E2E30</color>
     <color name="color_avatar_bg">#FF2A2A2A</color>

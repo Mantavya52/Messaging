@@ -13,7 +13,6 @@
     <string name="action_delete">Sil</string>
     <string name="action_archive">Arşivle</string>
     <string name="action_unarchive">Arşivden çıkar</string>
-    <string name="action_share">Paylaş</string>
     <string name="action_block">Engelle</string>
     <string name="action_unblock">Engeli kaldır</string>
     <string name="action_call">Ara</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Mesajlar</string>
     <string name="title_select_language">Dil Seç</string>
     <string name="tap_to_continue">Devam etmek için dokunun</string>
-    <string name="title_set_default_sms">Varsayılan SMS uygulaması yap</string>
     <string name="title_archived">Arşivlendi</string>
     <string name="title_starred">Yıldızlı</string>
     <string name="title_blocked">Engellendi</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Mesaj gönderip almak için varsayılan SMS uygulamanız olarak ayarlayın.</string>
     <string name="action_set_default_sms">Varsayılan yap</string>
 
-    <string name="title_permission_overlay">Diğer uygulamaların üzerinde göster</string>
     <string name="desc_permission_overlay">Arama sonrası ekranının otomatik açılması için izin verin.</string>
-    <string name="action_allow_overlay">İzin ver</string>
 
     <string name="title_permission_after_call">Arama Sonrası Ekran\nBilgilerini Göster</string>
     <string name="label_show_notification">Bildirim göster</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Sesi aç</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Evet</string>
-    <string name="dialog_no">Hayır</string>
     <string name="dialog_archive_title">Sohbet arşivlensin mi?</string>
     <string name="dialog_archive_message">Bu sohbeti arşivlemek istediğinize emin misiniz?</string>
     <string name="dialog_unarchive_title">Arşivden çıkarılsın mı?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Arama sonrası ekranı için Telefon ve Bildirim izinlerini verin.</string>
     <string name="after_call_permission_allow">İzin ver</string>
     <string name="after_call_permission_required_msg">Gerekli izinler verilmedi.</string>
-    <string name="after_call_overlay_title">Diğer uygulamaların üzerinde göster</string>
-    <string name="after_call_overlay_message">Arama sonrası ekranının otomatik açılması için izin verin.</string>
-    <string name="after_call_overlay_later">Daha sonra</string>
-    <string name="after_call_overlay_open_settings">Ayarları aç</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Sağa kaydır</string>

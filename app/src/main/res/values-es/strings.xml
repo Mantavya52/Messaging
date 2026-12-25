@@ -13,7 +13,6 @@
     <string name="action_delete">Eliminar</string>
     <string name="action_archive">Archivar</string>
     <string name="action_unarchive">Desarchivar</string>
-    <string name="action_share">Compartir</string>
     <string name="action_block">Bloquear</string>
     <string name="action_unblock">Desbloquear</string>
     <string name="action_call">Llamar</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Mensajes</string>
     <string name="title_select_language">Seleccionar idioma</string>
     <string name="tap_to_continue">Toca para continuar</string>
-    <string name="title_set_default_sms">Establecer como app de SMS predeterminada</string>
     <string name="title_archived">Archivados</string>
     <string name="title_starred">Destacados</string>
     <string name="title_blocked">Bloqueados</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Para enviar y recibir mensajes, establécela como tu app de SMS predeterminada.</string>
     <string name="action_set_default_sms">Establecer como predeterminada</string>
 
-    <string name="title_permission_overlay">Mostrar sobre otras apps</string>
     <string name="desc_permission_overlay">Permite que Mensajes se muestre sobre otras apps para abrir la pantalla tras llamada automáticamente.</string>
-    <string name="action_allow_overlay">Permitir permiso</string>
 
     <string name="title_permission_after_call">Mostrar información de pantalla\ntras llamada</string>
     <string name="label_show_notification">Mostrar notificación</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Activar sonido</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Sí</string>
-    <string name="dialog_no">No</string>
     <string name="dialog_archive_title">¿Archivar conversación?</string>
     <string name="dialog_archive_message">¿Seguro que quieres archivar esta conversación?</string>
     <string name="dialog_unarchive_title">¿Desarchivar conversación?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Para detectar llamadas perdidas, sin respuesta y completadas, concede los permisos de Teléfono y Notificaciones.</string>
     <string name="after_call_permission_allow">Permitir</string>
     <string name="after_call_permission_required_msg">No se concedieron los permisos requeridos. No se pudo activar la función tras llamada.</string>
-    <string name="after_call_overlay_title">Mostrar sobre otras apps</string>
-    <string name="after_call_overlay_message">Permite que Mensajes se muestre sobre otras apps para abrir la pantalla tras llamada automáticamente.</string>
-    <string name="after_call_overlay_later">Más tarde</string>
-    <string name="after_call_overlay_open_settings">Abrir ajustes</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Deslizar a la derecha</string>

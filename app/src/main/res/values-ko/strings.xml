@@ -13,7 +13,6 @@
     <string name="action_delete">삭제</string>
     <string name="action_archive">보관</string>
     <string name="action_unarchive">보관 해제</string>
-    <string name="action_share">공유</string>
     <string name="action_block">차단</string>
     <string name="action_unblock">차단 해제</string>
     <string name="action_call">통화</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">메시지</string>
     <string name="title_select_language">언어 선택</string>
     <string name="tap_to_continue">계속하려면 탭하세요</string>
-    <string name="title_set_default_sms">기본 SMS 앱으로 설정</string>
     <string name="title_archived">보관함</string>
     <string name="title_starred">중요</string>
     <string name="title_blocked">차단됨</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">메시지를 보내고 받으려면 기본 SMS 앱으로 설정하세요.</string>
     <string name="action_set_default_sms">기본 앱으로 설정</string>
 
-    <string name="title_permission_overlay">다른 앱 위에 표시</string>
     <string name="desc_permission_overlay">통화 종료 후 자동으로 통화 후 화면이 열리도록 허용해 주세요.</string>
-    <string name="action_allow_overlay">권한 허용</string>
 
     <string name="title_permission_after_call">통화 후 화면\n정보 표시</string>
     <string name="label_show_notification">알림 표시</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">음소거 해제</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">예</string>
-    <string name="dialog_no">아니요</string>
     <string name="dialog_archive_title">대화를 보관할까요?</string>
     <string name="dialog_archive_message">이 대화를 보관하시겠습니까?</string>
     <string name="dialog_unarchive_title">보관을 해제할까요?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">통화 후 화면을 표시하려면 전화 및 알림 권한을 허용하세요.</string>
     <string name="after_call_permission_allow">허용</string>
     <string name="after_call_permission_required_msg">필수 권한이 거부되었습니다.</string>
-    <string name="after_call_overlay_title">다른 앱 위에 표시</string>
-    <string name="after_call_overlay_message">통화 종료 후 자동으로 화면이 열리도록 허용해 주세요.</string>
-    <string name="after_call_overlay_later">나중에</string>
-    <string name="after_call_overlay_open_settings">설정 열기</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">오른쪽 스와이프</string>

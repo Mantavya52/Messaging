@@ -13,7 +13,6 @@
     <string name="action_delete">删除</string>
     <string name="action_archive">归档</string>
     <string name="action_unarchive">取消归档</string>
-    <string name="action_share">分享</string>
     <string name="action_block">屏蔽</string>
     <string name="action_unblock">取消屏蔽</string>
     <string name="action_call">拨打</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">信息</string>
     <string name="title_select_language">选择语言</string>
     <string name="tap_to_continue">点击继续</string>
-    <string name="title_set_default_sms">设为默认短信应用</string>
     <string name="title_archived">已归档</string>
     <string name="title_starred">已加星标</string>
     <string name="title_blocked">已屏蔽</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">如需收发信息，请将其设为默认短信应用。</string>
     <string name="action_set_default_sms">设为默认</string>
 
-    <string name="title_permission_overlay">显示在其他应用上层</string>
     <string name="desc_permission_overlay">允许“信息”显示在其他应用上层，以便通话结束后自动打开通话后界面。</string>
-    <string name="action_allow_overlay">允许权限</string>
 
     <string name="title_permission_after_call">显示通话后\n屏幕信息</string>
     <string name="label_show_notification">显示通知</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">取消静音</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">是</string>
-    <string name="dialog_no">否</string>
     <string name="dialog_archive_title">归档对话？</string>
     <string name="dialog_archive_message">确定要归档此对话吗？</string>
     <string name="dialog_unarchive_title">取消归档对话？</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">请授予电话和通知权限以显示通话后界面。</string>
     <string name="after_call_permission_allow">允许</string>
     <string name="after_call_permission_required_msg">未授予必要权限，无法启用通话后功能。</string>
-    <string name="after_call_overlay_title">显示在其他应用上层</string>
-    <string name="after_call_overlay_message">允许“信息”显示在其他应用上层，以便通话结束后自动打开通话后界面。</string>
-    <string name="after_call_overlay_later">稍后</string>
-    <string name="after_call_overlay_open_settings">打开设置</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">向右滑动</string>

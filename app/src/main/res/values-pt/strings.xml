@@ -13,7 +13,6 @@
     <string name="action_delete">Excluir</string>
     <string name="action_archive">Arquivar</string>
     <string name="action_unarchive">Desarquivar</string>
-    <string name="action_share">Compartilhar</string>
     <string name="action_block">Bloquear</string>
     <string name="action_unblock">Desbloquear</string>
     <string name="action_call">Ligar</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Mensagens</string>
     <string name="title_select_language">Selecionar idioma</string>
     <string name="tap_to_continue">Toque para continuar</string>
-    <string name="title_set_default_sms">Definir como app de SMS padrão</string>
     <string name="title_archived">Arquivadas</string>
     <string name="title_starred">Favoritas</string>
     <string name="title_blocked">Bloqueadas</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Para enviar e receber mensagens, defina como seu app de SMS padrão.</string>
     <string name="action_set_default_sms">Definir como padrão</string>
 
-    <string name="title_permission_overlay">Sobrepor a outros apps</string>
     <string name="desc_permission_overlay">Permita que Mensagens seja exibido sobre outros apps para abrir a tela pós-chamada automaticamente.</string>
-    <string name="action_allow_overlay">Permitir</string>
 
     <string name="title_permission_after_call">Exibir informações\npós-chamada</string>
     <string name="label_show_notification">Mostrar notificações</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Ativar som</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Sim</string>
-    <string name="dialog_no">Não</string>
     <string name="dialog_archive_title">Arquivar conversa?</string>
     <string name="dialog_archive_message">Tem certeza de que deseja arquivar esta conversa?</string>
     <string name="dialog_unarchive_title">Desarquivar conversa?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Conceda as permissões de Telefone e Notificações para exibir a tela pós-chamada.</string>
     <string name="after_call_permission_allow">Permitir</string>
     <string name="after_call_permission_required_msg">Permissões necessárias não concedidas.</string>
-    <string name="after_call_overlay_title">Sobrepor a outros apps</string>
-    <string name="after_call_overlay_message">Permita que Mensagens seja exibido sobre outros apps para abrir a tela pós-chamada automaticamente.</string>
-    <string name="after_call_overlay_later">Depois</string>
-    <string name="after_call_overlay_open_settings">Abrir configurações</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Deslizar para a direita</string>

@@ -13,7 +13,6 @@
     <string name="action_delete">削除</string>
     <string name="action_archive">アーカイブ</string>
     <string name="action_unarchive">アーカイブ解除</string>
-    <string name="action_share">共有</string>
     <string name="action_block">ブロック</string>
     <string name="action_unblock">ブロック解除</string>
     <string name="action_call">通話</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">メッセージ</string>
     <string name="title_select_language">言語を選択</string>
     <string name="tap_to_continue">タップして続行</string>
-    <string name="title_set_default_sms">デフォルトのSMSアプリに設定</string>
     <string name="title_archived">アーカイブ済み</string>
     <string name="title_starred">スター付き</string>
     <string name="title_blocked">ブロック済み</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">メッセージを送受信するには、デフォルトのSMSアプリに設定してください。</string>
     <string name="action_set_default_sms">デフォルトに設定</string>
 
-    <string name="title_permission_overlay">他のアプリの上に重ねて表示</string>
     <string name="desc_permission_overlay">通話終了時に通話後画面を自動で開くために、他のアプリの上に表示を許可してください。</string>
-    <string name="action_allow_overlay">許可する</string>
 
     <string name="title_permission_after_call">通話後画面の情報を\n表示</string>
     <string name="label_show_notification">通知を表示</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">ミュート解除</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">はい</string>
-    <string name="dialog_no">いいえ</string>
     <string name="dialog_archive_title">会話をアーカイブしますか？</string>
     <string name="dialog_archive_message">この会話をアーカイブしてもよろしいですか？</string>
     <string name="dialog_unarchive_title">アーカイブを解除しますか？</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">通話後画面を表示するために、電話と通知の権限を許可してください。</string>
     <string name="after_call_permission_allow">許可</string>
     <string name="after_call_permission_required_msg">必要な権限が許可されませんでした。</string>
-    <string name="after_call_overlay_title">他のアプリの上に重ねて表示</string>
-    <string name="after_call_overlay_message">通話終了時に通話後画面を自動で開くために、他のアプリの上に表示を許可してください。</string>
-    <string name="after_call_overlay_later">後で</string>
-    <string name="after_call_overlay_open_settings">設定を開く</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">右スワイプ</string>

@@ -13,7 +13,6 @@
     <string name="action_delete">Löschen</string>
     <string name="action_archive">Archivieren</string>
     <string name="action_unarchive">Aus Archiv holen</string>
-    <string name="action_share">Teilen</string>
     <string name="action_block">Blockieren</string>
     <string name="action_unblock">Entblocken</string>
     <string name="action_call">Anrufen</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Nachrichten</string>
     <string name="title_select_language">Sprache auswählen</string>
     <string name="tap_to_continue">Zum Fortfahren tippen</string>
-    <string name="title_set_default_sms">Als Standard-SMS-App festlegen</string>
     <string name="title_archived">Archiviert</string>
     <string name="title_starred">Markiert</string>
     <string name="title_blocked">Blockiert</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Lege diese App als Standard-SMS-App fest, um Nachrichten zu senden und zu empfangen.</string>
     <string name="action_set_default_sms">Als Standard festlegen</string>
 
-    <string name="title_permission_overlay">Über anderen Apps einblenden</string>
     <string name="desc_permission_overlay">Erlaube Nachrichten, über anderen Apps zu erscheinen, damit sich der Nach-Anruf-Bildschirm automatisch öffnet.</string>
-    <string name="action_allow_overlay">Berechtigung erteilen</string>
 
     <string name="title_permission_after_call">Nach-Anruf-Informationen\nanzeigen</string>
     <string name="label_show_notification">Benachrichtigungen anzeigen</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Ton aktivieren</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Ja</string>
-    <string name="dialog_no">Nein</string>
     <string name="dialog_archive_title">Unterhaltung archivieren?</string>
     <string name="dialog_archive_message">Möchtest du diese Unterhaltung wirklich archivieren?</string>
     <string name="dialog_unarchive_title">Unterhaltung aus dem Archiv holen?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Um verpasste, unbeantwortete und beendete Anrufe zu erkennen, erlaube Telefon und Benachrichtigungen.</string>
     <string name="after_call_permission_allow">Erlauben</string>
     <string name="after_call_permission_required_msg">Erforderliche Berechtigungen nicht erteilt. Nach-Anruf-Funktion nicht aktiviert.</string>
-    <string name="after_call_overlay_title">Über anderen Apps einblenden</string>
-    <string name="after_call_overlay_message">Erlaube Nachrichten, über anderen Apps zu erscheinen, damit sich der Nach-Anruf-Bildschirm automatisch öffnet.</string>
-    <string name="after_call_overlay_later">Später</string>
-    <string name="after_call_overlay_open_settings">Einstellungen öffnen</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Nach rechts wischen</string>

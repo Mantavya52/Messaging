@@ -13,7 +13,6 @@
     <string name="action_delete">ลบ</string>
     <string name="action_archive">เก็บถาวร</string>
     <string name="action_unarchive">เลิกเก็บถาวร</string>
-    <string name="action_share">แชร์</string>
     <string name="action_block">บล็อก</string>
     <string name="action_unblock">เลิกบล็อก</string>
     <string name="action_call">โทร</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">ข้อความ</string>
     <string name="title_select_language">เลือกภาษา</string>
     <string name="tap_to_continue">แตะเพื่อดำเนินการต่อ</string>
-    <string name="title_set_default_sms">ตั้งเป็นแอป SMS เริ่มต้น</string>
     <string name="title_archived">เก็บถาวรแล้ว</string>
     <string name="title_starred">ติดดาว</string>
     <string name="title_blocked">บล็อกแล้ว</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">ตั้งเป็นแอป SMS เริ่มต้นเพื่อรับส่งข้อความ</string>
     <string name="action_set_default_sms">ตั้งเป็นค่าเริ่มต้น</string>
 
-    <string name="title_permission_overlay">แสดงทับแอปอื่น</string>
     <string name="desc_permission_overlay">อนุญาตให้ข้อความแสดงทับแอปอื่นเพื่อเปิดหน้าจอหลังการโทรอัตโนมัติ</string>
-    <string name="action_allow_overlay">อนุญาต</string>
 
     <string name="title_permission_after_call">แสดงข้อมูลหน้าจอ\nหลังการโทร</string>
     <string name="label_show_notification">แสดงการแจ้งเตือน</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">เปิดเสียง</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">ใช่</string>
-    <string name="dialog_no">ไม่</string>
     <string name="dialog_archive_title">เก็บถาวรการสนทนา?</string>
     <string name="dialog_archive_message">ต้องการเก็บถาวรการสนทนานี้หรือไม่?</string>
     <string name="dialog_unarchive_title">เลิกเก็บถาวรการสนทนา?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">อนุญาตสิทธิ์โทรศัพท์และการแจ้งเตือน</string>
     <string name="after_call_permission_allow">อนุญาต</string>
     <string name="after_call_permission_required_msg">ไม่ได้รับสิทธิ์ที่จำเป็น</string>
-    <string name="after_call_overlay_title">แสดงทับแอปอื่น</string>
-    <string name="after_call_overlay_message">อนุญาตให้ข้อความแสดงทับแอปอื่นเพื่อเปิดหน้าจออัตโนมัติ</string>
-    <string name="after_call_overlay_later">ภายหลัง</string>
-    <string name="after_call_overlay_open_settings">เปิดการตั้งค่า</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">ปัดขวา</string>

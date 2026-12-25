@@ -13,7 +13,6 @@
     <string name="action_delete">Tanggalin</string>
     <string name="action_archive">I-archive</string>
     <string name="action_unarchive">I-unarchive</string>
-    <string name="action_share">Ibahagi</string>
     <string name="action_block">I-block</string>
     <string name="action_unblock">I-unblock</string>
     <string name="action_call">Tawagan</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Mga Mensahe</string>
     <string name="title_select_language">Pumili ng Wika</string>
     <string name="tap_to_continue">I-tap upang magpatuloy</string>
-    <string name="title_set_default_sms">Itakda bilang default na SMS app</string>
     <string name="title_archived">Naka-archive</string>
     <string name="title_starred">May bituin</string>
     <string name="title_blocked">Naka-block</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Upang magpadala at tumanggap ng mensahe, itakda bilang default na SMS app.</string>
     <string name="action_set_default_sms">Itakda bilang default</string>
 
-    <string name="title_permission_overlay">Ipakita sa ibabaw ng ibang app</string>
     <string name="desc_permission_overlay">Payagan ang Mga Mensahe na lumabas sa ibabaw ng ibang app upang awtomatikong mabuksan ang screen pagkatapos ng tawag.</string>
-    <string name="action_allow_overlay">Payagan</string>
 
     <string name="title_permission_after_call">Ipakita ang Impormasyon\nPagkatapos ng Tawag</string>
     <string name="label_show_notification">Ipakita ang notification</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">I-unmute</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Oo</string>
-    <string name="dialog_no">Hindi</string>
     <string name="dialog_archive_title">I-archive ang usapan?</string>
     <string name="dialog_archive_message">Sigurado ka bang gusto mong i-archive ang usapang ito?</string>
     <string name="dialog_unarchive_title">I-unarchive ang usapan?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Magbigay ng pahintulot sa Telepono at Notification.</string>
     <string name="after_call_permission_allow">Payagan</string>
     <string name="after_call_permission_required_msg">Hindi ibinigay ang kinakailangang pahintulot.</string>
-    <string name="after_call_overlay_title">Ipakita sa ibabaw ng ibang app</string>
-    <string name="after_call_overlay_message">Payagan upang awtomatikong mabuksan ang screen pagkatapos ng tawag.</string>
-    <string name="after_call_overlay_later">Mamaya</string>
-    <string name="after_call_overlay_open_settings">Buksan ang mga setting</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Mag-swipe pakanan</string>

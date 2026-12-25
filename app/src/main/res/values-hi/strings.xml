@@ -13,7 +13,6 @@
     <string name="action_delete">हटाएं</string>
     <string name="action_archive">आर्काइव करें</string>
     <string name="action_unarchive">अनआर्काइव करें</string>
-    <string name="action_share">साझा करें</string>
     <string name="action_block">ब्लॉक करें</string>
     <string name="action_unblock">अनब्लॉक करें</string>
     <string name="action_call">कॉल करें</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">संदेश</string>
     <string name="title_select_language">भाषा चुनें</string>
     <string name="tap_to_continue">जारी रखने के लिए टैप करें</string>
-    <string name="title_set_default_sms">डिफ़ॉल्ट SMS ऐप के रूप में सेट करें</string>
     <string name="title_archived">आर्काइव किए गए</string>
     <string name="title_starred">स्टार किए गए</string>
     <string name="title_blocked">ब्लॉक किए गए</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">संदेश भेजने और प्राप्त करने के लिए, इसे अपना डिफ़ॉल्ट SMS ऐप सेट करें।</string>
     <string name="action_set_default_sms">डिफ़ॉल्ट SMS ऐप सेट करें</string>
 
-    <string name="title_permission_overlay">अन्य ऐप्स के ऊपर दिखाएं</string>
     <string name="desc_permission_overlay">संदेश ऐप को अन्य ऐप्स के ऊपर दिखाने की अनुमति दें ताकि कॉल समाप्त होने पर आफ्टर-कॉल स्क्रीन स्वतः खुल सके।</string>
-    <string name="action_allow_overlay">अनुमति दें</string>
 
     <string name="title_permission_after_call">कॉल के बाद की स्क्रीन\nजानकारी दिखाएं</string>
     <string name="label_show_notification">सूचना दिखाएं</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">अनम्यूट करें</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">हां</string>
-    <string name="dialog_no">नहीं</string>
     <string name="dialog_archive_title">वार्तालाप आर्काइव करें?</string>
     <string name="dialog_archive_message">क्या आप वाकई इस वार्तालाप को आर्काइव करना चाहते हैं?</string>
     <string name="dialog_unarchive_title">वार्तालाप अनआर्काइव करें?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">मिस्ड, अनुत्तरित और पूर्ण कॉलों का पता लगाने और आफ्टर-कॉल स्क्रीन दिखाने के लिए कृपया फ़ोन और सूचना अनुमति दें।</string>
     <string name="after_call_permission_allow">अनुमति दें</string>
     <string name="after_call_permission_required_msg">आवश्यक अनुमतियां नहीं दी गईं। आफ्टर-कॉल सुविधा सक्षम नहीं की जा सकी।</string>
-    <string name="after_call_overlay_title">अन्य ऐप्स के ऊपर दिखाएं</string>
-    <string name="after_call_overlay_message">संदेश ऐप को अन्य ऐप्स के ऊपर दिखाने की अनुमति दें ताकि कॉल समाप्त होते ही आफ्टर-कॉल स्क्रीन स्वतः खुल सके।</string>
-    <string name="after_call_overlay_later">बाद में</string>
-    <string name="after_call_overlay_open_settings">सेटिंग्स खोलें</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">दायां स्वाइप</string>

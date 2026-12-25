@@ -13,7 +13,6 @@
     <string name="action_delete">Elimina</string>
     <string name="action_archive">Archivia</string>
     <string name="action_unarchive">Annulla archiviazione</string>
-    <string name="action_share">Condividi</string>
     <string name="action_block">Blocca</string>
     <string name="action_unblock">Sblocca</string>
     <string name="action_call">Chiama</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Messaggi</string>
     <string name="title_select_language">Seleziona lingua</string>
     <string name="tap_to_continue">Tocca per continuare</string>
-    <string name="title_set_default_sms">Imposta come app SMS predefinita</string>
     <string name="title_archived">Archiviate</string>
     <string name="title_starred">Speciali</string>
     <string name="title_blocked">Bloccate</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Per inviare e ricevere messaggi, impostala come app SMS predefinita.</string>
     <string name="action_set_default_sms">Imposta predefinita</string>
 
-    <string name="title_permission_overlay">Mostra sopra altre app</string>
     <string name="desc_permission_overlay">Consenti a Messaggi di apparire sopra altre app per aprire automaticamente la schermata post-chiamata.</string>
-    <string name="action_allow_overlay">Consenti</string>
 
     <string name="title_permission_after_call">Mostra informazioni\npost-chiamata</string>
     <string name="label_show_notification">Mostra notifiche</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Riattiva audio</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Sì</string>
-    <string name="dialog_no">No</string>
     <string name="dialog_archive_title">Archiviare la conversazione?</string>
     <string name="dialog_archive_message">Vuoi davvero archiviare questa conversazione?</string>
     <string name="dialog_unarchive_title">Ripristinare la conversazione?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Concedi le autorizzazioni Telefono e Notifiche per la schermata post-chiamata.</string>
     <string name="after_call_permission_allow">Consenti</string>
     <string name="after_call_permission_required_msg">Autorizzazioni richieste non concesse.</string>
-    <string name="after_call_overlay_title">Mostra sopra altre app</string>
-    <string name="after_call_overlay_message">Consenti a Messaggi di apparire sopra altre app per aprire automaticamente la schermata.</string>
-    <string name="after_call_overlay_later">Più tardi</string>
-    <string name="after_call_overlay_open_settings">Apri impostazioni</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Scorri a destra</string>

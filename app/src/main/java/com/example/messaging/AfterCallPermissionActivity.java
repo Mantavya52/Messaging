@@ -2,7 +2,6 @@ package com.example.messaging;
 
 import android.content.Intent;
 import android.net.Uri;
-import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
 
@@ -62,7 +61,7 @@ public class AfterCallPermissionActivity extends BaseActivity {
     }
 
     private boolean canDrawOverlays() {
-        return Build.VERSION.SDK_INT < Build.VERSION_CODES.M || Settings.canDrawOverlays(this);
+        return Settings.canDrawOverlays(this);
     }
 
     private void openOverlaySettings() {

@@ -3,12 +3,10 @@ package com.example.messaging;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Context;
-import android.content.Intent;
 import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
 import android.os.Bundle;
 import android.text.TextUtils;
-import android.view.Gravity;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -25,6 +23,7 @@ import com.example.messaging.databinding.ActivityStarredChatBinding;
 import com.example.messaging.helper.AppPreferences;
 import com.example.messaging.model.MessageItem;
 import com.example.messaging.ui.ConfirmDialog;
+import com.example.messaging.ui.MessageShareHelper;
 import com.example.messaging.ui.MenuPopup;
 import com.google.android.material.snackbar.Snackbar;
 
@@ -172,17 +171,6 @@ public class StarredChatActivity extends BaseActivity {
     }
 
     @NonNull
-    private String buildSelectedText(@NonNull List<MessageItem> selected) {
-        StringBuilder sb = new StringBuilder();
-        for (int i = 0; i < selected.size(); i++) {
-            if (i > 0) {
-                sb.append('\n');
-            }
-            sb.append(selected.get(i).getBody());
-        }
-        return sb.toString();
-    }
-
     private void copySelectedMessages() {
         List<MessageItem> selected = adapter.getSelectedItems();
         if (selected.isEmpty()) {
@@ -190,7 +178,7 @@ public class StarredChatActivity extends BaseActivity {
         }
         ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
         if (cm != null) {
-            cm.setPrimaryClip(ClipData.newPlainText("Starred messages", buildSelectedText(selected)));
+            cm.setPrimaryClip(ClipData.newPlainText("Starred messages", MessageShareHelper.buildSelectedText(selected)));
         }
         adapter.clearSelection();
         Snackbar.make(binding.getRoot(), R.string.msg_copied, Snackbar.LENGTH_SHORT).show();
@@ -284,19 +272,14 @@ public class StarredChatActivity extends BaseActivity {
     }
 
     private void shareSelectedMessages(@NonNull List<MessageItem> selected) {
-        String text = buildSelectedText(selected);
+        String text = MessageShareHelper.buildSelectedText(selected);
         adapter.clearSelection();
-        Intent shareIntent = new Intent(Intent.ACTION_SEND);
-        shareIntent.setType("text/plain");
-        shareIntent.putExtra(Intent.EXTRA_TEXT, text);
-        startActivity(Intent.createChooser(shareIntent, getString(R.string.menu_share)));
+        MessageShareHelper.share(this, text);
     }
 
     private void forwardSelectedMessages(@NonNull List<MessageItem> selected) {
-        String text = buildSelectedText(selected);
+        String text = MessageShareHelper.buildSelectedText(selected);
         adapter.clearSelection();
-        Intent forwardIntent = new Intent(this, ChatActivity.class);
-        forwardIntent.putExtra(ChatActivity.EXTRA_DRAFT_TEXT, text);
-        startActivity(forwardIntent);
+        MessageShareHelper.forward(this, text);
     }
 }

@@ -13,7 +13,6 @@
     <string name="action_delete">Delete</string>
     <string name="action_archive">Archive</string>
     <string name="action_unarchive">Unarchive</string>
-    <string name="action_share">Share</string>
     <string name="action_block">Block</string>
     <string name="action_unblock">Unblock</string>
     <string name="action_call">Call</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Messages</string>
     <string name="title_select_language">Select Language</string>
     <string name="tap_to_continue">Tap to continue</string>
-    <string name="title_set_default_sms">Set as default SMS app</string>
     <string name="title_archived">Archived</string>
     <string name="title_starred">Starred</string>
     <string name="title_blocked">Blocked</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">To send and receive a messages, set as your default SMS app.</string>
     <string name="action_set_default_sms">Set as default SMS app</string>
 
-    <string name="title_permission_overlay">Display over other apps</string>
     <string name="desc_permission_overlay">Allow Messages to display over other apps so the after-call screen can open automatically when a call ends.</string>
-    <string name="action_allow_overlay">Allow permission</string>
 
     <string name="title_permission_after_call">Display After Call Screen\nInformation</string>
     <string name="label_show_notification">Show notification</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Unmute</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Yes</string>
-    <string name="dialog_no">No</string>
     <string name="dialog_archive_title">Archive Conversation?</string>
     <string name="dialog_archive_message">Are you sure you want to archive this conversation?</string>
     <string name="dialog_unarchive_title">Unarchive Conversation?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">To detect missed, unanswered, and completed calls and display the after-call screen, please grant Phone and Notification permissions.</string>
     <string name="after_call_permission_allow">Allow</string>
     <string name="after_call_permission_required_msg">Required permissions were not granted. After-call feature could not be enabled.</string>
-    <string name="after_call_overlay_title">Display over other apps</string>
-    <string name="after_call_overlay_message">Allow Messages to display over other apps so the after-call screen can open automatically as soon as a call ends.</string>
-    <string name="after_call_overlay_later">Later</string>
-    <string name="after_call_overlay_open_settings">Open settings</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Right swipe</string>

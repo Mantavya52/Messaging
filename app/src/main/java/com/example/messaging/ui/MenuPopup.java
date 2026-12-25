@@ -13,7 +13,6 @@ import androidx.annotation.IdRes;
 import androidx.annotation.LayoutRes;
 import androidx.annotation.NonNull;
 
-import com.example.messaging.R;
 
 /**
  * Reusable card-style popup menu. The layout's clickable rows are wired generically,

@@ -13,7 +13,6 @@
     <string name="action_delete">Видалити</string>
     <string name="action_archive">Архівувати</string>
     <string name="action_unarchive">Розархівувати</string>
-    <string name="action_share">Поділитися</string>
     <string name="action_block">Заблокувати</string>
     <string name="action_unblock">Розблокувати</string>
     <string name="action_call">Подзвонити</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Повідомлення</string>
     <string name="title_select_language">Виберіть мову</string>
     <string name="tap_to_continue">Торкніться, щоб продовжити</string>
-    <string name="title_set_default_sms">Зробити SMS-додатком за замовчуванням</string>
     <string name="title_archived">Архів</string>
     <string name="title_starred">Із зірочкою</string>
     <string name="title_blocked">Заблоковані</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Щоб надсилати й отримувати повідомлення, зробіть його додатком за замовчуванням.</string>
     <string name="action_set_default_sms">Зробити основним</string>
 
-    <string name="title_permission_overlay">Поверх інших додатків</string>
     <string name="desc_permission_overlay">Дозвольте показ поверх інших додатків для автоматичного відкриття екрана після дзвінка.</string>
-    <string name="action_allow_overlay">Дозволити</string>
 
     <string name="title_permission_after_call">Показувати інформацію\nпісля дзвінка</string>
     <string name="label_show_notification">Показувати сповіщення</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Зі звуком</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Так</string>
-    <string name="dialog_no">Ні</string>
     <string name="dialog_archive_title">Архівувати бесіду?</string>
     <string name="dialog_archive_message">Справді архівувати цю бесіду?</string>
     <string name="dialog_unarchive_title">Розархівувати бесіду?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Надайте дозволи Телефон і Сповіщення.</string>
     <string name="after_call_permission_allow">Дозволити</string>
     <string name="after_call_permission_required_msg">Потрібні дозволи не надано.</string>
-    <string name="after_call_overlay_title">Поверх інших додатків</string>
-    <string name="after_call_overlay_message">Дозвольте показ поверх інших додатків для автоматичного відкриття.</string>
-    <string name="after_call_overlay_later">Пізніше</string>
-    <string name="after_call_overlay_open_settings">Відкрити налаштування</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Свайп праворуч</string>

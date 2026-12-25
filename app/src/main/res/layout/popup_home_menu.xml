@@ -20,8 +20,7 @@
         android:background="@drawable/bg_popup_card"
         android:elevation="@dimen/popup_menu_elevation"
         android:orientation="vertical"
-        android:paddingTop="@dimen/spacing_xs"
-        android:paddingBottom="@dimen/spacing_xs">
+        android:paddingVertical="@dimen/spacing_xs">
 
         <TextView
             android:id="@+id/menuArchived"

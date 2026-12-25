@@ -13,7 +13,6 @@
     <string name="action_delete">حذف</string>
     <string name="action_archive">أرشفة</string>
     <string name="action_unarchive">إلغاء الأرشفة</string>
-    <string name="action_share">مشاركة</string>
     <string name="action_block">حظر</string>
     <string name="action_unblock">إلغاء الحظر</string>
     <string name="action_call">اتصال</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">الرسائل</string>
     <string name="title_select_language">اختر اللغة</string>
     <string name="tap_to_continue">اضغط للمتابعة</string>
-    <string name="title_set_default_sms">تعيين كتطبيق الرسائل الافتراضي</string>
     <string name="title_archived">المؤرشفة</string>
     <string name="title_starred">المميزة بنجمة</string>
     <string name="title_blocked">المحظورة</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">لإرسال الرسائل واستقبالها، عيّنه كتطبيق الرسائل الافتراضي.</string>
     <string name="action_set_default_sms">تعيين كافتراضي</string>
 
-    <string name="title_permission_overlay">الظهور فوق التطبيقات الأخرى</string>
     <string name="desc_permission_overlay">اسمح لتطبيق الرسائل بالظهور فوق التطبيقات الأخرى لفتح شاشة ما بعد المكالمة تلقائياً.</string>
-    <string name="action_allow_overlay">سماح</string>
 
     <string name="title_permission_after_call">عرض معلومات شاشة\nما بعد المكالمة</string>
     <string name="label_show_notification">عرض الإشعارات</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">إلغاء الكتم</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">نعم</string>
-    <string name="dialog_no">لا</string>
     <string name="dialog_archive_title">أرشفة المحادثة؟</string>
     <string name="dialog_archive_message">هل تريد بالتأكيد أرشفة هذه المحادثة؟</string>
     <string name="dialog_unarchive_title">إلغاء أرشفة المحادثة؟</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">امنح أذونات الهاتف والإشعارات لعرض شاشة ما بعد المكالمة.</string>
     <string name="after_call_permission_allow">سماح</string>
     <string name="after_call_permission_required_msg">لم يتم منح الأذونات المطلوبة.</string>
-    <string name="after_call_overlay_title">الظهور فوق التطبيقات الأخرى</string>
-    <string name="after_call_overlay_message">اسمح للرسائل بالظهور فوق التطبيقات الأخرى لفتح الشاشة تلقائياً.</string>
-    <string name="after_call_overlay_later">لاحقاً</string>
-    <string name="after_call_overlay_open_settings">فتح الإعدادات</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">التمرير لليمين</string>

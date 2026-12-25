@@ -13,7 +13,6 @@
     <string name="action_delete">Hapus</string>
     <string name="action_archive">Arsipkan</string>
     <string name="action_unarchive">Batal arsip</string>
-    <string name="action_share">Bagikan</string>
     <string name="action_block">Blokir</string>
     <string name="action_unblock">Buka blokir</string>
     <string name="action_call">Telepon</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Pesan</string>
     <string name="title_select_language">Pilih Bahasa</string>
     <string name="tap_to_continue">Ketuk untuk melanjutkan</string>
-    <string name="title_set_default_sms">Atur sebagai aplikasi SMS default</string>
     <string name="title_archived">Diarsipkan</string>
     <string name="title_starred">Berbintang</string>
     <string name="title_blocked">Diblokir</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Untuk mengirim dan menerima pesan, atur sebagai aplikasi SMS default Anda.</string>
     <string name="action_set_default_sms">Atur sebagai default</string>
 
-    <string name="title_permission_overlay">Tampilkan di atas aplikasi lain</string>
     <string name="desc_permission_overlay">Izinkan Pesan tampil di atas aplikasi lain agar layar setelah panggilan terbuka otomatis.</string>
-    <string name="action_allow_overlay">Izinkan</string>
 
     <string name="title_permission_after_call">Tampilkan Informasi Layar\nSetelah Panggilan</string>
     <string name="label_show_notification">Tampilkan notifikasi</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Bunyikan</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Ya</string>
-    <string name="dialog_no">Tidak</string>
     <string name="dialog_archive_title">Arsipkan Percakapan?</string>
     <string name="dialog_archive_message">Yakin ingin mengarsipkan percakapan ini?</string>
     <string name="dialog_unarchive_title">Batal Arsip Percakapan?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Untuk menampilkan layar setelah panggilan, berikan izin Telepon dan Notifikasi.</string>
     <string name="after_call_permission_allow">Izinkan</string>
     <string name="after_call_permission_required_msg">Izin yang diperlukan tidak diberikan.</string>
-    <string name="after_call_overlay_title">Tampilkan di atas aplikasi lain</string>
-    <string name="after_call_overlay_message">Izinkan Pesan tampil di atas aplikasi lain agar layar setelah panggilan terbuka otomatis.</string>
-    <string name="after_call_overlay_later">Nanti</string>
-    <string name="after_call_overlay_open_settings">Buka pengaturan</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Geser kanan</string>

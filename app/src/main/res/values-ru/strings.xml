@@ -13,7 +13,6 @@
     <string name="action_delete">Удалить</string>
     <string name="action_archive">Архивировать</string>
     <string name="action_unarchive">Разархивировать</string>
-    <string name="action_share">Поделиться</string>
     <string name="action_block">Заблокировать</string>
     <string name="action_unblock">Разблокировать</string>
     <string name="action_call">Позвонить</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Сообщения</string>
     <string name="title_select_language">Выберите язык</string>
     <string name="tap_to_continue">Нажмите, чтобы продолжить</string>
-    <string name="title_set_default_sms">Сделать приложением SMS по умолчанию</string>
     <string name="title_archived">Архив</string>
     <string name="title_starred">Избранное</string>
     <string name="title_blocked">Заблокированные</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Чтобы отправлять и получать сообщения, установите его по умолчанию.</string>
     <string name="action_set_default_sms">Сделать по умолчанию</string>
 
-    <string name="title_permission_overlay">Поверх других приложений</string>
     <string name="desc_permission_overlay">Разрешите отображение поверх других приложений, чтобы экран после звонка открывался автоматически.</string>
-    <string name="action_allow_overlay">Разрешить</string>
 
     <string name="title_permission_after_call">Показывать информацию\nпосле звонка</string>
     <string name="label_show_notification">Показывать уведомления</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Со звуком</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Да</string>
-    <string name="dialog_no">Нет</string>
     <string name="dialog_archive_title">Архивировать беседу?</string>
     <string name="dialog_archive_message">Вы уверены, что хотите архивировать эту беседу?</string>
     <string name="dialog_unarchive_title">Разархивировать беседу?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Для отображения экрана после звонка предоставьте разрешения Телефон и Уведомления.</string>
     <string name="after_call_permission_allow">Разрешить</string>
     <string name="after_call_permission_required_msg">Разрешения не предоставлены. Функция после звонка не включена.</string>
-    <string name="after_call_overlay_title">Поверх других приложений</string>
-    <string name="after_call_overlay_message">Разрешите отображение поверх других приложений, чтобы экран после звонка открывался автоматически.</string>
-    <string name="after_call_overlay_later">Позже</string>
-    <string name="after_call_overlay_open_settings">Открыть настройки</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Свайп вправо</string>

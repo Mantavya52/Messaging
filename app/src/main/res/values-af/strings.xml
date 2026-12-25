@@ -13,7 +13,6 @@
     <string name="action_delete">Verwyder</string>
     <string name="action_archive">Argiveer</string>
     <string name="action_unarchive">Ontargiveer</string>
-    <string name="action_share">Deel</string>
     <string name="action_block">Blokkeer</string>
     <string name="action_unblock">Ontblokkeer</string>
     <string name="action_call">Bel</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Boodskappe</string>
     <string name="title_select_language">Kies Taal</string>
     <string name="tap_to_continue">Tik om voort te gaan</string>
-    <string name="title_set_default_sms">Stel as verstek SMS-app</string>
     <string name="title_archived">Geargiveer</string>
     <string name="title_starred">Met ster</string>
     <string name="title_blocked">Geblokkeer</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Om boodskappe te stuur en ontvang, stel dit as jou verstek SMS-app.</string>
     <string name="action_set_default_sms">Stel as verstek</string>
 
-    <string name="title_permission_overlay">Wys oor ander apps</string>
     <string name="desc_permission_overlay">Laat Boodskappe toe om oor ander apps te wys sodat die na-oproep skerm outomaties oopmaak.</string>
-    <string name="action_allow_overlay">Laat toe</string>
 
     <string name="title_permission_after_call">Wys Na-Oproep\nInligting</string>
     <string name="label_show_notification">Wys kennisgewings</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Ontdemp</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Ja</string>
-    <string name="dialog_no">Nee</string>
     <string name="dialog_archive_title">Argiveer gesprek?</string>
     <string name="dialog_archive_message">Is jy seker jy wil hierdie gesprek argiveer?</string>
     <string name="dialog_unarchive_title">Ontargiveer gesprek?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Gee Foon en Kennisgewing toestemmings.</string>
     <string name="after_call_permission_allow">Laat toe</string>
     <string name="after_call_permission_required_msg">Vereiste toestemmings is nie gegee nie.</string>
-    <string name="after_call_overlay_title">Wys oor ander apps</string>
-    <string name="after_call_overlay_message">Laat toe om outomaties oop te maak na \'n oproep.</string>
-    <string name="after_call_overlay_later">Later</string>
-    <string name="after_call_overlay_open_settings">Maak instellings oop</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Swiep regs</string>

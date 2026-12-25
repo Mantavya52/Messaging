@@ -6,7 +6,6 @@ import android.animation.AnimatorSet;
 import android.animation.ObjectAnimator;
 import android.animation.ValueAnimator;
 import android.content.Intent;
-import android.os.Build;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
@@ -260,7 +259,7 @@ public class LanguageActivity extends BaseActivity {
             if (!SmsRoleHelper.isDefaultSmsApp(this)) {
                 nextScreen = PermissionActivity.class;
             } else if (!prefs.isAfterCallPrompted()
-                    || (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && !Settings.canDrawOverlays(this))) {
+                    || !Settings.canDrawOverlays(this)) {
                 nextScreen = AfterCallPermissionActivity.class;
             } else {
                 nextScreen = MainActivity.class;

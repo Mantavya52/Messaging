@@ -1,13 +1,11 @@
 package com.example.messaging;
 
 import android.content.Intent;
-import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
 
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
-import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.messaging.databinding.ActivityPermissionBinding;
 import com.example.messaging.helper.AppPreferences;
@@ -66,8 +64,7 @@ public class PermissionActivity extends BaseActivity {
 
     private void navigateNext() {
         Class<?> nextScreen;
-        boolean needsOverlay = Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
-                && !Settings.canDrawOverlays(this);
+        boolean needsOverlay = !Settings.canDrawOverlays(this);
         if (!prefs.isAfterCallPrompted() || needsOverlay) {
             nextScreen = AfterCallPermissionActivity.class;
         } else {

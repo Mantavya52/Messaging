@@ -13,7 +13,6 @@
     <string name="action_delete">মুছে ফেলুন</string>
     <string name="action_archive">আর্কাইভ</string>
     <string name="action_unarchive">আনআর্কাইভ</string>
-    <string name="action_share">শেয়ার</string>
     <string name="action_block">ব্লক করুন</string>
     <string name="action_unblock">আনব্লক করুন</string>
     <string name="action_call">কল করুন</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">বার্তা</string>
     <string name="title_select_language">ভাষা নির্বাচন করুন</string>
     <string name="tap_to_continue">এগিয়ে যেতে ট্যাপ করুন</string>
-    <string name="title_set_default_sms">ডিফল্ট SMS অ্যাপ হিসেবে সেট করুন</string>
     <string name="title_archived">আর্কাইভ করা</string>
     <string name="title_starred">তারকাচিহ্নিত</string>
     <string name="title_blocked">ব্লক করা</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">বার্তা পাঠাতে ও গ্রহণ করতে এটিকে ডিফল্ট SMS অ্যাপ হিসেবে সেট করুন।</string>
     <string name="action_set_default_sms">ডিফল্ট সেট করুন</string>
 
-    <string name="title_permission_overlay">অন্য অ্যাপের উপরে প্রদর্শন</string>
     <string name="desc_permission_overlay">কল শেষে স্বয়ংক্রিয়ভাবে আফটার-কল স্ক্রিন খোলার জন্য অনুমতি দিন।</string>
-    <string name="action_allow_overlay">অনুমতি দিন</string>
 
     <string name="title_permission_after_call">কল পরবর্তী স্ক্রিনের\nতথ্য প্রদর্শন করুন</string>
     <string name="label_show_notification">বিজ্ঞপ্তি দেখান</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">আনমিউট</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">হ্যাঁ</string>
-    <string name="dialog_no">না</string>
     <string name="dialog_archive_title">কথোপকথন আর্কাইভ করবেন?</string>
     <string name="dialog_archive_message">আপনি কি এই কথোপকথনটি আর্কাইভ করতে চান?</string>
     <string name="dialog_unarchive_title">আনআর্কাইভ করবেন?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">ফোন এবং বিজ্ঞপ্তি অনুমতি দিন।</string>
     <string name="after_call_permission_allow">অনুমতি দিন</string>
     <string name="after_call_permission_required_msg">প্রয়োজনীয় অনুমতি দেওয়া হয়নি।</string>
-    <string name="after_call_overlay_title">অন্য অ্যাপের উপরে প্রদর্শন</string>
-    <string name="after_call_overlay_message">কল শেষে স্বয়ংক্রিয়ভাবে স্ক্রিন খুলতে অনুমতি দিন।</string>
-    <string name="after_call_overlay_later">পরে</string>
-    <string name="after_call_overlay_open_settings">সেটিংস খুলুন</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">ডানে সোয়াইপ</string>

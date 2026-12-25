@@ -13,7 +13,6 @@
     <string name="action_delete">Xóa</string>
     <string name="action_archive">Lưu trữ</string>
     <string name="action_unarchive">Bỏ lưu trữ</string>
-    <string name="action_share">Chia sẻ</string>
     <string name="action_block">Chặn</string>
     <string name="action_unblock">Bỏ chặn</string>
     <string name="action_call">Gọi</string>
@@ -28,7 +27,6 @@
     <string name="title_messages">Tin nhắn</string>
     <string name="title_select_language">Chọn ngôn ngữ</string>
     <string name="tap_to_continue">Nhấn để tiếp tục</string>
-    <string name="title_set_default_sms">Đặt làm ứng dụng SMS mặc định</string>
     <string name="title_archived">Đã lưu trữ</string>
     <string name="title_starred">Có gắn sao</string>
     <string name="title_blocked">Đã chặn</string>
@@ -67,9 +65,7 @@
     <string name="desc_permission_default_sms">Để gửi và nhận tin nhắn, hãy đặt làm ứng dụng SMS mặc định.</string>
     <string name="action_set_default_sms">Đặt mặc định</string>
 
-    <string name="title_permission_overlay">Hiển thị trên ứng dụng khác</string>
     <string name="desc_permission_overlay">Cho phép Tin nhắn hiển thị trên ứng dụng khác để tự động mở màn hình sau cuộc gọi.</string>
-    <string name="action_allow_overlay">Cho phép</string>
 
     <string name="title_permission_after_call">Hiển thị thông tin\nsau cuộc gọi</string>
     <string name="label_show_notification">Hiển thị thông báo</string>
@@ -102,8 +98,6 @@
     <string name="menu_unmute">Bật tiếng</string>
 
     <!-- Dialogs -->
-    <string name="dialog_yes">Có</string>
-    <string name="dialog_no">Không</string>
     <string name="dialog_archive_title">Lưu trữ cuộc trò chuyện?</string>
     <string name="dialog_archive_message">Bạn có chắc muốn lưu trữ cuộc trò chuyện này?</string>
     <string name="dialog_unarchive_title">Bỏ lưu trữ cuộc trò chuyện?</string>
@@ -245,10 +239,6 @@
     <string name="after_call_permission_message">Cấp quyền Điện thoại và Thông báo để hiển thị màn hình sau cuộc gọi.</string>
     <string name="after_call_permission_allow">Cho phép</string>
     <string name="after_call_permission_required_msg">Chưa cấp quyền cần thiết.</string>
-    <string name="after_call_overlay_title">Hiển thị trên ứng dụng khác</string>
-    <string name="after_call_overlay_message">Cho phép Tin nhắn hiển thị trên ứng dụng khác để tự động mở màn hình sau cuộc gọi.</string>
-    <string name="after_call_overlay_later">Để sau</string>
-    <string name="after_call_overlay_open_settings">Mở cài đặt</string>
 
     <!-- Swipe Actions -->
     <string name="swipe_right_title">Vuốt phải</string>

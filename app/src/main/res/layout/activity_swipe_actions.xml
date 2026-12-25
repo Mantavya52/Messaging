@@ -53,6 +53,7 @@
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:clipToPadding="false"
+        android:scrollbars="none"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -62,10 +63,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:paddingStart="@dimen/screen_padding_horizontal"
-            android:paddingTop="@dimen/spacing_lg"
-            android:paddingEnd="@dimen/screen_padding_horizontal"
-            android:paddingBottom="@dimen/spacing_xxl">
+            android:paddingHorizontal="@dimen/screen_padding_horizontal"
+            android:paddingVertical="20dp">
 
             <!-- Right swipe header row -->
             <LinearLayout
