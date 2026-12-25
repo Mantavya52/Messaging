@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootBlocked"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background"
+    tools:context=".BlockedActivity">
+
+    <!-- Header: Back | Blocked -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/headerBlocked"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/toolbar_height"
+        android:paddingStart="@dimen/spacing_xs"
+        android:paddingEnd="@dimen/screen_padding_horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="@dimen/touch_target_min"
+            android:layout_height="@dimen/touch_target_min"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_back"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:src="?attr/homeAsUpIndicator"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/color_icon_tint" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/TextAppearance.Messaging.ToolbarTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_xs"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/title_blocked"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/btnBack"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Row 1: Blocked numbers -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/rowBlockedNumbers"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:background="?attr/selectableItemBackground"
+        android:paddingStart="@dimen/screen_padding_horizontal"
+        android:paddingEnd="@dimen/screen_padding_horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerBlocked">
+
+        <!-- Placeholder icon: replace with exported ic_blocked_numbers -->
+        <ImageView
+            android:id="@+id/ivBlockedNumbersIcon"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_fab_primary"
+            android:backgroundTint="@color/color_accent_orange"
+            android:contentDescription="@null"
+            android:padding="10dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_blocked_numbers"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            style="@style/TextAppearance.Messaging.ItemTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="@dimen/spacing_sm"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/title_blocked_numbers"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/ivArrowNumbers"
+            app:layout_constraintStart_toEndOf="@id/ivBlockedNumbersIcon"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Placeholder icon: replace with exported ic_chevron_right -->
+        <ImageView
+            android:id="@+id/ivArrowNumbers"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:contentDescription="@null"
+            android:rotation="180"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_back"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/color_icon_secondary" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@+id/dividerNumbers"
+        style="@style/Widget.Messaging.Divider"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/rowBlockedNumbers" />
+
+    <!-- Row 2: Blocked messages -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/rowBlockedMessages"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:background="?attr/selectableItemBackground"
+        android:paddingStart="@dimen/screen_padding_horizontal"
+        android:paddingEnd="@dimen/screen_padding_horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dividerNumbers">
+
+        <!-- Placeholder icon: replace with exported ic_blocked_messages -->
+       <!-- <ImageView
+            android:id="@+id/ivBlockedMessagesIcon"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_fab_primary"
+            android:backgroundTint="@color/color_primary"
+            android:contentDescription="@null"
+            android:padding="11dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_blocked_messages"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            />-->
+        <ImageView
+            android:id="@+id/ivBlockedMessagesIcon"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:contentDescription="@null"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_blocked_messages"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            style="@style/TextAppearance.Messaging.ItemTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="@dimen/spacing_sm"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/title_blocked_messages"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/ivArrowMessages"
+            app:layout_constraintStart_toEndOf="@id/ivBlockedMessagesIcon"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Placeholder icon: replace with exported ic_chevron_right -->
+        <ImageView
+            android:id="@+id/ivArrowMessages"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:contentDescription="@null"
+            android:rotation="180"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_back"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/color_icon_secondary" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@+id/dividerMessages"
+        style="@style/Widget.Messaging.Divider"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/rowBlockedMessages" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

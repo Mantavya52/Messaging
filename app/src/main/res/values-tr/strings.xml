@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Mesajlar</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Geri</string>
+    <string name="action_search">Ara</string>
+    <string name="action_more">Diğer seçenekler</string>
+    <string name="action_done">Bitti</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_archive">Arşivle</string>
+    <string name="action_unarchive">Arşivden çıkar</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_block">Engelle</string>
+    <string name="action_unblock">Engeli kaldır</string>
+    <string name="action_call">Ara</string>
+    <string name="action_message">Mesaj</string>
+    <string name="action_edit">Düzenle</string>
+    <string name="action_add">Ekle</string>
+    <string name="action_delete_conversation">Sohbeti sil</string>
+    <string name="action_new_message">Yeni mesaj</string>
+    <string name="action_agree_continue">Kabul et ve devam et</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">Mesajlar</string>
+    <string name="title_select_language">Dil Seç</string>
+    <string name="tap_to_continue">Devam etmek için dokunun</string>
+    <string name="title_set_default_sms">Varsayılan SMS uygulaması yap</string>
+    <string name="title_archived">Arşivlendi</string>
+    <string name="title_starred">Yıldızlı</string>
+    <string name="title_blocked">Engellendi</string>
+    <string name="title_blocked_numbers">Engellenen numaralar</string>
+    <string name="title_blocked_messages">Engellenen mesajlar</string>
+    <string name="title_schedule_messages">Mesaj Planla</string>
+    <string name="title_recycle_bin">Çöp kutusu</string>
+    <string name="title_backup_restore">Yedekle ve Geri Yükle</string>
+    <string name="title_settings">Ayarlar</string>
+    <string name="title_theme_mode">Tema modu</string>
+    <string name="title_font_size">Yazı tipi boyutu</string>
+    <string name="title_after_call">Arama sonrası özellikler</string>
+    <string name="title_swipe_actions">Kaydırma eylemleri</string>
+    <string name="title_details">Ayrıntılar</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">Arşivlenen sohbetleriniz burada görünür</string>
+    <string name="empty_starred">Yıldızlı mesajlarınız burada görünür</string>
+    <string name="empty_scheduled">İstediğiniz anda otomatik olarak mesaj gönderin</string>
+    <string name="empty_blocked_numbers">Engellenen numara yok</string>
+    <string name="empty_recycle_bin">Silinen sohbet yok</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">Taslak : </string>
+    <string name="label_failed_prefix">Gönderilemedi</string>
+    <string name="label_sending">Gönderiliyor...</string>
+    <string name="label_failed_tap_retry">Başarısız %1$s</string>
+    <string name="label_copy_otp">“%1$s” kopyala</string>
+    <string name="label_write_message">Bir mesaj yazın...</string>
+    <string name="label_to">Kime:</string>
+    <string name="label_search_contacts_hint">Ad, telefon numarası...</string>
+    <string name="hint_type_name_or_number">Bir ad veya numara yazın...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">Varsayılan SMS uygulaması yap</string>
+    <string name="desc_permission_default_sms">Mesaj gönderip almak için varsayılan SMS uygulamanız olarak ayarlayın.</string>
+    <string name="action_set_default_sms">Varsayılan yap</string>
+
+    <string name="title_permission_overlay">Diğer uygulamaların üzerinde göster</string>
+    <string name="desc_permission_overlay">Arama sonrası ekranının otomatik açılması için izin verin.</string>
+    <string name="action_allow_overlay">İzin ver</string>
+
+    <string name="title_permission_after_call">Arama Sonrası Ekran\nBilgilerini Göster</string>
+    <string name="label_show_notification">Bildirim göster</string>
+    <string name="desc_show_notification">Uygulamanın bildirim göndermesine izin verin.</string>
+    <string name="label_phone_permission">Telefon izni</string>
+    <string name="desc_phone_permission">Arama sona erdikten sonra ilgili ayrıntıları göstermek için gelen ve giden arama durumunuza erişiyoruz.</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">Arşivlendi</string>
+    <string name="menu_schedule_sms">SMS Planla</string>
+    <string name="menu_starred">Yıldızlı</string>
+    <string name="menu_backup_restore">Yedekle ve Geri Yükle</string>
+    <string name="menu_blocked">Engellendi</string>
+    <string name="menu_mark_all_read">Tümünü okundu işaretle</string>
+    <string name="menu_recycle_bin">Çöp kutusu</string>
+    <string name="menu_settings">Ayarlar</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">%1$02d seçili</string>
+    <string name="action_select_all">Tümünü seç</string>
+    <string name="action_close_selection">Seçimi kapat</string>
+    <string name="bar_archived">Arşivle</string>
+    <string name="bar_unarchive">Arşivden çıkar</string>
+    <string name="bar_menu">Menü</string>
+    <string name="menu_pin_to_top">Üste sabitle</string>
+    <string name="menu_unpin_from_top">Sabitlemeyi kaldır</string>
+    <string name="menu_mark_as_read">Okundu işaretle</string>
+    <string name="menu_mark_as_unread">Okunmadı işaretle</string>
+    <string name="menu_mute">Sessize al</string>
+    <string name="menu_unmute">Sesi aç</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">Evet</string>
+    <string name="dialog_no">Hayır</string>
+    <string name="dialog_archive_title">Sohbet arşivlensin mi?</string>
+    <string name="dialog_archive_message">Bu sohbeti arşivlemek istediğinize emin misiniz?</string>
+    <string name="dialog_unarchive_title">Arşivden çıkarılsın mı?</string>
+    <string name="dialog_unarchive_message">Bu sohbeti arşivden çıkarmak istediğinize emin misiniz?</string>
+    <string name="dialog_bin_title">Çöp kutusuna taşınsın mı?</string>
+    <string name="dialog_bin_message">Bu sohbet çöp kutusuna taşınacak.</string>
+    <string name="dialog_bin_option">Kalıcı olarak silinsin mi?</string>
+    <string name="dialog_block_title">Numaralar engellensin mi?</string>
+    <string name="dialog_block_message">Bu numaralardan artık mesaj almayacaksınız.</string>
+    <string name="dialog_block_option">Sohbeti de sil</string>
+    <string name="dialog_unblock_title">Engel kaldırılsın mı?</string>
+    <string name="dialog_unblock_message">Bu sohbetin engelini kaldırmak istediğinize emin misiniz?</string>
+    <string name="dialog_unblock_number_title">Numaranın engeli kaldırılsın mı?</string>
+    <string name="dialog_unblock_number_message">%1$s numarasından tekrar mesaj alacaksınız.</string>
+    <string name="dialog_add_blocked_title">Numara engelle</string>
+    <string name="hint_enter_phone_number">Telefon numarası girin</string>
+    <string name="dialog_try_again_title">Tekrar Dene</string>
+    <string name="dialog_try_again_message">Mesajınız gönderilemedi. Tekrar denemek için dokunun.</string>
+    <string name="action_try_again">Tekrar Dene</string>
+    <string name="empty_contacts">Kişi bulunamadı</string>
+    <string name="msg_contacts_permission_required">Kişilerinizi görmek için izin verin</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">Bu numaralardan artık mesaj almayacaksınız</string>
+    <string name="empty_blocked_messages">Engellenen mesaj yok</string>
+    <string name="empty_blocked_numbers_search">Eşleşen engellenen numara yok</string>
+    <string name="hint_search_blocked_numbers">Engellenen numaraları ara...</string>
+    <string name="label_contact_is_blocked">Kişi engellendi</string>
+    <string name="action_add_blocked_number">Engellenen numara ekle</string>
+    <string name="action_remove_blocked_number">Engellenen numarayı kaldır</string>
+    <string name="msg_number_blocked">Numara engellendi</string>
+    <string name="msg_number_unblocked">Engel kaldırıldı</string>
+    <string name="msg_number_already_blocked">Numara zaten engellenmiş</string>
+    <string name="msg_enter_valid_number">Lütfen bir telefon numarası girin</string>
+    <string name="msg_contact_unblocked">Kişi engeli kaldırıldı</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">%1$s ekranı yakında</string>
+    <string name="msg_all_marked_read">Tüm sohbetler okundu işaretlendi</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">Gönderilecek: %1$s</string>
+    <string name="menu_send_now">Şimdi gönder</string>
+    <string name="menu_copy">Kopyala</string>
+    <string name="menu_edit">Düzenle</string>
+    <string name="action_schedule_message">Mesaj planla</string>
+    <string name="label_schedule">Planla</string>
+    <string name="label_contacts">Kişiler</string>
+    <string name="label_schedule_for">Planlanan zaman</string>
+    <string name="dialog_share_contact_title">Kişiyi şu şekilde paylaş</string>
+    <string name="option_share_contact_file">Dosya</string>
+    <string name="option_share_contact_text">Metin</string>
+    <string name="title_edit_scheduled">Planlanan mesajı düzenle</string>
+    <string name="msg_message_scheduled">Mesaj %1$s için planlandı</string>
+    <string name="msg_schedule_future_required">Lütfen gelecek bir tarih ve saat seçin</string>
+    <string name="msg_enter_message_first">Önce bir mesaj yazın</string>
+    <string name="msg_copied">Panoya kopyalandı</string>
+    <string name="msg_scheduled_deleted">Planlanan mesaj silindi</string>
+    <string name="msg_scheduled_updated">Planlanan mesaj güncellendi</string>
+    <string name="label_scheduled_time">Planlanan zaman</string>
+    <string name="desc_schedule_options">Planlanan mesaj seçenekleri</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">Mesajları Yedekle ve Geri Yükle</string>
+    <string name="desc_backup_restore_messages">Mesajlar cihazınıza yedeklenebilir\nve istediğiniz zaman geri yüklenebilir</string>
+    <string name="action_message_backup">Yedekle</string>
+    <string name="action_restore_now">Şimdi geri yükle</string>
+    <string name="msg_backup_in_progress">Yedekleniyor…</string>
+    <string name="msg_backup_success">%1$d mesaj yedeklendi</string>
+    <string name="msg_backup_empty">Yedeklenecek mesaj yok</string>
+    <string name="msg_backup_failed">Yedekleme başarısız oldu</string>
+    <string name="msg_restore_in_progress">Geri yükleniyor…</string>
+    <string name="msg_restore_success">%1$d mesaj geri yüklendi</string>
+    <string name="msg_restore_up_to_date">Tüm mesajlar zaten cihazınızda</string>
+    <string name="msg_no_backup_found">Yedek bulunamadı</string>
+    <string name="msg_restore_failed">Geri yükleme başarısız oldu</string>
+    <string name="msg_default_sms_required_restore">Geri yüklemek için varsayılan SMS uygulaması yapın</string>
+    <string name="msg_sms_permission_required_backup">Yedeklemek için SMS izni verin</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">Boşalt</string>
+    <string name="action_empty">Boşalt</string>
+    <string name="action_restore">Geri yükle</string>
+    <string name="dialog_empty_bin_title">Boşalt</string>
+    <string name="dialog_empty_bin_message">Bu sohbeti kalıcı olarak silmek istediğinize emin misiniz?</string>
+    <string name="dialog_delete_conversation_title">Sohbet silinsin mi?</string>
+    <string name="dialog_delete_conversation_message">Bu sohbeti kalıcı olarak silmek istediğinize emin misiniz?</string>
+    <string name="dialog_restore_conversation_title">Sohbet geri yüklensin mi?</string>
+    <string name="dialog_restore_conversation_message">Silinen bu sohbeti geri yüklemek istediğinize emin misiniz?</string>
+    <string name="msg_moved_to_bin">Çöp kutusuna taşındı</string>
+    <string name="msg_moved_to_bin_plural">%1$d sohbet çöp kutusuna taşındı</string>
+    <string name="msg_restored_from_bin">Sohbet geri yüklendi</string>
+    <string name="msg_restored_from_bin_plural">%1$d sohbet geri yüklendi</string>
+    <string name="msg_permanently_deleted">Sohbet silindi</string>
+    <string name="msg_permanently_deleted_plural">%1$d sohbet silindi</string>
+    <string name="msg_bin_emptied">Çöp kutusu boşaltıldı</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">Kişiselleştirme</string>
+    <string name="settings_section_more_function">Diğer işlevler</string>
+    <string name="settings_section_general">Genel</string>
+    <string name="settings_select_language">Dil seç</string>
+    <string name="settings_theme_mode">Tema modu</string>
+    <string name="settings_font_size">Yazı tipi boyutu</string>
+    <string name="settings_after_call">Arama sonrası özellikler</string>
+    <string name="settings_swipe_actions">Kaydırma eylemleri</string>
+    <string name="settings_rate_us">Bizi değerlendirin</string>
+    <string name="settings_share_with_friends">Arkadaşlarla paylaş</string>
+    <string name="settings_privacy_policy">Gizlilik politikası</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">Açık mod</string>
+    <string name="theme_dark_mode">Koyu mod</string>
+    <string name="theme_system_default">Sistem varsayılanı</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">Küçük</string>
+    <string name="font_size_normal">Normal</string>
+    <string name="font_size_large">Büyük</string>
+    <string name="font_size_extra_large">Çok büyük</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">Cevapsız arama</string>
+    <string name="after_call_missed_desc">Cevapsız arama sonrası bilgiler</string>
+    <string name="after_call_no_answer_title">Yanıt yok</string>
+    <string name="after_call_no_answer_desc">Yanıtsız arama sonrası bilgiler</string>
+    <string name="after_call_complete_title">Tamamlanan arama</string>
+    <string name="after_call_complete_desc">Arama bittikten sonra bilgiler</string>
+    <string name="after_call_unknown_number">Bilinmeyen numara</string>
+    <string name="after_call_duration_label">Süre: %1$s</string>
+    <string name="after_call_quick_messages">Hızlı mesaj</string>
+    <string name="after_call_quick_reply_1">Yakında sizi geri arayacağım.</string>
+    <string name="after_call_quick_reply_2">Şu an konuşamıyorum. Ne oldu?</string>
+    <string name="after_call_quick_reply_3">Lütfen bana mesaj gönderin.</string>
+    <string name="after_call_channel_name">Arama sonrası bilgileri</string>
+    <string name="after_call_channel_desc">Arama bittikten sonra ayrıntıları ve hızlı eylemleri gösterir</string>
+    <string name="after_call_permission_title">Telefon ve arama kaydı erişimi</string>
+    <string name="after_call_permission_message">Arama sonrası ekranı için Telefon, Arama kaydı ve Bildirim izinlerini verin.</string>
+    <string name="after_call_permission_allow">İzin ver</string>
+    <string name="after_call_permission_required_msg">Gerekli izinler verilmedi.</string>
+    <string name="after_call_overlay_title">Diğer uygulamaların üzerinde göster</string>
+    <string name="after_call_overlay_message">Arama sonrası ekranının otomatik açılması için izin verin.</string>
+    <string name="after_call_overlay_later">Daha sonra</string>
+    <string name="after_call_overlay_open_settings">Ayarları aç</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">Sağa kaydır</string>
+    <string name="swipe_left_title">Sola kaydır</string>
+    <string name="swipe_right_dialog_title">Sağa Kaydır</string>
+    <string name="swipe_left_dialog_title">Sola Kaydır</string>
+    <string name="swipe_customize">Özelleştir</string>
+    <string name="swipe_action_none">Yok</string>
+    <string name="swipe_action_archive">Arşivle</string>
+    <string name="swipe_action_delete">Sil</string>
+    <string name="swipe_action_block">Engelle</string>
+    <string name="swipe_action_mark_read">Okundu işaretle</string>
+    <string name="swipe_action_mark_unread">Okunmadı işaretle</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">Yıldız ekle</string>
+    <string name="menu_unstar">Yıldızı kaldır</string>
+    <string name="menu_share">Paylaş</string>
+    <string name="menu_forward">İlet</string>
+    <string name="action_copy">Kopyala</string>
+    <string name="msg_starred">Mesaj yıldızlandı</string>
+    <string name="msg_unstarred">Yıldız kaldırıldı</string>
+    <string name="msg_unstarred_plural">%1$d yıldız kaldırıldı</string>
+    <string name="msg_deleted">Mesaj silindi</string>
+    <string name="msg_deleted_plural">%1$d mesaj silindi</string>
+    <string name="dialog_delete_message_title">Mesaj silinsin mi?</string>
+    <string name="dialog_delete_message_body">Seçilen mesajı silmek istediğinize emin misiniz?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">Dikkat: bu gönderen kişilerinizde yok</string>
+    <string name="dialog_unknown_link_message">Bilinmeyen gönderenden bir bağlantı. Açmak istiyor musunuz?</string>
+    <string name="action_open_link">Bağlantıyı aç</string>
+    <string name="dialog_harmful_link_title">Şüpheli bağlantı</string>
+    <string name="dialog_harmful_link_message">Bu bağlantı zararlı olabilir. Yalnızca güveniyorsanız devam edin.\n\n%1$s</string>
+    <string name="action_open_anyway">Yine de aç</string>
+    <string name="msg_no_browser_found">Bu bağlantıyı açacak uygulama yok</string>
+</resources>

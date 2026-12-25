@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tvSectionHeader"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fontFamily="@font/poppins_medium"
+    android:paddingStart="@dimen/screen_padding_horizontal"
+    android:paddingTop="14dp"
+    android:paddingEnd="@dimen/screen_padding_horizontal"
+    android:paddingBottom="6dp"
+    android:textColor="@color/color_text_secondary"
+    android:textSize="14sp"
+    tools:text="A" />

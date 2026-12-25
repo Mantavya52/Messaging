@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootDetails"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background">
+
+    <!-- Toolbar -->
+    <LinearLayout
+        android:id="@+id/toolbarDetails"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/toolbar_height"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="@dimen/screen_padding_horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="@dimen/touch_target_min"
+            android:layout_height="@dimen/touch_target_min"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_back"
+            android:padding="13dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_back"
+            app:tint="@color/color_icon_tint" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/TextAppearance.Messaging.ToolbarTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:text="@string/title_details" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbarDetails">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_padding_horizontal"
+            android:paddingTop="18dp"
+            android:paddingEnd="@dimen/screen_padding_horizontal"
+            android:paddingBottom="@dimen/spacing_xxl">
+
+            <!-- Large centered avatar (initial letter for saved contact, placeholder otherwise) -->
+            <FrameLayout
+                android:layout_width="88dp"
+                android:layout_height="88dp">
+
+                <TextView
+                    android:id="@+id/tvAvatarLetter"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_avatar_circle"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:textColor="@color/color_text_avatar_initial"
+                    android:textSize="36sp"
+                    android:textStyle="bold"
+                    android:visibility="gone"
+                    tools:text="G"
+                    tools:visibility="visible" />
+
+                <ImageView
+                    android:id="@+id/ivAvatarPlaceholder"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_avatar_placeholder" />
+
+            </FrameLayout>
+
+            <!-- Contact name / Phone number / Company sender ID -->
+            <TextView
+                android:id="@+id/tvDisplayName"
+                style="@style/TextAppearance.Messaging.ScreenTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center"
+                android:textColor="@color/color_text_primary"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                tools:text="Courtney Henry" />
+
+            <!-- 4 Quick Action Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <!-- Call -->
+                <LinearLayout
+                    android:id="@+id/actionCall"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+
+                    <ImageView
+                        android:id="@+id/ivActionCall"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="@drawable/bg_action_tile"
+                        android:contentDescription="@string/action_call"
+                        android:padding="13dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_call"
+                        app:tint="@color/color_icon_tint" />
+
+                    <TextView
+                        android:id="@+id/tvActionCall"
+                        style="@style/TextAppearance.Messaging.Body"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/action_call"
+                        android:textColor="@color/color_text_primary"
+                        android:textSize="13sp" />
+
+                </LinearLayout>
+
+                <!-- Message (placeholder icon ic_info until ic_message is exported from Figma) -->
+                <LinearLayout
+                    android:id="@+id/actionMessage"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+
+                    <ImageView
+                        android:id="@+id/ivActionMessage"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:contentDescription="@string/action_message"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_message"/>
+
+                    <TextView
+                        android:id="@+id/tvActionMessage"
+                        style="@style/TextAppearance.Messaging.Body"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/action_message"
+                        android:textColor="@color/color_text_primary"
+                        android:textSize="13sp" />
+
+                </LinearLayout>
+
+                <!-- Edit (saved contact) / Add (unsaved number or disabled company ID) -->
+                <LinearLayout
+                    android:id="@+id/actionEditOrAdd"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+
+                    <!-- Uses ic_edit (which includes its rounded tile background) as placeholder for ic_add_contact until exported -->
+                    <ImageView
+                        android:id="@+id/ivActionEditOrAdd"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:contentDescription="@string/action_edit"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_add_contact" />
+
+                    <TextView
+                        android:id="@+id/tvActionEditOrAdd"
+                        style="@style/TextAppearance.Messaging.Body"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/action_edit"
+                        android:textColor="@color/color_text_primary"
+                        android:textSize="13sp" />
+
+                </LinearLayout>
+
+                <!-- Block / Unblock -->
+                <LinearLayout
+                    android:id="@+id/actionBlock"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+
+                    <ImageView
+                        android:id="@+id/ivActionBlock"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:contentDescription="@string/action_block"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_action_block" />
+
+                    <TextView
+                        android:id="@+id/tvActionBlock"
+                        style="@style/TextAppearance.Messaging.Body"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/action_block"
+                        android:textColor="@color/color_text_primary"
+                        android:textSize="13sp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Dashed Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/divider_dashed"
+                android:layerType="software" />
+
+            <!-- Phone Number Row (hidden for company sender IDs) -->
+            <LinearLayout
+                android:id="@+id/rowPhoneNumber"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_call"
+                    app:tint="@color/color_icon_tint" />
+
+                <TextView
+                    android:id="@+id/tvPhoneNumber"
+                    style="@style/TextAppearance.Messaging.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="18dp"
+                    android:layout_weight="1"
+                    android:textColor="@color/color_text_primary"
+                    android:textSize="16sp"
+                    tools:text="+1 485 059 5XXX" />
+
+                <ImageButton
+                    android:id="@+id/btnCopyNumber"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/action_copy"
+                    android:padding="9dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_copy"
+                    app:tint="@color/color_primary" />
+
+            </LinearLayout>
+
+            <!-- Archive / Unarchive Row -->
+            <LinearLayout
+                android:id="@+id/rowArchive"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/ivArchiveIcon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_action_archive"
+                    app:tint="@color/color_icon_tint" />
+
+                <TextView
+                    android:id="@+id/tvArchiveLabel"
+                    style="@style/TextAppearance.Messaging.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="18dp"
+                    android:layout_weight="1"
+                    android:text="@string/action_archive"
+                    android:textColor="@color/color_text_primary"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <!-- Delete Conversation Row -->
+            <LinearLayout
+                android:id="@+id/rowDelete"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_action_delete"
+                    app:tint="@color/color_icon_tint" />
+
+                <TextView
+                    android:id="@+id/tvDeleteLabel"
+                    style="@style/TextAppearance.Messaging.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="18dp"
+                    android:layout_weight="1"
+                    android:text="@string/action_delete_conversation"
+                    android:textColor="@color/color_text_primary"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

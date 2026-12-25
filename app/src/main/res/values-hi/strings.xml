@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">संदेश</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">वापस</string>
+    <string name="action_search">खोजें</string>
+    <string name="action_more">अधिक विकल्प</string>
+    <string name="action_done">हो गया</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_delete">हटाएं</string>
+    <string name="action_archive">आर्काइव करें</string>
+    <string name="action_unarchive">अनआर्काइव करें</string>
+    <string name="action_share">साझा करें</string>
+    <string name="action_block">ब्लॉक करें</string>
+    <string name="action_unblock">अनब्लॉक करें</string>
+    <string name="action_call">कॉल करें</string>
+    <string name="action_message">संदेश</string>
+    <string name="action_edit">संपादित करें</string>
+    <string name="action_add">जोड़ें</string>
+    <string name="action_delete_conversation">वार्तालाप हटाएं</string>
+    <string name="action_new_message">नया संदेश</string>
+    <string name="action_agree_continue">सहमत हों और जारी रखें</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">संदेश</string>
+    <string name="title_select_language">भाषा चुनें</string>
+    <string name="tap_to_continue">जारी रखने के लिए टैप करें</string>
+    <string name="title_set_default_sms">डिफ़ॉल्ट SMS ऐप के रूप में सेट करें</string>
+    <string name="title_archived">आर्काइव किए गए</string>
+    <string name="title_starred">स्टार किए गए</string>
+    <string name="title_blocked">ब्लॉक किए गए</string>
+    <string name="title_blocked_numbers">ब्लॉक किए गए नंबर</string>
+    <string name="title_blocked_messages">ब्लॉक किए गए संदेश</string>
+    <string name="title_schedule_messages">संदेश शेड्यूल करें</string>
+    <string name="title_recycle_bin">रीसायकल बिन</string>
+    <string name="title_backup_restore">बैकअप और रीस्टोर</string>
+    <string name="title_settings">सेटिंग्स</string>
+    <string name="title_theme_mode">थीम मोड</string>
+    <string name="title_font_size">फ़ॉन्ट आकार</string>
+    <string name="title_after_call">कॉल के बाद की सुविधाएं</string>
+    <string name="title_swipe_actions">स्वाइप क्रियाएं</string>
+    <string name="title_details">विवरण</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">आपके आर्काइव किए गए वार्तालाप यहां दिखाई देंगे</string>
+    <string name="empty_starred">आपके स्टार किए गए संदेश यहां दिखाई देंगे</string>
+    <string name="empty_scheduled">आप जिस समय चाहें, ठीक उसी समय स्वचालित रूप से संदेश भेजें</string>
+    <string name="empty_blocked_numbers">कोई ब्लॉक किया गया नंबर उपलब्ध नहीं है</string>
+    <string name="empty_recycle_bin">कोई हटाया गया वार्तालाप उपलब्ध नहीं है</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">ड्राफ़्ट : </string>
+    <string name="label_failed_prefix">भेजने में विफल</string>
+    <string name="label_sending">भेजा जा रहा है...</string>
+    <string name="label_failed_tap_retry">विफल %1$s</string>
+    <string name="label_copy_otp">“%1$s” कॉपी करें</string>
+    <string name="label_write_message">संदेश लिखें...</string>
+    <string name="label_to">प्रति:</string>
+    <string name="label_search_contacts_hint">नाम, फ़ोन नंबर टाइप करें...</string>
+    <string name="hint_type_name_or_number">नाम या नंबर टाइप करें...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">SMS ऐप को डिफ़ॉल्ट ऐप सेट करें</string>
+    <string name="desc_permission_default_sms">संदेश भेजने और प्राप्त करने के लिए, इसे अपना डिफ़ॉल्ट SMS ऐप सेट करें।</string>
+    <string name="action_set_default_sms">डिफ़ॉल्ट SMS ऐप सेट करें</string>
+
+    <string name="title_permission_overlay">अन्य ऐप्स के ऊपर दिखाएं</string>
+    <string name="desc_permission_overlay">संदेश ऐप को अन्य ऐप्स के ऊपर दिखाने की अनुमति दें ताकि कॉल समाप्त होने पर आफ्टर-कॉल स्क्रीन स्वतः खुल सके।</string>
+    <string name="action_allow_overlay">अनुमति दें</string>
+
+    <string name="title_permission_after_call">कॉल के बाद की स्क्रीन\nजानकारी दिखाएं</string>
+    <string name="label_show_notification">सूचना दिखाएं</string>
+    <string name="desc_show_notification">ऐप को सूचनाएं पोस्ट करने की अनुमति दें।</string>
+    <string name="label_phone_permission">फ़ोन अनुमति</string>
+    <string name="desc_phone_permission">कॉल गतिविधि की निगरानी करने और कॉल के बाद की स्क्रीन जानकारी प्रदर्शित करने के लिए हम आने वाली और जाने वाली दोनों कॉलों के दौरान आपकी कॉल स्थिति तक पहुंचते हैं। यह सुविधा कॉल समाप्त होने के बाद आपको प्रासंगिक कॉल विवरण प्रदान करके कॉल प्रबंधन में सुधार करती है।</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">आर्काइव किए गए</string>
+    <string name="menu_schedule_sms">SMS शेड्यूल करें</string>
+    <string name="menu_starred">स्टार किए गए</string>
+    <string name="menu_backup_restore">बैकअप और रीस्टोर</string>
+    <string name="menu_blocked">ब्लॉक किए गए</string>
+    <string name="menu_mark_all_read">सभी को पढ़ा हुआ चिह्नित करें</string>
+    <string name="menu_recycle_bin">रीसायकल बिन</string>
+    <string name="menu_settings">सेटिंग्स</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">%1$02d चयनित</string>
+    <string name="action_select_all">सभी चुनें</string>
+    <string name="action_close_selection">चयन बंद करें</string>
+    <string name="bar_archived">आर्काइव</string>
+    <string name="bar_unarchive">अनआर्काइव</string>
+    <string name="bar_menu">मेनू</string>
+    <string name="menu_pin_to_top">शीर्ष पर पिन करें</string>
+    <string name="menu_unpin_from_top">शीर्ष से अनपिन करें</string>
+    <string name="menu_mark_as_read">पढ़ा हुआ चिह्नित करें</string>
+    <string name="menu_mark_as_unread">अपठित चिह्नित करें</string>
+    <string name="menu_mute">म्यूट करें</string>
+    <string name="menu_unmute">अनम्यूट करें</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">हां</string>
+    <string name="dialog_no">नहीं</string>
+    <string name="dialog_archive_title">वार्तालाप आर्काइव करें?</string>
+    <string name="dialog_archive_message">क्या आप वाकई इस वार्तालाप को आर्काइव करना चाहते हैं?</string>
+    <string name="dialog_unarchive_title">वार्तालाप अनआर्काइव करें?</string>
+    <string name="dialog_unarchive_message">क्या आप वाकई इस वार्तालाप को अनआर्काइव करना चाहते हैं?</string>
+    <string name="dialog_bin_title">बिन में ले जाएं?</string>
+    <string name="dialog_bin_message">यह वार्तालाप रीसायकल बिन में ले जाया जाएगा।</string>
+    <string name="dialog_bin_option">स्थायी रूप से हटाएं?</string>
+    <string name="dialog_block_title">नंबर ब्लॉक करें?</string>
+    <string name="dialog_block_message">आपको इस नंबर से अब कोई संदेश नहीं मिलेगा।</string>
+    <string name="dialog_block_option">वार्तालाप भी हटाएं</string>
+    <string name="dialog_unblock_title">वार्तालाप अनब्लॉक करें?</string>
+    <string name="dialog_unblock_message">क्या आप वाकई इस वार्तालाप को अनब्लॉक करना चाहते हैं?</string>
+    <string name="dialog_unblock_number_title">नंबर अनब्लॉक करें?</string>
+    <string name="dialog_unblock_number_message">आपको फिर से %1$s से संदेश मिलने लगेंगे।</string>
+    <string name="dialog_add_blocked_title">नंबर ब्लॉक करें</string>
+    <string name="hint_enter_phone_number">फ़ोन नंबर दर्ज करें</string>
+    <string name="dialog_try_again_title">पुनः प्रयास करें</string>
+    <string name="dialog_try_again_message">आपका संदेश नहीं भेजा गया। पुनः भेजने के लिए पुनः प्रयास करें पर टैप करें।</string>
+    <string name="action_try_again">पुनः प्रयास करें</string>
+    <string name="empty_contacts">कोई संपर्क नहीं मिला</string>
+    <string name="msg_contacts_permission_required">अपने संपर्क देखने के लिए संपर्क अनुमति दें</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">आपको इस नंबर से अब कोई संदेश नहीं मिलेगा</string>
+    <string name="empty_blocked_messages">कोई ब्लॉक किया गया संदेश उपलब्ध नहीं है</string>
+    <string name="empty_blocked_numbers_search">कोई मिलान करने वाला ब्लॉक किया गया नंबर नहीं</string>
+    <string name="hint_search_blocked_numbers">ब्लॉक किए गए नंबर खोजें...</string>
+    <string name="label_contact_is_blocked">संपर्क ब्लॉक है</string>
+    <string name="action_add_blocked_number">ब्लॉक किया गया नंबर जोड़ें</string>
+    <string name="action_remove_blocked_number">ब्लॉक किया गया नंबर हटाएं</string>
+    <string name="msg_number_blocked">नंबर ब्लॉक किया गया</string>
+    <string name="msg_number_unblocked">नंबर अनब्लॉक किया गया</string>
+    <string name="msg_number_already_blocked">नंबर पहले से ब्लॉक है</string>
+    <string name="msg_enter_valid_number">कृपया एक फ़ोन नंबर दर्ज करें</string>
+    <string name="msg_contact_unblocked">संपर्क अनब्लॉक किया गया</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">%1$s स्क्रीन जल्द आ रही है</string>
+    <string name="msg_all_marked_read">सभी वार्तालापों को पढ़ा हुआ चिह्नित किया गया</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">भेजा जाएगा: %1$s</string>
+    <string name="menu_send_now">अभी भेजें</string>
+    <string name="menu_copy">कॉपी करें</string>
+    <string name="menu_edit">संपादित करें</string>
+    <string name="action_schedule_message">संदेश शेड्यूल करें</string>
+    <string name="label_schedule">शेड्यूल</string>
+    <string name="label_contacts">संपर्क</string>
+    <string name="label_schedule_for">के लिए शेड्यूल करें</string>
+    <string name="dialog_share_contact_title">संपर्क इस रूप में साझा करें</string>
+    <string name="option_share_contact_file">फ़ाइल</string>
+    <string name="option_share_contact_text">टेक्स्ट</string>
+    <string name="title_edit_scheduled">शेड्यूल किया गया संदेश संपादित करें</string>
+    <string name="msg_message_scheduled">संदेश %1$s के लिए शेड्यूल किया गया</string>
+    <string name="msg_schedule_future_required">कृपया भविष्य की तारीख और समय चुनें</string>
+    <string name="msg_enter_message_first">शेड्यूल करने के लिए पहले संदेश लिखें</string>
+    <string name="msg_copied">क्लिपबोर्ड पर कॉपी किया गया</string>
+    <string name="msg_scheduled_deleted">शेड्यूल किया गया संदेश हटाया गया</string>
+    <string name="msg_scheduled_updated">शेड्यूल किया गया संदेश अपडेट किया गया</string>
+    <string name="label_scheduled_time">शेड्यूल किया गया समय</string>
+    <string name="desc_schedule_options">शेड्यूल किए गए संदेश विकल्प</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">संदेशों का बैकअप और रीस्टोर</string>
+    <string name="desc_backup_restore_messages">संदेशों का बैकअप आपके डिवाइस पर लिया जा सकता है\nऔर किसी भी समय पुनर्प्राप्त किया जा सकता है</string>
+    <string name="action_message_backup">संदेश बैकअप</string>
+    <string name="action_restore_now">अभी रीस्टोर करें</string>
+    <string name="msg_backup_in_progress">संदेशों का बैकअप लिया जा रहा है…</string>
+    <string name="msg_backup_success">%1$d संदेशों का बैकअप लिया गया</string>
+    <string name="msg_backup_empty">बैकअप लेने के लिए कोई संदेश उपलब्ध नहीं है</string>
+    <string name="msg_backup_failed">बैकअप विफल रहा। कृपया पुनः प्रयास करें</string>
+    <string name="msg_restore_in_progress">संदेश रीस्टोर किए जा रहे हैं…</string>
+    <string name="msg_restore_success">%1$d संदेश रीस्टोर किए गए</string>
+    <string name="msg_restore_up_to_date">सभी बैकअप किए गए संदेश पहले से ही आपके डिवाइस पर हैं</string>
+    <string name="msg_no_backup_found">इस डिवाइस पर कोई बैकअप नहीं मिला</string>
+    <string name="msg_restore_failed">रीस्टोर विफल रहा। कृपया पुनः प्रयास करें</string>
+    <string name="msg_default_sms_required_restore">संदेश रीस्टोर करने के लिए संदेश ऐप को डिफ़ॉल्ट SMS ऐप सेट करें</string>
+    <string name="msg_sms_permission_required_backup">संदेशों का बैकअप लेने के लिए SMS अनुमति दें</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">खाली करें</string>
+    <string name="action_empty">खाली करें</string>
+    <string name="action_restore">रीस्टोर करें</string>
+    <string name="dialog_empty_bin_title">खाली करें</string>
+    <string name="dialog_empty_bin_message">क्या आप वाकई इस वार्तालाप को स्थायी रूप से हटाना चाहते हैं?</string>
+    <string name="dialog_delete_conversation_title">वार्तालाप हटाएं?</string>
+    <string name="dialog_delete_conversation_message">क्या आप वाकई इस वार्तालाप को स्थायी रूप से हटाना चाहते हैं?</string>
+    <string name="dialog_restore_conversation_title">वार्तालाप रीस्टोर करें?</string>
+    <string name="dialog_restore_conversation_message">क्या आप वाकई उस वार्तालाप को रीस्टोर करना चाहते हैं जो हटाया गया था?</string>
+    <string name="msg_moved_to_bin">वार्तालाप रीसायकल बिन में ले जाया गया</string>
+    <string name="msg_moved_to_bin_plural">%1$d वार्तालाप रीसायकल बिन में ले जाए गए</string>
+    <string name="msg_restored_from_bin">वार्तालाप रीस्टोर किया गया</string>
+    <string name="msg_restored_from_bin_plural">%1$d वार्तालाप रीस्टोर किए गए</string>
+    <string name="msg_permanently_deleted">वार्तालाप हटाया गया</string>
+    <string name="msg_permanently_deleted_plural">%1$d वार्तालाप हटाए गए</string>
+    <string name="msg_bin_emptied">रीसायकल बिन खाली किया गया</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">वैयक्तिकरण</string>
+    <string name="settings_section_more_function">अधिक सुविधाएं</string>
+    <string name="settings_section_general">सामान्य</string>
+    <string name="settings_select_language">भाषा चुनें</string>
+    <string name="settings_theme_mode">थीम मोड</string>
+    <string name="settings_font_size">फ़ॉन्ट आकार</string>
+    <string name="settings_after_call">कॉल के बाद की सुविधाएं</string>
+    <string name="settings_swipe_actions">स्वाइप क्रियाएं</string>
+    <string name="settings_rate_us">हमें रेट करें</string>
+    <string name="settings_share_with_friends">दोस्तों के साथ साझा करें</string>
+    <string name="settings_privacy_policy">गोपनीयता नीति</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">लाइट मोड</string>
+    <string name="theme_dark_mode">डार्क मोड</string>
+    <string name="theme_system_default">सिस्टम डिफ़ॉल्ट</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">छोटा</string>
+    <string name="font_size_normal">सामान्य</string>
+    <string name="font_size_large">बड़ा</string>
+    <string name="font_size_extra_large">अतिरिक्त बड़ा</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">मिस्ड कॉल</string>
+    <string name="after_call_missed_desc">मिस्ड कॉल के बाद कॉल जानकारी</string>
+    <string name="after_call_no_answer_title">कोई उत्तर नहीं</string>
+    <string name="after_call_no_answer_desc">अनुत्तरित कॉल के बाद कॉल जानकारी</string>
+    <string name="after_call_complete_title">पूर्ण कॉल</string>
+    <string name="after_call_complete_desc">कॉल समाप्त होने के बाद कॉल जानकारी</string>
+    <string name="after_call_unknown_number">अज्ञात नंबर</string>
+    <string name="after_call_duration_label">अवधि: %1$s</string>
+    <string name="after_call_quick_messages">त्वरित संदेश</string>
+    <string name="after_call_quick_reply_1">मैं आपको जल्द ही वापस कॉल करूंगा।</string>
+    <string name="after_call_quick_reply_2">अभी बात नहीं कर सकता। क्या बात है?</string>
+    <string name="after_call_quick_reply_3">कृपया मुझे एक संदेश भेजें।</string>
+    <string name="after_call_channel_name">कॉल के बाद की जानकारी</string>
+    <string name="after_call_channel_desc">कॉल समाप्त होने पर कॉल विवरण और त्वरित क्रियाएं दिखाता है</string>
+    <string name="after_call_permission_title">फ़ोन और कॉल लॉग एक्सेस की अनुमति दें</string>
+    <string name="after_call_permission_message">मिस्ड, अनुत्तरित और पूर्ण कॉलों का पता लगाने और आफ्टर-कॉल स्क्रीन दिखाने के लिए कृपया फ़ोन, कॉल लॉग और सूचना अनुमति दें।</string>
+    <string name="after_call_permission_allow">अनुमति दें</string>
+    <string name="after_call_permission_required_msg">आवश्यक अनुमतियां नहीं दी गईं। आफ्टर-कॉल सुविधा सक्षम नहीं की जा सकी।</string>
+    <string name="after_call_overlay_title">अन्य ऐप्स के ऊपर दिखाएं</string>
+    <string name="after_call_overlay_message">संदेश ऐप को अन्य ऐप्स के ऊपर दिखाने की अनुमति दें ताकि कॉल समाप्त होते ही आफ्टर-कॉल स्क्रीन स्वतः खुल सके।</string>
+    <string name="after_call_overlay_later">बाद में</string>
+    <string name="after_call_overlay_open_settings">सेटिंग्स खोलें</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">दायां स्वाइप</string>
+    <string name="swipe_left_title">बायां स्वाइप</string>
+    <string name="swipe_right_dialog_title">दायां स्वाइप</string>
+    <string name="swipe_left_dialog_title">बायां स्वाइप</string>
+    <string name="swipe_customize">कस्टमाइज़ करें</string>
+    <string name="swipe_action_none">कोई नहीं</string>
+    <string name="swipe_action_archive">आर्काइव</string>
+    <string name="swipe_action_delete">हटाएं</string>
+    <string name="swipe_action_block">ब्लॉक</string>
+    <string name="swipe_action_mark_read">पढ़ा हुआ चिह्नित करें</string>
+    <string name="swipe_action_mark_unread">अपठित चिह्नित करें</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">स्टार करें</string>
+    <string name="menu_unstar">अनस्टार करें</string>
+    <string name="menu_share">साझा करें</string>
+    <string name="menu_forward">फ़ॉरवर्ड करें</string>
+    <string name="action_copy">कॉपी करें</string>
+    <string name="msg_starred">संदेश स्टार किया गया</string>
+    <string name="msg_unstarred">संदेश अनस्टार किया गया</string>
+    <string name="msg_unstarred_plural">%1$d संदेश अनस्टार किए गए</string>
+    <string name="msg_deleted">संदेश हटाया गया</string>
+    <string name="msg_deleted_plural">%1$d संदेश हटाए गए</string>
+    <string name="dialog_delete_message_title">संदेश हटाएं?</string>
+    <string name="dialog_delete_message_body">क्या आप वाकई चयनित संदेश को हटाना चाहते हैं?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">सावधानी: यह प्रेषक आपके संपर्कों में नहीं है</string>
+    <string name="dialog_unknown_link_message">यह लिंक किसी अज्ञात प्रेषक से है। क्या आप वाकई इसे खोलना चाहते हैं?</string>
+    <string name="action_open_link">लिंक खोलें</string>
+    <string name="dialog_harmful_link_title">संदिग्ध लिंक</string>
+    <string name="dialog_harmful_link_message">यह लिंक हानिकारक हो सकता है या आपकी व्यक्तिगत जानकारी चुराने का प्रयास कर सकता है। तभी जारी रखें जब आप प्रेषक पर भरोसा करते हों।\n\n%1$s</string>
+    <string name="action_open_anyway">फिर भी खोलें</string>
+    <string name="msg_no_browser_found">इस लिंक को खोलने के लिए कोई ऐप उपलब्ध नहीं है</string>
+</resources>

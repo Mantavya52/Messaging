@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Повідомлення</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Назад</string>
+    <string name="action_search">Пошук</string>
+    <string name="action_more">Інші опції</string>
+    <string name="action_done">Готово</string>
+    <string name="action_cancel">Скасувати</string>
+    <string name="action_save">Зберегти</string>
+    <string name="action_delete">Видалити</string>
+    <string name="action_archive">Архівувати</string>
+    <string name="action_unarchive">Розархівувати</string>
+    <string name="action_share">Поділитися</string>
+    <string name="action_block">Заблокувати</string>
+    <string name="action_unblock">Розблокувати</string>
+    <string name="action_call">Подзвонити</string>
+    <string name="action_message">Повідомлення</string>
+    <string name="action_edit">Редагувати</string>
+    <string name="action_add">Додати</string>
+    <string name="action_delete_conversation">Видалити бесіду</string>
+    <string name="action_new_message">Нове повідомлення</string>
+    <string name="action_agree_continue">Погодитись і продовжити</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">Повідомлення</string>
+    <string name="title_select_language">Виберіть мову</string>
+    <string name="tap_to_continue">Торкніться, щоб продовжити</string>
+    <string name="title_set_default_sms">Зробити SMS-додатком за замовчуванням</string>
+    <string name="title_archived">Архів</string>
+    <string name="title_starred">Із зірочкою</string>
+    <string name="title_blocked">Заблоковані</string>
+    <string name="title_blocked_numbers">Заблоковані номери</string>
+    <string name="title_blocked_messages">Заблоковані повідомлення</string>
+    <string name="title_schedule_messages">Заплановані повідомлення</string>
+    <string name="title_recycle_bin">Кошик</string>
+    <string name="title_backup_restore">Резервна копія</string>
+    <string name="title_settings">Налаштування</string>
+    <string name="title_theme_mode">Тема</string>
+    <string name="title_font_size">Розмір шрифту</string>
+    <string name="title_after_call">Функції після дзвінка</string>
+    <string name="title_swipe_actions">Дії свайпом</string>
+    <string name="title_details">Деталі</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">Тут з\'являться архівні бесіди</string>
+    <string name="empty_starred">Тут з\'являться повідомлення із зірочкою</string>
+    <string name="empty_scheduled">Автоматично надсилайте повідомлення точно в потрібний час</string>
+    <string name="empty_blocked_numbers">Немає заблокованих номерів</string>
+    <string name="empty_recycle_bin">Немає видалених бесід</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">Чернетка : </string>
+    <string name="label_failed_prefix">Не надіслано</string>
+    <string name="label_sending">Надсилання...</string>
+    <string name="label_failed_tap_retry">Помилка %1$s</string>
+    <string name="label_copy_otp">Копіювати “%1$s”</string>
+    <string name="label_write_message">Написати повідомлення...</string>
+    <string name="label_to">Кому:</string>
+    <string name="label_search_contacts_hint">Ім\'я, номер телефону...</string>
+    <string name="hint_type_name_or_number">Введіть ім\'я або номер...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">Зробити додатком SMS за замовчуванням</string>
+    <string name="desc_permission_default_sms">Щоб надсилати й отримувати повідомлення, зробіть його додатком за замовчуванням.</string>
+    <string name="action_set_default_sms">Зробити основним</string>
+
+    <string name="title_permission_overlay">Поверх інших додатків</string>
+    <string name="desc_permission_overlay">Дозвольте показ поверх інших додатків для автоматичного відкриття екрана після дзвінка.</string>
+    <string name="action_allow_overlay">Дозволити</string>
+
+    <string name="title_permission_after_call">Показувати інформацію\nпісля дзвінка</string>
+    <string name="label_show_notification">Показувати сповіщення</string>
+    <string name="desc_show_notification">Дозволити додатку надсилати сповіщення.</string>
+    <string name="label_phone_permission">Дозвіл телефону</string>
+    <string name="desc_phone_permission">Ми отримуємо доступ до статусу вхідних і вихідних дзвінків для показу деталей після завершення.</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">Архів</string>
+    <string name="menu_schedule_sms">Запланувати SMS</string>
+    <string name="menu_starred">Із зірочкою</string>
+    <string name="menu_backup_restore">Резервна копія</string>
+    <string name="menu_blocked">Заблоковані</string>
+    <string name="menu_mark_all_read">Позначити все прочитаним</string>
+    <string name="menu_recycle_bin">Кошик</string>
+    <string name="menu_settings">Налаштування</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">Вибрано: %1$02d</string>
+    <string name="action_select_all">Вибрати все</string>
+    <string name="action_close_selection">Закрити вибір</string>
+    <string name="bar_archived">Архів</string>
+    <string name="bar_unarchive">Розархівувати</string>
+    <string name="bar_menu">Меню</string>
+    <string name="menu_pin_to_top">Закріпити</string>
+    <string name="menu_unpin_from_top">Відкріпити</string>
+    <string name="menu_mark_as_read">Прочитано</string>
+    <string name="menu_mark_as_unread">Непрочитано</string>
+    <string name="menu_mute">Без звуку</string>
+    <string name="menu_unmute">Зі звуком</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">Так</string>
+    <string name="dialog_no">Ні</string>
+    <string name="dialog_archive_title">Архівувати бесіду?</string>
+    <string name="dialog_archive_message">Справді архівувати цю бесіду?</string>
+    <string name="dialog_unarchive_title">Розархівувати бесіду?</string>
+    <string name="dialog_unarchive_message">Справді розархівувати цю бесіду?</string>
+    <string name="dialog_bin_title">Перемістити в кошик?</string>
+    <string name="dialog_bin_message">Цю бесіду буде переміщено в кошик.</string>
+    <string name="dialog_bin_option">Видалити назавжди?</string>
+    <string name="dialog_block_title">Заблокувати номери?</string>
+    <string name="dialog_block_message">Ви більше не отримуватимете повідомлень із цих номерів.</string>
+    <string name="dialog_block_option">Також видалити бесіду</string>
+    <string name="dialog_unblock_title">Розблокувати бесіду?</string>
+    <string name="dialog_unblock_message">Справді розблокувати цю бесіду?</string>
+    <string name="dialog_unblock_number_title">Розблокувати номер?</string>
+    <string name="dialog_unblock_number_message">Ви знову отримуватимете повідомлення від %1$s.</string>
+    <string name="dialog_add_blocked_title">Заблокувати номер</string>
+    <string name="hint_enter_phone_number">Введіть номер телефону</string>
+    <string name="dialog_try_again_title">Повторити</string>
+    <string name="dialog_try_again_message">Повідомлення не надіслано. Натисніть, щоб повторити.</string>
+    <string name="action_try_again">Повторити</string>
+    <string name="empty_contacts">Контакти не знайдено</string>
+    <string name="msg_contacts_permission_required">Надайте доступ до контактів для перегляду</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">Ви більше не отримуватимете повідомлень із цих номерів</string>
+    <string name="empty_blocked_messages">Немає заблокованих повідомлень</string>
+    <string name="empty_blocked_numbers_search">Немає збігів</string>
+    <string name="hint_search_blocked_numbers">Пошук заблокованих номерів...</string>
+    <string name="label_contact_is_blocked">Контакт заблоковано</string>
+    <string name="action_add_blocked_number">Додати номер</string>
+    <string name="action_remove_blocked_number">Видалити номер</string>
+    <string name="msg_number_blocked">Номер заблоковано</string>
+    <string name="msg_number_unblocked">Номер розблоковано</string>
+    <string name="msg_number_already_blocked">Номер уже заблоковано</string>
+    <string name="msg_enter_valid_number">Введіть номер телефону</string>
+    <string name="msg_contact_unblocked">Контакт розблоковано</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">Екран %1$s незабаром</string>
+    <string name="msg_all_marked_read">Усі бесіди позначено прочитаними</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">Буде надіслано: %1$s</string>
+    <string name="menu_send_now">Надіслати зараз</string>
+    <string name="menu_copy">Копіювати</string>
+    <string name="menu_edit">Редагувати</string>
+    <string name="action_schedule_message">Запланувати повідомлення</string>
+    <string name="label_schedule">Запланувати</string>
+    <string name="label_contacts">Контакти</string>
+    <string name="label_schedule_for">Надіслати о</string>
+    <string name="dialog_share_contact_title">Поділитися контактом як</string>
+    <string name="option_share_contact_file">Файл</string>
+    <string name="option_share_contact_text">Текст</string>
+    <string name="title_edit_scheduled">Редагувати заплановане повідомлення</string>
+    <string name="msg_message_scheduled">Заплановано на %1$s</string>
+    <string name="msg_schedule_future_required">Виберіть майбутню дату та час</string>
+    <string name="msg_enter_message_first">Спочатку напишіть повідомлення</string>
+    <string name="msg_copied">Скопійовано</string>
+    <string name="msg_scheduled_deleted">Заплановане повідомлення видалено</string>
+    <string name="msg_scheduled_updated">Заплановане повідомлення оновлено</string>
+    <string name="label_scheduled_time">Запланований час</string>
+    <string name="desc_schedule_options">Параметри запланованого повідомлення</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">Резервне копіювання і відновлення</string>
+    <string name="desc_backup_restore_messages">Повідомлення можна зберегти на пристрої\nта відновити будь-коли</string>
+    <string name="action_message_backup">Створити копію</string>
+    <string name="action_restore_now">Відновити зараз</string>
+    <string name="msg_backup_in_progress">Створення копії…</string>
+    <string name="msg_backup_success">Збережено повідомлень: %1$d</string>
+    <string name="msg_backup_empty">Немає повідомлень для копіювання</string>
+    <string name="msg_backup_failed">Помилка копіювання</string>
+    <string name="msg_restore_in_progress">Відновлення…</string>
+    <string name="msg_restore_success">Відновлено повідомлень: %1$d</string>
+    <string name="msg_restore_up_to_date">Усі повідомлення вже на пристрої</string>
+    <string name="msg_no_backup_found">Резервну копію не знайдено</string>
+    <string name="msg_restore_failed">Помилка відновлення</string>
+    <string name="msg_default_sms_required_restore">Зробіть додатком SMS за замовчуванням для відновлення</string>
+    <string name="msg_sms_permission_required_backup">Надайте дозвіл SMS для копіювання</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">Очистити</string>
+    <string name="action_empty">Очистити</string>
+    <string name="action_restore">Відновити</string>
+    <string name="dialog_empty_bin_title">Очистити</string>
+    <string name="dialog_empty_bin_message">Видалити цю бесіду назавжди?</string>
+    <string name="dialog_delete_conversation_title">Видалити бесіду?</string>
+    <string name="dialog_delete_conversation_message">Видалити цю бесіду назавжди?</string>
+    <string name="dialog_restore_conversation_title">Відновити бесіду?</string>
+    <string name="dialog_restore_conversation_message">Відновити цю видалену бесіду?</string>
+    <string name="msg_moved_to_bin">Переміщено в кошик</string>
+    <string name="msg_moved_to_bin_plural">Переміщено в кошик: %1$d</string>
+    <string name="msg_restored_from_bin">Бесіду відновлено</string>
+    <string name="msg_restored_from_bin_plural">Відновлено бесід: %1$d</string>
+    <string name="msg_permanently_deleted">Бесіду видалено</string>
+    <string name="msg_permanently_deleted_plural">Видалено бесід: %1$d</string>
+    <string name="msg_bin_emptied">Кошик очищено</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">Персоналізація</string>
+    <string name="settings_section_more_function">Додатково</string>
+    <string name="settings_section_general">Загальні</string>
+    <string name="settings_select_language">Вибрати мову</string>
+    <string name="settings_theme_mode">Тема</string>
+    <string name="settings_font_size">Розмір шрифту</string>
+    <string name="settings_after_call">Функції після дзвінка</string>
+    <string name="settings_swipe_actions">Дії свайпом</string>
+    <string name="settings_rate_us">Оцінити</string>
+    <string name="settings_share_with_friends">Поділитися з друзями</string>
+    <string name="settings_privacy_policy">Політика конфіденційності</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">Світла тема</string>
+    <string name="theme_dark_mode">Темна тема</string>
+    <string name="theme_system_default">Системна</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">Малий</string>
+    <string name="font_size_normal">Звичайний</string>
+    <string name="font_size_large">Великий</string>
+    <string name="font_size_extra_large">Дуже великий</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">Пропущений дзвінок</string>
+    <string name="after_call_missed_desc">Інформація після пропущеного дзвінка</string>
+    <string name="after_call_no_answer_title">Немає відповіді</string>
+    <string name="after_call_no_answer_desc">Інформація після невідповідного дзвінка</string>
+    <string name="after_call_complete_title">Завершений дзвінок</string>
+    <string name="after_call_complete_desc">Інформація після завершення дзвінка</string>
+    <string name="after_call_unknown_number">Невідомий номер</string>
+    <string name="after_call_duration_label">Тривалість: %1$s</string>
+    <string name="after_call_quick_messages">Швидке повідомлення</string>
+    <string name="after_call_quick_reply_1">Скоро передзвоню.</string>
+    <string name="after_call_quick_reply_2">Зараз не можу говорити. Що сталося?</string>
+    <string name="after_call_quick_reply_3">Будь ласка, напишіть повідомлення.</string>
+    <string name="after_call_channel_name">Інформація після дзвінка</string>
+    <string name="after_call_channel_desc">Показує деталі та швидкі дії після дзвінка</string>
+    <string name="after_call_permission_title">Доступ до телефону та журналу</string>
+    <string name="after_call_permission_message">Надайте дозволи Телефон, Журнал викликів і Сповіщення.</string>
+    <string name="after_call_permission_allow">Дозволити</string>
+    <string name="after_call_permission_required_msg">Потрібні дозволи не надано.</string>
+    <string name="after_call_overlay_title">Поверх інших додатків</string>
+    <string name="after_call_overlay_message">Дозвольте показ поверх інших додатків для автоматичного відкриття.</string>
+    <string name="after_call_overlay_later">Пізніше</string>
+    <string name="after_call_overlay_open_settings">Відкрити налаштування</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">Свайп праворуч</string>
+    <string name="swipe_left_title">Свайп ліворуч</string>
+    <string name="swipe_right_dialog_title">Свайп праворуч</string>
+    <string name="swipe_left_dialog_title">Свайп ліворуч</string>
+    <string name="swipe_customize">Налаштувати</string>
+    <string name="swipe_action_none">Немає</string>
+    <string name="swipe_action_archive">Архів</string>
+    <string name="swipe_action_delete">Видалити</string>
+    <string name="swipe_action_block">Заблокувати</string>
+    <string name="swipe_action_mark_read">Прочитано</string>
+    <string name="swipe_action_mark_unread">Непрочитано</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">Зірочка</string>
+    <string name="menu_unstar">Прибрати зірочку</string>
+    <string name="menu_share">Поділитися</string>
+    <string name="menu_forward">Переслати</string>
+    <string name="action_copy">Копіювати</string>
+    <string name="msg_starred">Позначено зірочкою</string>
+    <string name="msg_unstarred">Зірочку прибрано</string>
+    <string name="msg_unstarred_plural">Прибрано зірочок: %1$d</string>
+    <string name="msg_deleted">Повідомлення видалено</string>
+    <string name="msg_deleted_plural">Видалено повідомлень: %1$d</string>
+    <string name="dialog_delete_message_title">Видалити повідомлення?</string>
+    <string name="dialog_delete_message_body">Видалити вибране повідомлення?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">Обережно: відправника немає в контактах</string>
+    <string name="dialog_unknown_link_message">Посилання від невідомого відправника. Відкрити його?</string>
+    <string name="action_open_link">Відкрити посилання</string>
+    <string name="dialog_harmful_link_title">Підозріле посилання</string>
+    <string name="dialog_harmful_link_message">Це посилання може бути шкідливим. Продовжуйте, лише якщо довіряєте відправнику.\n\n%1$s</string>
+    <string name="action_open_anyway">Усе одно відкрити</string>
+    <string name="msg_no_browser_found">Немає додатка для відкриття цього посилання</string>
+</resources>

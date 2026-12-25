@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Pesan</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Kembali</string>
+    <string name="action_search">Cari</string>
+    <string name="action_more">Opsi lainnya</string>
+    <string name="action_done">Selesai</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_archive">Arsipkan</string>
+    <string name="action_unarchive">Batal arsip</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_block">Blokir</string>
+    <string name="action_unblock">Buka blokir</string>
+    <string name="action_call">Telepon</string>
+    <string name="action_message">Pesan</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_add">Tambah</string>
+    <string name="action_delete_conversation">Hapus percakapan</string>
+    <string name="action_new_message">Pesan baru</string>
+    <string name="action_agree_continue">Setuju &amp; lanjutkan</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">Pesan</string>
+    <string name="title_select_language">Pilih Bahasa</string>
+    <string name="tap_to_continue">Ketuk untuk melanjutkan</string>
+    <string name="title_set_default_sms">Atur sebagai aplikasi SMS default</string>
+    <string name="title_archived">Diarsipkan</string>
+    <string name="title_starred">Berbintang</string>
+    <string name="title_blocked">Diblokir</string>
+    <string name="title_blocked_numbers">Nomor diblokir</string>
+    <string name="title_blocked_messages">Pesan diblokir</string>
+    <string name="title_schedule_messages">Jadwalkan Pesan</string>
+    <string name="title_recycle_bin">Sampah</string>
+    <string name="title_backup_restore">Cadangkan &amp; Pulihkan</string>
+    <string name="title_settings">Pengaturan</string>
+    <string name="title_theme_mode">Mode tema</string>
+    <string name="title_font_size">Ukuran font</string>
+    <string name="title_after_call">Fitur setelah panggilan</string>
+    <string name="title_swipe_actions">Tindakan geser</string>
+    <string name="title_details">Detail</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">Percakapan yang diarsipkan akan muncul di sini</string>
+    <string name="empty_starred">Pesan berbintang Anda akan muncul di sini</string>
+    <string name="empty_scheduled">Kirim pesan secara otomatis tepat pada waktu yang Anda inginkan</string>
+    <string name="empty_blocked_numbers">Tidak ada nomor yang diblokir</string>
+    <string name="empty_recycle_bin">Tidak ada percakapan yang dihapus</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">Draf : </string>
+    <string name="label_failed_prefix">Gagal mengirim</string>
+    <string name="label_sending">Mengirim...</string>
+    <string name="label_failed_tap_retry">Gagal %1$s</string>
+    <string name="label_copy_otp">Salin “%1$s”</string>
+    <string name="label_write_message">Tulis pesan...</string>
+    <string name="label_to">Kepada:</string>
+    <string name="label_search_contacts_hint">Ketik nama, nomor telepon...</string>
+    <string name="hint_type_name_or_number">Ketik nama atau nomor...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">Atur aplikasi SMS sebagai default</string>
+    <string name="desc_permission_default_sms">Untuk mengirim dan menerima pesan, atur sebagai aplikasi SMS default Anda.</string>
+    <string name="action_set_default_sms">Atur sebagai default</string>
+
+    <string name="title_permission_overlay">Tampilkan di atas aplikasi lain</string>
+    <string name="desc_permission_overlay">Izinkan Pesan tampil di atas aplikasi lain agar layar setelah panggilan terbuka otomatis.</string>
+    <string name="action_allow_overlay">Izinkan</string>
+
+    <string name="title_permission_after_call">Tampilkan Informasi Layar\nSetelah Panggilan</string>
+    <string name="label_show_notification">Tampilkan notifikasi</string>
+    <string name="desc_show_notification">Izinkan aplikasi mengirim notifikasi.</string>
+    <string name="label_phone_permission">Izin telepon</string>
+    <string name="desc_phone_permission">Kami mengakses status panggilan masuk &amp; keluar untuk memantau aktivitas dan menampilkan informasi setelah panggilan berakhir.</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">Diarsipkan</string>
+    <string name="menu_schedule_sms">Jadwalkan SMS</string>
+    <string name="menu_starred">Berbintang</string>
+    <string name="menu_backup_restore">Cadangkan &amp; Pulihkan</string>
+    <string name="menu_blocked">Diblokir</string>
+    <string name="menu_mark_all_read">Tandai semua sudah dibaca</string>
+    <string name="menu_recycle_bin">Sampah</string>
+    <string name="menu_settings">Pengaturan</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">%1$02d dipilih</string>
+    <string name="action_select_all">Pilih semua</string>
+    <string name="action_close_selection">Tutup pilihan</string>
+    <string name="bar_archived">Diarsipkan</string>
+    <string name="bar_unarchive">Batal arsip</string>
+    <string name="bar_menu">Menu</string>
+    <string name="menu_pin_to_top">Sematkan di atas</string>
+    <string name="menu_unpin_from_top">Lepas sematan</string>
+    <string name="menu_mark_as_read">Tandai dibaca</string>
+    <string name="menu_mark_as_unread">Tandai belum dibaca</string>
+    <string name="menu_mute">Bisukan</string>
+    <string name="menu_unmute">Bunyikan</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">Ya</string>
+    <string name="dialog_no">Tidak</string>
+    <string name="dialog_archive_title">Arsipkan Percakapan?</string>
+    <string name="dialog_archive_message">Yakin ingin mengarsipkan percakapan ini?</string>
+    <string name="dialog_unarchive_title">Batal Arsip Percakapan?</string>
+    <string name="dialog_unarchive_message">Yakin ingin membatalkan arsip percakapan ini?</string>
+    <string name="dialog_bin_title">Pindahkan ke sampah?</string>
+    <string name="dialog_bin_message">Percakapan ini akan dipindahkan ke tempat sampah.</string>
+    <string name="dialog_bin_option">Hapus permanen?</string>
+    <string name="dialog_block_title">Blokir Nomor?</string>
+    <string name="dialog_block_message">Anda tidak akan lagi menerima pesan dari nomor ini.</string>
+    <string name="dialog_block_option">Hapus juga percakapan</string>
+    <string name="dialog_unblock_title">Buka Blokir Percakapan?</string>
+    <string name="dialog_unblock_message">Yakin ingin membuka blokir percakapan ini?</string>
+    <string name="dialog_unblock_number_title">Buka Blokir Nomor?</string>
+    <string name="dialog_unblock_number_message">Anda akan kembali menerima pesan dari %1$s.</string>
+    <string name="dialog_add_blocked_title">Blokir nomor</string>
+    <string name="hint_enter_phone_number">Masukkan nomor telepon</string>
+    <string name="dialog_try_again_title">Coba Lagi</string>
+    <string name="dialog_try_again_message">Pesan Anda tidak terkirim. Ketuk coba lagi untuk mengirim ulang.</string>
+    <string name="action_try_again">Coba Lagi</string>
+    <string name="empty_contacts">Tidak ada kontak ditemukan</string>
+    <string name="msg_contacts_permission_required">Berikan izin kontak untuk melihat kontak Anda</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">Anda tidak akan lagi menerima pesan dari nomor ini</string>
+    <string name="empty_blocked_messages">Tidak ada pesan diblokir</string>
+    <string name="empty_blocked_numbers_search">Tidak ada nomor diblokir yang cocok</string>
+    <string name="hint_search_blocked_numbers">Cari nomor diblokir...</string>
+    <string name="label_contact_is_blocked">Kontak diblokir</string>
+    <string name="action_add_blocked_number">Tambah nomor diblokir</string>
+    <string name="action_remove_blocked_number">Hapus nomor diblokir</string>
+    <string name="msg_number_blocked">Nomor diblokir</string>
+    <string name="msg_number_unblocked">Blokir nomor dibuka</string>
+    <string name="msg_number_already_blocked">Nomor sudah diblokir</string>
+    <string name="msg_enter_valid_number">Harap masukkan nomor telepon</string>
+    <string name="msg_contact_unblocked">Blokir kontak dibuka</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">Layar %1$s segera hadir</string>
+    <string name="msg_all_marked_read">Semua percakapan ditandai sudah dibaca</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">Akan dikirim: %1$s</string>
+    <string name="menu_send_now">Kirim sekarang</string>
+    <string name="menu_copy">Salin</string>
+    <string name="menu_edit">Edit</string>
+    <string name="action_schedule_message">Jadwalkan pesan</string>
+    <string name="label_schedule">Jadwal</string>
+    <string name="label_contacts">Kontak</string>
+    <string name="label_schedule_for">Jadwalkan untuk</string>
+    <string name="dialog_share_contact_title">Bagikan kontak sebagai</string>
+    <string name="option_share_contact_file">File</string>
+    <string name="option_share_contact_text">Teks</string>
+    <string name="title_edit_scheduled">Edit pesan terjadwal</string>
+    <string name="msg_message_scheduled">Pesan dijadwalkan untuk %1$s</string>
+    <string name="msg_schedule_future_required">Pilih tanggal dan waktu di masa mendatang</string>
+    <string name="msg_enter_message_first">Tulis pesan terlebih dahulu untuk dijadwalkan</string>
+    <string name="msg_copied">Disalin ke papan klip</string>
+    <string name="msg_scheduled_deleted">Pesan terjadwal dihapus</string>
+    <string name="msg_scheduled_updated">Pesan terjadwal diperbarui</string>
+    <string name="label_scheduled_time">Waktu terjadwal</string>
+    <string name="desc_schedule_options">Opsi pesan terjadwal</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">Cadangkan &amp; Pulihkan Pesan</string>
+    <string name="desc_backup_restore_messages">Pesan dapat dicadangkan ke perangkat Anda\ndan dipulihkan kapan saja</string>
+    <string name="action_message_backup">Cadangkan pesan</string>
+    <string name="action_restore_now">Pulihkan sekarang</string>
+    <string name="msg_backup_in_progress">Mencadangkan pesan…</string>
+    <string name="msg_backup_success">%1$d pesan dicadangkan</string>
+    <string name="msg_backup_empty">Tidak ada pesan untuk dicadangkan</string>
+    <string name="msg_backup_failed">Pencadangan gagal. Silakan coba lagi</string>
+    <string name="msg_restore_in_progress">Memulihkan pesan…</string>
+    <string name="msg_restore_success">%1$d pesan dipulihkan</string>
+    <string name="msg_restore_up_to_date">Semua pesan cadangan sudah ada di perangkat Anda</string>
+    <string name="msg_no_backup_found">Tidak ada cadangan ditemukan</string>
+    <string name="msg_restore_failed">Pemulihan gagal. Silakan coba lagi</string>
+    <string name="msg_default_sms_required_restore">Atur Pesan sebagai aplikasi SMS default untuk memulihkan</string>
+    <string name="msg_sms_permission_required_backup">Berikan izin SMS untuk mencadangkan</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">Kosongkan</string>
+    <string name="action_empty">Kosongkan</string>
+    <string name="action_restore">Pulihkan</string>
+    <string name="dialog_empty_bin_title">Kosongkan</string>
+    <string name="dialog_empty_bin_message">Yakin ingin menghapus permanen percakapan ini?</string>
+    <string name="dialog_delete_conversation_title">Hapus percakapan?</string>
+    <string name="dialog_delete_conversation_message">Yakin ingin menghapus permanen percakapan ini?</string>
+    <string name="dialog_restore_conversation_title">Pulihkan percakapan?</string>
+    <string name="dialog_restore_conversation_message">Yakin ingin memulihkan percakapan yang dihapus ini?</string>
+    <string name="msg_moved_to_bin">Percakapan dipindahkan ke sampah</string>
+    <string name="msg_moved_to_bin_plural">%1$d percakapan dipindahkan ke sampah</string>
+    <string name="msg_restored_from_bin">Percakapan dipulihkan</string>
+    <string name="msg_restored_from_bin_plural">%1$d percakapan dipulihkan</string>
+    <string name="msg_permanently_deleted">Percakapan dihapus</string>
+    <string name="msg_permanently_deleted_plural">%1$d percakapan dihapus</string>
+    <string name="msg_bin_emptied">Sampah dikosongkan</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">Personalisasi</string>
+    <string name="settings_section_more_function">Fitur lainnya</string>
+    <string name="settings_section_general">Umum</string>
+    <string name="settings_select_language">Pilih bahasa</string>
+    <string name="settings_theme_mode">Mode tema</string>
+    <string name="settings_font_size">Ukuran font</string>
+    <string name="settings_after_call">Fitur setelah panggilan</string>
+    <string name="settings_swipe_actions">Tindakan geser</string>
+    <string name="settings_rate_us">Beri nilai</string>
+    <string name="settings_share_with_friends">Bagikan dengan teman</string>
+    <string name="settings_privacy_policy">Kebijakan privasi</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">Mode terang</string>
+    <string name="theme_dark_mode">Mode gelap</string>
+    <string name="theme_system_default">Default sistem</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">Kecil</string>
+    <string name="font_size_normal">Normal</string>
+    <string name="font_size_large">Besar</string>
+    <string name="font_size_extra_large">Ekstra besar</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">Panggilan tak terjawab</string>
+    <string name="after_call_missed_desc">Info setelah panggilan tak terjawab</string>
+    <string name="after_call_no_answer_title">Tidak dijawab</string>
+    <string name="after_call_no_answer_desc">Info setelah panggilan tidak dijawab</string>
+    <string name="after_call_complete_title">Panggilan selesai</string>
+    <string name="after_call_complete_desc">Info setelah panggilan selesai</string>
+    <string name="after_call_unknown_number">Nomor tidak dikenal</string>
+    <string name="after_call_duration_label">Durasi: %1$s</string>
+    <string name="after_call_quick_messages">Pesan cepat</string>
+    <string name="after_call_quick_reply_1">Saya akan menelepon Anda kembali segera.</string>
+    <string name="after_call_quick_reply_2">Tidak bisa bicara sekarang. Ada apa?</string>
+    <string name="after_call_quick_reply_3">Tolong kirimkan saya pesan.</string>
+    <string name="after_call_channel_name">Info setelah panggilan</string>
+    <string name="after_call_channel_desc">Menampilkan detail dan tindakan cepat setelah panggilan</string>
+    <string name="after_call_permission_title">Izinkan akses telepon &amp; log panggilan</string>
+    <string name="after_call_permission_message">Untuk menampilkan layar setelah panggilan, berikan izin Telepon, Log panggilan, dan Notifikasi.</string>
+    <string name="after_call_permission_allow">Izinkan</string>
+    <string name="after_call_permission_required_msg">Izin yang diperlukan tidak diberikan.</string>
+    <string name="after_call_overlay_title">Tampilkan di atas aplikasi lain</string>
+    <string name="after_call_overlay_message">Izinkan Pesan tampil di atas aplikasi lain agar layar setelah panggilan terbuka otomatis.</string>
+    <string name="after_call_overlay_later">Nanti</string>
+    <string name="after_call_overlay_open_settings">Buka pengaturan</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">Geser kanan</string>
+    <string name="swipe_left_title">Geser kiri</string>
+    <string name="swipe_right_dialog_title">Geser Kanan</string>
+    <string name="swipe_left_dialog_title">Geser Kiri</string>
+    <string name="swipe_customize">Sesuaikan</string>
+    <string name="swipe_action_none">Tidak ada</string>
+    <string name="swipe_action_archive">Arsipkan</string>
+    <string name="swipe_action_delete">Hapus</string>
+    <string name="swipe_action_block">Blokir</string>
+    <string name="swipe_action_mark_read">Tandai dibaca</string>
+    <string name="swipe_action_mark_unread">Tandai belum dibaca</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">Beri bintang</string>
+    <string name="menu_unstar">Hapus bintang</string>
+    <string name="menu_share">Bagikan</string>
+    <string name="menu_forward">Teruskan</string>
+    <string name="action_copy">Salin</string>
+    <string name="msg_starred">Pesan diberi bintang</string>
+    <string name="msg_unstarred">Bintang dihapus</string>
+    <string name="msg_unstarred_plural">%1$d bintang dihapus</string>
+    <string name="msg_deleted">Pesan dihapus</string>
+    <string name="msg_deleted_plural">%1$d pesan dihapus</string>
+    <string name="dialog_delete_message_title">Hapus pesan?</string>
+    <string name="dialog_delete_message_body">Yakin ingin menghapus pesan yang dipilih?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">Perhatian: pengirim ini bukan kontak Anda</string>
+    <string name="dialog_unknown_link_message">Tautan ini berasal dari pengirim tidak dikenal. Yakin ingin membukanya?</string>
+    <string name="action_open_link">Buka Tautan</string>
+    <string name="dialog_harmful_link_title">Tautan mencurigakan</string>
+    <string name="dialog_harmful_link_message">Tautan ini mungkin berbahaya. Lanjutkan hanya jika Anda mempercayai pengirim.\n\n%1$s</string>
+    <string name="action_open_anyway">Tetap buka</string>
+    <string name="msg_no_browser_found">Tidak ada aplikasi untuk membuka tautan ini</string>
+</resources>

@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Сообщения</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Назад</string>
+    <string name="action_search">Поиск</string>
+    <string name="action_more">Другие параметры</string>
+    <string name="action_done">Готово</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_archive">Архивировать</string>
+    <string name="action_unarchive">Разархивировать</string>
+    <string name="action_share">Поделиться</string>
+    <string name="action_block">Заблокировать</string>
+    <string name="action_unblock">Разблокировать</string>
+    <string name="action_call">Позвонить</string>
+    <string name="action_message">Сообщение</string>
+    <string name="action_edit">Изменить</string>
+    <string name="action_add">Добавить</string>
+    <string name="action_delete_conversation">Удалить беседу</string>
+    <string name="action_new_message">Новое сообщение</string>
+    <string name="action_agree_continue">Принять и продолжить</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">Сообщения</string>
+    <string name="title_select_language">Выберите язык</string>
+    <string name="tap_to_continue">Нажмите, чтобы продолжить</string>
+    <string name="title_set_default_sms">Сделать приложением SMS по умолчанию</string>
+    <string name="title_archived">Архив</string>
+    <string name="title_starred">Избранное</string>
+    <string name="title_blocked">Заблокированные</string>
+    <string name="title_blocked_numbers">Заблокированные номера</string>
+    <string name="title_blocked_messages">Заблокированные сообщения</string>
+    <string name="title_schedule_messages">Отложенные сообщения</string>
+    <string name="title_recycle_bin">Корзина</string>
+    <string name="title_backup_restore">Резервное копирование</string>
+    <string name="title_settings">Настройки</string>
+    <string name="title_theme_mode">Тема</string>
+    <string name="title_font_size">Размер шрифта</string>
+    <string name="title_after_call">Функции после звонка</string>
+    <string name="title_swipe_actions">Действия при свайпе</string>
+    <string name="title_details">Подробности</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">Здесь появятся ваши архивные беседы</string>
+    <string name="empty_starred">Здесь появятся ваши избранные сообщения</string>
+    <string name="empty_scheduled">Автоматически отправляйте сообщения точно в нужное время</string>
+    <string name="empty_blocked_numbers">Нет заблокированных номеров</string>
+    <string name="empty_recycle_bin">Нет удаленных бесед</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">Черновик : </string>
+    <string name="label_failed_prefix">Не отправлено</string>
+    <string name="label_sending">Отправка...</string>
+    <string name="label_failed_tap_retry">Ошибка %1$s</string>
+    <string name="label_copy_otp">Копировать “%1$s”</string>
+    <string name="label_write_message">Написать сообщение...</string>
+    <string name="label_to">Кому:</string>
+    <string name="label_search_contacts_hint">Имя, номер телефона...</string>
+    <string name="hint_type_name_or_number">Введите имя или номер...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">Установите SMS-приложение по умолчанию</string>
+    <string name="desc_permission_default_sms">Чтобы отправлять и получать сообщения, установите его по умолчанию.</string>
+    <string name="action_set_default_sms">Сделать по умолчанию</string>
+
+    <string name="title_permission_overlay">Поверх других приложений</string>
+    <string name="desc_permission_overlay">Разрешите отображение поверх других приложений, чтобы экран после звонка открывался автоматически.</string>
+    <string name="action_allow_overlay">Разрешить</string>
+
+    <string name="title_permission_after_call">Показывать информацию\nпосле звонка</string>
+    <string name="label_show_notification">Показывать уведомления</string>
+    <string name="desc_show_notification">Разрешить приложению отправлять уведомления.</string>
+    <string name="label_phone_permission">Разрешение для телефона</string>
+    <string name="desc_phone_permission">Мы используем статус входящих и исходящих вызовов, чтобы показывать полезную информацию после окончания звонка.</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">Архив</string>
+    <string name="menu_schedule_sms">Отложенные SMS</string>
+    <string name="menu_starred">Избранное</string>
+    <string name="menu_backup_restore">Резервное копирование</string>
+    <string name="menu_blocked">Заблокированные</string>
+    <string name="menu_mark_all_read">Отметить все как прочитанные</string>
+    <string name="menu_recycle_bin">Корзина</string>
+    <string name="menu_settings">Настройки</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">Выбрано: %1$02d</string>
+    <string name="action_select_all">Выбрать все</string>
+    <string name="action_close_selection">Закрыть выбор</string>
+    <string name="bar_archived">Архив</string>
+    <string name="bar_unarchive">Разархивировать</string>
+    <string name="bar_menu">Меню</string>
+    <string name="menu_pin_to_top">Закрепить</string>
+    <string name="menu_unpin_from_top">Открепить</string>
+    <string name="menu_mark_as_read">Прочитано</string>
+    <string name="menu_mark_as_unread">Непрочитано</string>
+    <string name="menu_mute">Без звука</string>
+    <string name="menu_unmute">Со звуком</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">Да</string>
+    <string name="dialog_no">Нет</string>
+    <string name="dialog_archive_title">Архивировать беседу?</string>
+    <string name="dialog_archive_message">Вы уверены, что хотите архивировать эту беседу?</string>
+    <string name="dialog_unarchive_title">Разархивировать беседу?</string>
+    <string name="dialog_unarchive_message">Вы уверены, что хотите разархивировать эту беседу?</string>
+    <string name="dialog_bin_title">Переместить в корзину?</string>
+    <string name="dialog_bin_message">Эта беседа будет перемещена в корзину.</string>
+    <string name="dialog_bin_option">Удалить навсегда?</string>
+    <string name="dialog_block_title">Заблокировать номера?</string>
+    <string name="dialog_block_message">Вы больше не будете получать сообщения с этих номеров.</string>
+    <string name="dialog_block_option">Также удалить беседу</string>
+    <string name="dialog_unblock_title">Разблокировать беседу?</string>
+    <string name="dialog_unblock_message">Вы уверены, что хотите разблокировать эту беседу?</string>
+    <string name="dialog_unblock_number_title">Разблокировать номер?</string>
+    <string name="dialog_unblock_number_message">Вы снова будете получать сообщения от %1$s.</string>
+    <string name="dialog_add_blocked_title">Заблокировать номер</string>
+    <string name="hint_enter_phone_number">Введите номер телефона</string>
+    <string name="dialog_try_again_title">Повторить</string>
+    <string name="dialog_try_again_message">Сообщение не отправлено. Нажмите, чтобы повторить.</string>
+    <string name="action_try_again">Повторить</string>
+    <string name="empty_contacts">Контакты не найдены</string>
+    <string name="msg_contacts_permission_required">Предоставьте доступ к контактам для их просмотра</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">Вы больше не будете получать сообщения с этих номеров</string>
+    <string name="empty_blocked_messages">Нет заблокированных сообщений</string>
+    <string name="empty_blocked_numbers_search">Совпадений не найдено</string>
+    <string name="hint_search_blocked_numbers">Поиск заблокированных номеров...</string>
+    <string name="label_contact_is_blocked">Контакт заблокирован</string>
+    <string name="action_add_blocked_number">Добавить номер</string>
+    <string name="action_remove_blocked_number">Удалить номер</string>
+    <string name="msg_number_blocked">Номер заблокирован</string>
+    <string name="msg_number_unblocked">Номер разблокирован</string>
+    <string name="msg_number_already_blocked">Номер уже заблокирован</string>
+    <string name="msg_enter_valid_number">Введите номер телефона</string>
+    <string name="msg_contact_unblocked">Контакт разблокирован</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">Экран %1$s скоро появится</string>
+    <string name="msg_all_marked_read">Все беседы отмечены как прочитанные</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">Будет отправлено: %1$s</string>
+    <string name="menu_send_now">Отправить сейчас</string>
+    <string name="menu_copy">Копировать</string>
+    <string name="menu_edit">Изменить</string>
+    <string name="action_schedule_message">Отложить сообщение</string>
+    <string name="label_schedule">Отложить</string>
+    <string name="label_contacts">Контакты</string>
+    <string name="label_schedule_for">Отправить в</string>
+    <string name="dialog_share_contact_title">Поделиться контактом как</string>
+    <string name="option_share_contact_file">Файл</string>
+    <string name="option_share_contact_text">Текст</string>
+    <string name="title_edit_scheduled">Изменить отложенное сообщение</string>
+    <string name="msg_message_scheduled">Запланировано на %1$s</string>
+    <string name="msg_schedule_future_required">Выберите будущую дату и время</string>
+    <string name="msg_enter_message_first">Сначала напишите сообщение</string>
+    <string name="msg_copied">Скопировано в буфер обмена</string>
+    <string name="msg_scheduled_deleted">Отложенное сообщение удалено</string>
+    <string name="msg_scheduled_updated">Отложенное сообщение обновлено</string>
+    <string name="label_scheduled_time">Время отправки</string>
+    <string name="desc_schedule_options">Параметры отложенного сообщения</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">Резервное копирование и восстановление</string>
+    <string name="desc_backup_restore_messages">Сообщения можно сохранить на устройстве\nи восстановить в любое время</string>
+    <string name="action_message_backup">Создать копию</string>
+    <string name="action_restore_now">Восстановить</string>
+    <string name="msg_backup_in_progress">Создание копии…</string>
+    <string name="msg_backup_success">Сохранено сообщений: %1$d</string>
+    <string name="msg_backup_empty">Нет сообщений для сохранения</string>
+    <string name="msg_backup_failed">Ошибка копирования. Попробуйте снова</string>
+    <string name="msg_restore_in_progress">Восстановление сообщений…</string>
+    <string name="msg_restore_success">Восстановлено сообщений: %1$d</string>
+    <string name="msg_restore_up_to_date">Все сообщения уже на вашем устройстве</string>
+    <string name="msg_no_backup_found">Резервная копия не найдена</string>
+    <string name="msg_restore_failed">Ошибка восстановления. Попробуйте снова</string>
+    <string name="msg_default_sms_required_restore">Сделайте Сообщения приложением SMS по умолчанию для восстановления</string>
+    <string name="msg_sms_permission_required_backup">Предоставьте разрешение SMS для копирования</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">Очистить</string>
+    <string name="action_empty">Очистить</string>
+    <string name="action_restore">Восстановить</string>
+    <string name="dialog_empty_bin_title">Очистить</string>
+    <string name="dialog_empty_bin_message">Удалить эту беседу навсегда?</string>
+    <string name="dialog_delete_conversation_title">Удалить беседу?</string>
+    <string name="dialog_delete_conversation_message">Удалить эту беседу навсегда?</string>
+    <string name="dialog_restore_conversation_title">Восстановить беседу?</string>
+    <string name="dialog_restore_conversation_message">Восстановить эту удаленную беседу?</string>
+    <string name="msg_moved_to_bin">Беседа перемещена в корзину</string>
+    <string name="msg_moved_to_bin_plural">Бесед перемещено в корзину: %1$d</string>
+    <string name="msg_restored_from_bin">Беседа восстановлена</string>
+    <string name="msg_restored_from_bin_plural">Бесед восстановлено: %1$d</string>
+    <string name="msg_permanently_deleted">Беседа удалена</string>
+    <string name="msg_permanently_deleted_plural">Бесед удалено: %1$d</string>
+    <string name="msg_bin_emptied">Корзина очищена</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">Персонализация</string>
+    <string name="settings_section_more_function">Дополнительно</string>
+    <string name="settings_section_general">Общие</string>
+    <string name="settings_select_language">Выбрать язык</string>
+    <string name="settings_theme_mode">Тема</string>
+    <string name="settings_font_size">Размер шрифта</string>
+    <string name="settings_after_call">Функции после звонка</string>
+    <string name="settings_swipe_actions">Действия при свайпе</string>
+    <string name="settings_rate_us">Оценить</string>
+    <string name="settings_share_with_friends">Поделиться с друзьями</string>
+    <string name="settings_privacy_policy">Политика конфиденциальности</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">Светлая тема</string>
+    <string name="theme_dark_mode">Темная тема</string>
+    <string name="theme_system_default">Системная</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">Мелкий</string>
+    <string name="font_size_normal">Обычный</string>
+    <string name="font_size_large">Крупный</string>
+    <string name="font_size_extra_large">Очень крупный</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">Пропущенный вызов</string>
+    <string name="after_call_missed_desc">Информация после пропущенного вызова</string>
+    <string name="after_call_no_answer_title">Нет ответа</string>
+    <string name="after_call_no_answer_desc">Информация после неотвеченного вызова</string>
+    <string name="after_call_complete_title">Завершенный вызов</string>
+    <string name="after_call_complete_desc">Информация после завершения вызова</string>
+    <string name="after_call_unknown_number">Неизвестный номер</string>
+    <string name="after_call_duration_label">Длительность: %1$s</string>
+    <string name="after_call_quick_messages">Быстрое сообщение</string>
+    <string name="after_call_quick_reply_1">Я скоро перезвоню.</string>
+    <string name="after_call_quick_reply_2">Сейчас не могу говорить. Что случилось?</string>
+    <string name="after_call_quick_reply_3">Пожалуйста, напишите мне сообщение.</string>
+    <string name="after_call_channel_name">Информация после звонка</string>
+    <string name="after_call_channel_desc">Показывает детали и быстрые действия после звонка</string>
+    <string name="after_call_permission_title">Доступ к телефону и журналу вызовов</string>
+    <string name="after_call_permission_message">Для отображения экрана после звонка предоставьте разрешения Телефон, Журнал вызовов и Уведомления.</string>
+    <string name="after_call_permission_allow">Разрешить</string>
+    <string name="after_call_permission_required_msg">Разрешения не предоставлены. Функция после звонка не включена.</string>
+    <string name="after_call_overlay_title">Поверх других приложений</string>
+    <string name="after_call_overlay_message">Разрешите отображение поверх других приложений, чтобы экран после звонка открывался автоматически.</string>
+    <string name="after_call_overlay_later">Позже</string>
+    <string name="after_call_overlay_open_settings">Открыть настройки</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">Свайп вправо</string>
+    <string name="swipe_left_title">Свайп влево</string>
+    <string name="swipe_right_dialog_title">Свайп вправо</string>
+    <string name="swipe_left_dialog_title">Свайп влево</string>
+    <string name="swipe_customize">Настроить</string>
+    <string name="swipe_action_none">Нет</string>
+    <string name="swipe_action_archive">Архив</string>
+    <string name="swipe_action_delete">Удалить</string>
+    <string name="swipe_action_block">Заблокировать</string>
+    <string name="swipe_action_mark_read">Прочитано</string>
+    <string name="swipe_action_mark_unread">Непрочитано</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">В избранное</string>
+    <string name="menu_unstar">Убрать из избранного</string>
+    <string name="menu_share">Поделиться</string>
+    <string name="menu_forward">Переслать</string>
+    <string name="action_copy">Копировать</string>
+    <string name="msg_starred">Сообщение в избранном</string>
+    <string name="msg_unstarred">Убрано из избранного</string>
+    <string name="msg_unstarred_plural">Убрано из избранного: %1$d</string>
+    <string name="msg_deleted">Сообщение удалено</string>
+    <string name="msg_deleted_plural">Удалено сообщений: %1$d</string>
+    <string name="dialog_delete_message_title">Удалить сообщение?</string>
+    <string name="dialog_delete_message_body">Удалить выбранное сообщение?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">Осторожно: этого отправителя нет в контактах</string>
+    <string name="dialog_unknown_link_message">Эта ссылка от неизвестного отправителя. Открыть её?</string>
+    <string name="action_open_link">Открыть ссылку</string>
+    <string name="dialog_harmful_link_title">Подозрительная ссылка</string>
+    <string name="dialog_harmful_link_message">Эта ссылка может быть опасной. Продолжайте только если доверяете отправителю.\n\n%1$s</string>
+    <string name="action_open_anyway">Всё равно открыть</string>
+    <string name="msg_no_browser_found">Нет приложения для открытия этой ссылки</string>
+</resources>

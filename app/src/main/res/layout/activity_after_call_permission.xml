@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootAfterCallPermission"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background"
+    tools:context=".AfterCallPermissionActivity">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        app:layout_constraintBottom_toTopOf="@id/btnAgreeContinue"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="@dimen/spacing_xxl">
+
+            <TextView
+                android:id="@+id/tvTitle"
+                style="@style/TextAppearance.Messaging.ToolbarTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/screen_padding_horizontal"
+                android:layout_marginTop="30dp"
+                android:layout_marginEnd="@dimen/screen_padding_horizontal"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:text="@string/title_permission_after_call"
+                android:textSize="21sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/ivIllustration"
+                android:layout_width="215dp"
+                android:layout_height="219dp"
+                android:layout_marginTop="30dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/img_permission_after_call"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvTitle" />
+
+            <!-- Item 1: Show notification -->
+            <View
+                android:id="@+id/dotNotification"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_marginStart="@dimen/screen_padding_horizontal"
+                android:background="@drawable/bg_dot_primary"
+                app:layout_constraintBottom_toBottomOf="@id/tvNotificationTitle"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvNotificationTitle" />
+
+            <TextView
+                android:id="@+id/tvNotificationTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="34dp"
+                android:layout_marginEnd="@dimen/screen_padding_horizontal"
+                android:fontFamily="@font/poppins_semibold"
+                android:includeFontPadding="false"
+                android:text="@string/label_show_notification"
+                android:textColor="@color/color_text_primary"
+                android:textSize="17sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/dotNotification"
+                app:layout_constraintTop_toBottomOf="@id/ivIllustration" />
+
+            <TextView
+                android:id="@+id/tvNotificationDesc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:layout_marginEnd="@dimen/screen_padding_horizontal"
+                android:fontFamily="@font/poppins"
+                android:lineSpacingExtra="2dp"
+                android:text="@string/desc_show_notification"
+                android:textColor="@color/color_text_secondary"
+                android:textSize="@dimen/text_size_body"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@id/tvNotificationTitle"
+                app:layout_constraintTop_toBottomOf="@id/tvNotificationTitle" />
+
+            <!-- Item 2: Phone permission -->
+            <View
+                android:id="@+id/dotPhonePermission"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_marginStart="@dimen/screen_padding_horizontal"
+                android:background="@drawable/bg_dot_primary"
+                app:layout_constraintBottom_toBottomOf="@id/tvPhonePermissionTitle"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvPhonePermissionTitle" />
+
+            <TextView
+                android:id="@+id/tvPhonePermissionTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="@dimen/spacing_xxl"
+                android:layout_marginEnd="@dimen/screen_padding_horizontal"
+                android:fontFamily="@font/poppins_semibold"
+                android:includeFontPadding="false"
+                android:text="@string/label_phone_permission"
+                android:textColor="@color/color_text_primary"
+                android:textSize="17sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/dotPhonePermission"
+                app:layout_constraintTop_toBottomOf="@id/tvNotificationDesc" />
+
+            <TextView
+                android:id="@+id/tvPhonePermissionDesc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:layout_marginEnd="@dimen/screen_padding_horizontal"
+                android:fontFamily="@font/poppins"
+                android:lineSpacingExtra="2dp"
+                android:text="@string/desc_phone_permission"
+                android:textColor="@color/color_text_secondary"
+                android:textSize="@dimen/text_size_body"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@id/tvPhonePermissionTitle"
+                app:layout_constraintTop_toBottomOf="@id/tvPhonePermissionTitle" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAgreeContinue"
+        style="@style/Widget.Messaging.Button.Primary"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/button_height_primary"
+        android:layout_marginStart="@dimen/screen_padding_horizontal"
+        android:layout_marginEnd="@dimen/screen_padding_horizontal"
+        android:layout_marginBottom="36dp"
+        android:text="@string/action_agree_continue"
+        android:textSize="17sp"
+        app:cornerRadius="@dimen/radius_pill"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

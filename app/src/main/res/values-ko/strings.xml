@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">메시지</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">뒤로</string>
+    <string name="action_search">검색</string>
+    <string name="action_more">더보기</string>
+    <string name="action_done">완료</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_save">저장</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_archive">보관</string>
+    <string name="action_unarchive">보관 해제</string>
+    <string name="action_share">공유</string>
+    <string name="action_block">차단</string>
+    <string name="action_unblock">차단 해제</string>
+    <string name="action_call">통화</string>
+    <string name="action_message">메시지</string>
+    <string name="action_edit">편집</string>
+    <string name="action_add">추가</string>
+    <string name="action_delete_conversation">대화 삭제</string>
+    <string name="action_new_message">새 메시지</string>
+    <string name="action_agree_continue">동의 및 계속</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">메시지</string>
+    <string name="title_select_language">언어 선택</string>
+    <string name="tap_to_continue">계속하려면 탭하세요</string>
+    <string name="title_set_default_sms">기본 SMS 앱으로 설정</string>
+    <string name="title_archived">보관함</string>
+    <string name="title_starred">중요</string>
+    <string name="title_blocked">차단됨</string>
+    <string name="title_blocked_numbers">차단된 번호</string>
+    <string name="title_blocked_messages">차단된 메시지</string>
+    <string name="title_schedule_messages">예약 메시지</string>
+    <string name="title_recycle_bin">휴지통</string>
+    <string name="title_backup_restore">백업 및 복원</string>
+    <string name="title_settings">설정</string>
+    <string name="title_theme_mode">테마 모드</string>
+    <string name="title_font_size">글꼴 크기</string>
+    <string name="title_after_call">통화 후 기능</string>
+    <string name="title_swipe_actions">스와이프 작업</string>
+    <string name="title_details">세부 정보</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">보관한 대화가 여기에 표시됩니다</string>
+    <string name="empty_starred">중요 표시한 메시지가 여기에 표시됩니다</string>
+    <string name="empty_scheduled">원하는 정확한 시간에 자동으로 메시지를 보내세요</string>
+    <string name="empty_blocked_numbers">차단된 번호가 없습니다</string>
+    <string name="empty_recycle_bin">삭제된 대화가 없습니다</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">임시저장 : </string>
+    <string name="label_failed_prefix">전송 실패</string>
+    <string name="label_sending">전송 중...</string>
+    <string name="label_failed_tap_retry">실패 %1$s</string>
+    <string name="label_copy_otp">“%1$s” 복사</string>
+    <string name="label_write_message">메시지 입력...</string>
+    <string name="label_to">받는 사람:</string>
+    <string name="label_search_contacts_hint">이름, 전화번호 입력...</string>
+    <string name="hint_type_name_or_number">이름 또는 번호 입력...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">기본 SMS 앱으로 설정</string>
+    <string name="desc_permission_default_sms">메시지를 보내고 받으려면 기본 SMS 앱으로 설정하세요.</string>
+    <string name="action_set_default_sms">기본 앱으로 설정</string>
+
+    <string name="title_permission_overlay">다른 앱 위에 표시</string>
+    <string name="desc_permission_overlay">통화 종료 후 자동으로 통화 후 화면이 열리도록 허용해 주세요.</string>
+    <string name="action_allow_overlay">권한 허용</string>
+
+    <string name="title_permission_after_call">통화 후 화면\n정보 표시</string>
+    <string name="label_show_notification">알림 표시</string>
+    <string name="desc_show_notification">앱에서 알림을 보낼 수 있도록 허용합니다.</string>
+    <string name="label_phone_permission">전화 권한</string>
+    <string name="desc_phone_permission">수신 및 발신 통화 상태에 액세스하여 통화 종료 후 유용한 정보를 표시합니다.</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">보관함</string>
+    <string name="menu_schedule_sms">SMS 예약</string>
+    <string name="menu_starred">중요</string>
+    <string name="menu_backup_restore">백업 및 복원</string>
+    <string name="menu_blocked">차단됨</string>
+    <string name="menu_mark_all_read">모두 읽음으로 표시</string>
+    <string name="menu_recycle_bin">휴지통</string>
+    <string name="menu_settings">설정</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">%1$02d개 선택됨</string>
+    <string name="action_select_all">전체 선택</string>
+    <string name="action_close_selection">선택 닫기</string>
+    <string name="bar_archived">보관</string>
+    <string name="bar_unarchive">보관 해제</string>
+    <string name="bar_menu">메뉴</string>
+    <string name="menu_pin_to_top">상단에 고정</string>
+    <string name="menu_unpin_from_top">고정 해제</string>
+    <string name="menu_mark_as_read">읽음으로 표시</string>
+    <string name="menu_mark_as_unread">읽지 않음으로 표시</string>
+    <string name="menu_mute">음소거</string>
+    <string name="menu_unmute">음소거 해제</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">예</string>
+    <string name="dialog_no">아니요</string>
+    <string name="dialog_archive_title">대화를 보관할까요?</string>
+    <string name="dialog_archive_message">이 대화를 보관하시겠습니까?</string>
+    <string name="dialog_unarchive_title">보관을 해제할까요?</string>
+    <string name="dialog_unarchive_message">이 대화의 보관을 해제하시겠습니까?</string>
+    <string name="dialog_bin_title">휴지통으로 이동할까요?</string>
+    <string name="dialog_bin_message">이 대화는 휴지통으로 이동됩니다.</string>
+    <string name="dialog_bin_option">영구 삭제할까요?</string>
+    <string name="dialog_block_title">번호를 차단할까요?</string>
+    <string name="dialog_block_message">이 번호의 메시지를 더 이상 받지 않습니다.</string>
+    <string name="dialog_block_option">대화도 함께 삭제</string>
+    <string name="dialog_unblock_title">차단을 해제할까요?</string>
+    <string name="dialog_unblock_message">이 대화의 차단을 해제하시겠습니까?</string>
+    <string name="dialog_unblock_number_title">번호 차단을 해제할까요?</string>
+    <string name="dialog_unblock_number_message">%1$s의 메시지를 다시 받게 됩니다.</string>
+    <string name="dialog_add_blocked_title">번호 차단</string>
+    <string name="hint_enter_phone_number">전화번호 입력</string>
+    <string name="dialog_try_again_title">다시 시도</string>
+    <string name="dialog_try_again_message">메시지가 전송되지 않았습니다. 다시 시도해 주세요.</string>
+    <string name="action_try_again">다시 시도</string>
+    <string name="empty_contacts">연락처 없음</string>
+    <string name="msg_contacts_permission_required">연락처를 보려면 권한을 허용하세요</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">이 번호의 메시지를 더 이상 받지 않습니다</string>
+    <string name="empty_blocked_messages">차단된 메시지가 없습니다</string>
+    <string name="empty_blocked_numbers_search">일치하는 차단 번호가 없습니다</string>
+    <string name="hint_search_blocked_numbers">차단 번호 검색...</string>
+    <string name="label_contact_is_blocked">차단된 연락처</string>
+    <string name="action_add_blocked_number">차단 번호 추가</string>
+    <string name="action_remove_blocked_number">차단 번호 제거</string>
+    <string name="msg_number_blocked">번호가 차단됨</string>
+    <string name="msg_number_unblocked">차단이 해제됨</string>
+    <string name="msg_number_already_blocked">이미 차단된 번호입니다</string>
+    <string name="msg_enter_valid_number">전화번호를 입력하세요</string>
+    <string name="msg_contact_unblocked">연락처 차단 해제됨</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">%1$s 화면 준비 중</string>
+    <string name="msg_all_marked_read">모든 대화를 읽음으로 표시함</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">전송 예정: %1$s</string>
+    <string name="menu_send_now">지금 보내기</string>
+    <string name="menu_copy">복사</string>
+    <string name="menu_edit">편집</string>
+    <string name="action_schedule_message">메시지 예약</string>
+    <string name="label_schedule">예약</string>
+    <string name="label_contacts">연락처</string>
+    <string name="label_schedule_for">예약 시간</string>
+    <string name="dialog_share_contact_title">연락처 공유 형식</string>
+    <string name="option_share_contact_file">파일</string>
+    <string name="option_share_contact_text">텍스트</string>
+    <string name="title_edit_scheduled">예약 메시지 편집</string>
+    <string name="msg_message_scheduled">%1$s에 예약됨</string>
+    <string name="msg_schedule_future_required">미래의 날짜와 시간을 선택하세요</string>
+    <string name="msg_enter_message_first">먼저 메시지를 입력하세요</string>
+    <string name="msg_copied">클립보드에 복사됨</string>
+    <string name="msg_scheduled_deleted">예약 메시지 삭제됨</string>
+    <string name="msg_scheduled_updated">예약 메시지 업데이트됨</string>
+    <string name="label_scheduled_time">예약 시간</string>
+    <string name="desc_schedule_options">예약 메시지 옵션</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">메시지 백업 및 복원</string>
+    <string name="desc_backup_restore_messages">메시지를 기기에 백업하고\n언제든지 복원할 수 있습니다</string>
+    <string name="action_message_backup">백업</string>
+    <string name="action_restore_now">지금 복원</string>
+    <string name="msg_backup_in_progress">백업 중…</string>
+    <string name="msg_backup_success">%1$d개 메시지 백업됨</string>
+    <string name="msg_backup_empty">백업할 메시지가 없습니다</string>
+    <string name="msg_backup_failed">백업 실패. 다시 시도하세요</string>
+    <string name="msg_restore_in_progress">복원 중…</string>
+    <string name="msg_restore_success">%1$d개 메시지 복원됨</string>
+    <string name="msg_restore_up_to_date">모든 백업 메시지가 이미 기기에 있습니다</string>
+    <string name="msg_no_backup_found">백업을 찾을 수 없습니다</string>
+    <string name="msg_restore_failed">복원 실패. 다시 시도하세요</string>
+    <string name="msg_default_sms_required_restore">복원하려면 기본 SMS 앱으로 설정하세요</string>
+    <string name="msg_sms_permission_required_backup">백업하려면 SMS 권한을 허용하세요</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">비우기</string>
+    <string name="action_empty">비우기</string>
+    <string name="action_restore">복원</string>
+    <string name="dialog_empty_bin_title">비우기</string>
+    <string name="dialog_empty_bin_message">이 대화를 영구 삭제하시겠습니까?</string>
+    <string name="dialog_delete_conversation_title">대화를 삭제할까요?</string>
+    <string name="dialog_delete_conversation_message">이 대화를 영구 삭제하시겠습니까?</string>
+    <string name="dialog_restore_conversation_title">대화를 복원할까요?</string>
+    <string name="dialog_restore_conversation_message">삭제된 대화를 복원하시겠습니까?</string>
+    <string name="msg_moved_to_bin">휴지통으로 이동됨</string>
+    <string name="msg_moved_to_bin_plural">%1$d개 대화가 휴지통으로 이동됨</string>
+    <string name="msg_restored_from_bin">대화 복원됨</string>
+    <string name="msg_restored_from_bin_plural">%1$d개 대화 복원됨</string>
+    <string name="msg_permanently_deleted">대화 삭제됨</string>
+    <string name="msg_permanently_deleted_plural">%1$d개 대화 삭제됨</string>
+    <string name="msg_bin_emptied">휴지통을 비웠습니다</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">개인화</string>
+    <string name="settings_section_more_function">추가 기능</string>
+    <string name="settings_section_general">일반</string>
+    <string name="settings_select_language">언어 선택</string>
+    <string name="settings_theme_mode">테마 모드</string>
+    <string name="settings_font_size">글꼴 크기</string>
+    <string name="settings_after_call">통화 후 기능</string>
+    <string name="settings_swipe_actions">스와이프 작업</string>
+    <string name="settings_rate_us">평가하기</string>
+    <string name="settings_share_with_friends">친구와 공유</string>
+    <string name="settings_privacy_policy">개인정보 처리방침</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">라이트 모드</string>
+    <string name="theme_dark_mode">다크 모드</string>
+    <string name="theme_system_default">시스템 기본값</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">작게</string>
+    <string name="font_size_normal">보통</string>
+    <string name="font_size_large">크게</string>
+    <string name="font_size_extra_large">아주 크게</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">부재중 전화</string>
+    <string name="after_call_missed_desc">부재중 전화 후 정보</string>
+    <string name="after_call_no_answer_title">응답 없음</string>
+    <string name="after_call_no_answer_desc">응답 없는 통화 후 정보</string>
+    <string name="after_call_complete_title">통화 완료</string>
+    <string name="after_call_complete_desc">통화 종료 후 정보</string>
+    <string name="after_call_unknown_number">알 수 없는 번호</string>
+    <string name="after_call_duration_label">통화 시간: %1$s</string>
+    <string name="after_call_quick_messages">빠른 메시지</string>
+    <string name="after_call_quick_reply_1">곧 다시 전화드릴게요.</string>
+    <string name="after_call_quick_reply_2">지금 통화가 어렵습니다. 무슨 일이신가요?</string>
+    <string name="after_call_quick_reply_3">메시지로 남겨주세요.</string>
+    <string name="after_call_channel_name">통화 후 정보</string>
+    <string name="after_call_channel_desc">통화 종료 후 세부 정보 및 빠른 작업 표시</string>
+    <string name="after_call_permission_title">전화 및 통화 기록 권한</string>
+    <string name="after_call_permission_message">통화 후 화면을 표시하려면 전화, 통화 기록, 알림 권한을 허용하세요.</string>
+    <string name="after_call_permission_allow">허용</string>
+    <string name="after_call_permission_required_msg">필수 권한이 거부되었습니다.</string>
+    <string name="after_call_overlay_title">다른 앱 위에 표시</string>
+    <string name="after_call_overlay_message">통화 종료 후 자동으로 화면이 열리도록 허용해 주세요.</string>
+    <string name="after_call_overlay_later">나중에</string>
+    <string name="after_call_overlay_open_settings">설정 열기</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">오른쪽 스와이프</string>
+    <string name="swipe_left_title">왼쪽 스와이프</string>
+    <string name="swipe_right_dialog_title">오른쪽 스와이프</string>
+    <string name="swipe_left_dialog_title">왼쪽 스와이프</string>
+    <string name="swipe_customize">맞춤 설정</string>
+    <string name="swipe_action_none">없음</string>
+    <string name="swipe_action_archive">보관</string>
+    <string name="swipe_action_delete">삭제</string>
+    <string name="swipe_action_block">차단</string>
+    <string name="swipe_action_mark_read">읽음으로 표시</string>
+    <string name="swipe_action_mark_unread">읽지 않음으로 표시</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">중요</string>
+    <string name="menu_unstar">중요 해제</string>
+    <string name="menu_share">공유</string>
+    <string name="menu_forward">전달</string>
+    <string name="action_copy">복사</string>
+    <string name="msg_starred">중요 표시됨</string>
+    <string name="msg_unstarred">중요 표시 해제됨</string>
+    <string name="msg_unstarred_plural">%1$d개 중요 표시 해제됨</string>
+    <string name="msg_deleted">메시지 삭제됨</string>
+    <string name="msg_deleted_plural">%1$d개 메시지 삭제됨</string>
+    <string name="dialog_delete_message_title">메시지를 삭제할까요?</string>
+    <string name="dialog_delete_message_body">선택한 메시지를 삭제하시겠습니까?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">주의: 연락처에 없는 발신자입니다</string>
+    <string name="dialog_unknown_link_message">알 수 없는 발신자의 링크입니다. 여시겠습니까?</string>
+    <string name="action_open_link">링크 열기</string>
+    <string name="dialog_harmful_link_title">의심스러운 링크</string>
+    <string name="dialog_harmful_link_message">유해할 수 있는 링크입니다. 신뢰할 수 있는 경우에만 계속하세요.\n\n%1$s</string>
+    <string name="action_open_anyway">계속 열기</string>
+    <string name="msg_no_browser_found">링크를 열 수 있는 앱이 없습니다</string>
+</resources>

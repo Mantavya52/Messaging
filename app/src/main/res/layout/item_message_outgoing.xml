@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <!-- Optional Date Separator Chip -->
+    <TextView
+        android:id="@+id/tvDateHeader"
+        style="@style/TextAppearance.Messaging.Timestamp"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/date_chip_height"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_date_chip"
+        android:gravity="center"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:textColor="@color/color_text_secondary"
+        android:visibility="gone"
+        tools:text="Today"
+        tools:visibility="visible" />
+
+    <!-- Right-aligned outgoing message bubble -->
+    <LinearLayout
+        android:id="@+id/layoutBubbleContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginStart="56dp"
+        android:gravity="end"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/layoutBubbleRow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="bottom|end"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvMessageBody"
+                style="@style/TextAppearance.Messaging.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_bubble_outgoing"
+                android:paddingStart="14dp"
+                android:paddingTop="10dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="10dp"
+                android:textColor="@color/color_text_primary"
+                tools:text="Happy Birthday.........." />
+
+            <ImageButton
+                android:id="@+id/btnScheduleClock"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginStart="6dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/desc_schedule_options"
+                android:padding="4dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_schedule_clock"
+                app:tint="@color/color_icon_tint"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutMetaRow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:layout_marginEnd="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivStar"
+                android:layout_width="13dp"
+                android:layout_height="13dp"
+                android:layout_marginEnd="5dp"
+                android:contentDescription="@string/menu_starred"
+                android:src="@drawable/ic_action_star"
+                android:visibility="gone"
+                app:tint="@color/color_accent_amber"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/tvMetaStatus"
+                style="@style/TextAppearance.Messaging.Timestamp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="10:45 AM" />
+
+            <ImageView
+                android:id="@+id/ivSim"
+                android:layout_width="12dp"
+                android:layout_height="14dp"
+                android:layout_marginStart="5dp"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_sim_1"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

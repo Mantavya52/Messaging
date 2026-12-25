@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/dialog_outer_margin">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_dialog_card"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/spacing_lg"
+        android:paddingBottom="@dimen/spacing_xs">
+
+        <TextView
+            android:id="@+id/tvDialogTitle"
+            style="@style/TextAppearance.Messaging.ItemTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/spacing_lg"
+            android:paddingEnd="@dimen/spacing_lg"
+            android:text="@string/title_edit_scheduled" />
+
+        <EditText
+            android:id="@+id/etScheduledBody"
+            style="@style/TextAppearance.Messaging.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_lg"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:layout_marginEnd="@dimen/spacing_lg"
+            android:background="@drawable/bg_composer_input"
+            android:gravity="top|start"
+            android:hint="@string/label_write_message"
+            android:inputType="textCapSentences|textMultiLine"
+            android:maxLines="5"
+            android:minLines="2"
+            android:padding="@dimen/spacing_md"
+            android:textColor="@color/color_text_primary"
+            android:textColorHint="@color/color_text_hint" />
+
+        <TextView
+            style="@style/TextAppearance.Messaging.Timestamp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_lg"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:text="@string/label_scheduled_time"
+            android:textColor="@color/color_text_secondary" />
+
+        <TextView
+            android:id="@+id/tvScheduledTime"
+            style="@style/TextAppearance.Messaging.Body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_lg"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:layout_marginEnd="@dimen/spacing_lg"
+            android:background="@drawable/bg_composer_input"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            android:paddingStart="@dimen/spacing_md"
+            android:paddingTop="@dimen/spacing_md"
+            android:paddingEnd="@dimen/spacing_md"
+            android:paddingBottom="@dimen/spacing_md"
+            android:textColor="@color/color_text_primary" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btnDialogNegative"
+                style="@style/Widget.Messaging.DialogButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/button_height_primary"
+                android:layout_weight="1"
+                android:text="@string/action_cancel" />
+
+            <View
+                android:layout_width="@dimen/divider_height"
+                android:layout_height="@dimen/spacing_lg"
+                android:background="@color/color_text_secondary" />
+
+            <TextView
+                android:id="@+id/btnDialogPositive"
+                style="@style/Widget.Messaging.DialogButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/button_height_primary"
+                android:layout_weight="1"
+                android:text="@string/action_save" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

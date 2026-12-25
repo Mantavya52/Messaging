@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">メッセージ</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">戻る</string>
+    <string name="action_search">検索</string>
+    <string name="action_more">その他のオプション</string>
+    <string name="action_done">完了</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_save">保存</string>
+    <string name="action_delete">削除</string>
+    <string name="action_archive">アーカイブ</string>
+    <string name="action_unarchive">アーカイブ解除</string>
+    <string name="action_share">共有</string>
+    <string name="action_block">ブロック</string>
+    <string name="action_unblock">ブロック解除</string>
+    <string name="action_call">通話</string>
+    <string name="action_message">メッセージ</string>
+    <string name="action_edit">編集</string>
+    <string name="action_add">追加</string>
+    <string name="action_delete_conversation">会話を削除</string>
+    <string name="action_new_message">新しいメッセージ</string>
+    <string name="action_agree_continue">同意して続行</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">メッセージ</string>
+    <string name="title_select_language">言語を選択</string>
+    <string name="tap_to_continue">タップして続行</string>
+    <string name="title_set_default_sms">デフォルトのSMSアプリに設定</string>
+    <string name="title_archived">アーカイブ済み</string>
+    <string name="title_starred">スター付き</string>
+    <string name="title_blocked">ブロック済み</string>
+    <string name="title_blocked_numbers">ブロックした番号</string>
+    <string name="title_blocked_messages">ブロックしたメッセージ</string>
+    <string name="title_schedule_messages">予約メッセージ</string>
+    <string name="title_recycle_bin">ゴミ箱</string>
+    <string name="title_backup_restore">バックアップと復元</string>
+    <string name="title_settings">設定</string>
+    <string name="title_theme_mode">テーマモード</string>
+    <string name="title_font_size">フォントサイズ</string>
+    <string name="title_after_call">通話後機能</string>
+    <string name="title_swipe_actions">スワイプ操作</string>
+    <string name="title_details">詳細</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">アーカイブした会話はここに表示されます</string>
+    <string name="empty_starred">スター付きメッセージはここに表示されます</string>
+    <string name="empty_scheduled">指定した時間に自動でメッセージを送信できます</string>
+    <string name="empty_blocked_numbers">ブロックした番号はありません</string>
+    <string name="empty_recycle_bin">削除された会話はありません</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">下書き : </string>
+    <string name="label_failed_prefix">送信に失敗しました</string>
+    <string name="label_sending">送信中...</string>
+    <string name="label_failed_tap_retry">失敗 %1$s</string>
+    <string name="label_copy_otp">“%1$s” をコピー</string>
+    <string name="label_write_message">メッセージを入力...</string>
+    <string name="label_to">宛先:</string>
+    <string name="label_search_contacts_hint">名前、電話番号を入力...</string>
+    <string name="hint_type_name_or_number">名前または番号を入力...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">デフォルトのSMSアプリに設定</string>
+    <string name="desc_permission_default_sms">メッセージを送受信するには、デフォルトのSMSアプリに設定してください。</string>
+    <string name="action_set_default_sms">デフォルトに設定</string>
+
+    <string name="title_permission_overlay">他のアプリの上に重ねて表示</string>
+    <string name="desc_permission_overlay">通話終了時に通話後画面を自動で開くために、他のアプリの上に表示を許可してください。</string>
+    <string name="action_allow_overlay">許可する</string>
+
+    <string name="title_permission_after_call">通話後画面の情報を\n表示</string>
+    <string name="label_show_notification">通知を表示</string>
+    <string name="desc_show_notification">アプリによる通知の表示を許可します。</string>
+    <string name="label_phone_permission">電話の権限</string>
+    <string name="desc_phone_permission">着信・発信時の通話状態を確認し、通話終了後に便利な情報を表示します。</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">アーカイブ済み</string>
+    <string name="menu_schedule_sms">SMS予約</string>
+    <string name="menu_starred">スター付き</string>
+    <string name="menu_backup_restore">バックアップと復元</string>
+    <string name="menu_blocked">ブロック済み</string>
+    <string name="menu_mark_all_read">すべて既読にする</string>
+    <string name="menu_recycle_bin">ゴミ箱</string>
+    <string name="menu_settings">設定</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">%1$02d件選択中</string>
+    <string name="action_select_all">すべて選択</string>
+    <string name="action_close_selection">選択を閉じる</string>
+    <string name="bar_archived">アーカイブ</string>
+    <string name="bar_unarchive">解除</string>
+    <string name="bar_menu">メニュー</string>
+    <string name="menu_pin_to_top">上部に固定</string>
+    <string name="menu_unpin_from_top">固定を解除</string>
+    <string name="menu_mark_as_read">既読にする</string>
+    <string name="menu_mark_as_unread">未読にする</string>
+    <string name="menu_mute">ミュート</string>
+    <string name="menu_unmute">ミュート解除</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">はい</string>
+    <string name="dialog_no">いいえ</string>
+    <string name="dialog_archive_title">会話をアーカイブしますか？</string>
+    <string name="dialog_archive_message">この会話をアーカイブしてもよろしいですか？</string>
+    <string name="dialog_unarchive_title">アーカイブを解除しますか？</string>
+    <string name="dialog_unarchive_message">この会話のアーカイブを解除してもよろしいですか？</string>
+    <string name="dialog_bin_title">ゴミ箱に移動しますか？</string>
+    <string name="dialog_bin_message">この会話はゴミ箱に移動されます。</string>
+    <string name="dialog_bin_option">完全に削除しますか？</string>
+    <string name="dialog_block_title">番号をブロックしますか？</string>
+    <string name="dialog_block_message">この番号からのメッセージを受信しなくなります。</string>
+    <string name="dialog_block_option">会話も削除する</string>
+    <string name="dialog_unblock_title">ブロックを解除しますか？</string>
+    <string name="dialog_unblock_message">この会話のブロックを解除してもよろしいですか？</string>
+    <string name="dialog_unblock_number_title">番号のブロックを解除しますか？</string>
+    <string name="dialog_unblock_number_message">%1$s からのメッセージを再び受信します。</string>
+    <string name="dialog_add_blocked_title">番号をブロック</string>
+    <string name="hint_enter_phone_number">電話番号を入力</string>
+    <string name="dialog_try_again_title">再試行</string>
+    <string name="dialog_try_again_message">メッセージを送信できませんでした。再試行してください。</string>
+    <string name="action_try_again">再試行</string>
+    <string name="empty_contacts">連絡先が見つかりません</string>
+    <string name="msg_contacts_permission_required">連絡先を表示するには権限を許可してください</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">この番号からのメッセージを受信しなくなります</string>
+    <string name="empty_blocked_messages">ブロックしたメッセージはありません</string>
+    <string name="empty_blocked_numbers_search">一致する番号がありません</string>
+    <string name="hint_search_blocked_numbers">ブロックした番号を検索...</string>
+    <string name="label_contact_is_blocked">この連絡先はブロックされています</string>
+    <string name="action_add_blocked_number">ブロック番号を追加</string>
+    <string name="action_remove_blocked_number">ブロック番号を削除</string>
+    <string name="msg_number_blocked">番号をブロックしました</string>
+    <string name="msg_number_unblocked">ブロックを解除しました</string>
+    <string name="msg_number_already_blocked">すでにブロックされています</string>
+    <string name="msg_enter_valid_number">電話番号を入力してください</string>
+    <string name="msg_contact_unblocked">連絡先のブロックを解除しました</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">%1$s 画面は近日公開予定です</string>
+    <string name="msg_all_marked_read">すべての会話を既読にしました</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">送信予定: %1$s</string>
+    <string name="menu_send_now">今すぐ送信</string>
+    <string name="menu_copy">コピー</string>
+    <string name="menu_edit">編集</string>
+    <string name="action_schedule_message">メッセージを予約</string>
+    <string name="label_schedule">予約</string>
+    <string name="label_contacts">連絡先</string>
+    <string name="label_schedule_for">送信日時</string>
+    <string name="dialog_share_contact_title">連絡先を共有</string>
+    <string name="option_share_contact_file">ファイル</string>
+    <string name="option_share_contact_text">テキスト</string>
+    <string name="title_edit_scheduled">予約メッセージを編集</string>
+    <string name="msg_message_scheduled">%1$s に予約しました</string>
+    <string name="msg_schedule_future_required">未来の日時を選択してください</string>
+    <string name="msg_enter_message_first">先にメッセージを入力してください</string>
+    <string name="msg_copied">クリップボードにコピーしました</string>
+    <string name="msg_scheduled_deleted">予約メッセージを削除しました</string>
+    <string name="msg_scheduled_updated">予約メッセージを更新しました</string>
+    <string name="label_scheduled_time">予約日時</string>
+    <string name="desc_schedule_options">予約メッセージオプション</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">バックアップと復元</string>
+    <string name="desc_backup_restore_messages">メッセージを端末にバックアップして\nいつでも復元できます</string>
+    <string name="action_message_backup">バックアップ</string>
+    <string name="action_restore_now">今すぐ復元</string>
+    <string name="msg_backup_in_progress">バックアップ中…</string>
+    <string name="msg_backup_success">%1$d件のメッセージをバックアップしました</string>
+    <string name="msg_backup_empty">バックアップできるメッセージがありません</string>
+    <string name="msg_backup_failed">バックアップに失敗しました</string>
+    <string name="msg_restore_in_progress">復元中…</string>
+    <string name="msg_restore_success">%1$d件のメッセージを復元しました</string>
+    <string name="msg_restore_up_to_date">すべてのメッセージがすでに端末にあります</string>
+    <string name="msg_no_backup_found">バックアップが見つかりません</string>
+    <string name="msg_restore_failed">復元に失敗しました</string>
+    <string name="msg_default_sms_required_restore">復元するにはデフォルトのSMSアプリに設定してください</string>
+    <string name="msg_sms_permission_required_backup">バックアップするにはSMSの権限を許可してください</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">空にする</string>
+    <string name="action_empty">空にする</string>
+    <string name="action_restore">復元</string>
+    <string name="dialog_empty_bin_title">空にする</string>
+    <string name="dialog_empty_bin_message">この会話を完全に削除しますか？</string>
+    <string name="dialog_delete_conversation_title">会話を削除しますか？</string>
+    <string name="dialog_delete_conversation_message">この会話を完全に削除しますか？</string>
+    <string name="dialog_restore_conversation_title">会話を復元しますか？</string>
+    <string name="dialog_restore_conversation_message">削除したこの会話を復元しますか？</string>
+    <string name="msg_moved_to_bin">ゴミ箱に移動しました</string>
+    <string name="msg_moved_to_bin_plural">%1$d件の会話をゴミ箱に移動しました</string>
+    <string name="msg_restored_from_bin">会話を復元しました</string>
+    <string name="msg_restored_from_bin_plural">%1$d件の会話を復元しました</string>
+    <string name="msg_permanently_deleted">会話を削除しました</string>
+    <string name="msg_permanently_deleted_plural">%1$d件の会話を削除しました</string>
+    <string name="msg_bin_emptied">ゴミ箱を空にしました</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">カスタマイズ</string>
+    <string name="settings_section_more_function">その他の機能</string>
+    <string name="settings_section_general">一般</string>
+    <string name="settings_select_language">言語を選択</string>
+    <string name="settings_theme_mode">テーマモード</string>
+    <string name="settings_font_size">フォントサイズ</string>
+    <string name="settings_after_call">通話後機能</string>
+    <string name="settings_swipe_actions">スワイプ操作</string>
+    <string name="settings_rate_us">評価する</string>
+    <string name="settings_share_with_friends">友達に共有</string>
+    <string name="settings_privacy_policy">プライバシーポリシー</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">ライトモード</string>
+    <string name="theme_dark_mode">ダークモード</string>
+    <string name="theme_system_default">システムデフォルト</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">小</string>
+    <string name="font_size_normal">標準</string>
+    <string name="font_size_large">大</string>
+    <string name="font_size_extra_large">特大</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">不在着信</string>
+    <string name="after_call_missed_desc">不在着信後の情報</string>
+    <string name="after_call_no_answer_title">応答なし</string>
+    <string name="after_call_no_answer_desc">応答なし通話後の情報</string>
+    <string name="after_call_complete_title">通話完了</string>
+    <string name="after_call_complete_desc">通話終了後の情報</string>
+    <string name="after_call_unknown_number">不明な番号</string>
+    <string name="after_call_duration_label">通話時間: %1$s</string>
+    <string name="after_call_quick_messages">クイックメッセージ</string>
+    <string name="after_call_quick_reply_1">後ほど折り返します。</string>
+    <string name="after_call_quick_reply_2">今話せません。どうしましたか？</string>
+    <string name="after_call_quick_reply_3">メッセージを送ってください。</string>
+    <string name="after_call_channel_name">通話後情報</string>
+    <string name="after_call_channel_desc">通話終了後に詳細とクイック操作を表示</string>
+    <string name="after_call_permission_title">電話と通話履歴へのアクセス</string>
+    <string name="after_call_permission_message">通話後画面を表示するために、電話、通話履歴、通知の権限を許可してください。</string>
+    <string name="after_call_permission_allow">許可</string>
+    <string name="after_call_permission_required_msg">必要な権限が許可されませんでした。</string>
+    <string name="after_call_overlay_title">他のアプリの上に重ねて表示</string>
+    <string name="after_call_overlay_message">通話終了時に通話後画面を自動で開くために、他のアプリの上に表示を許可してください。</string>
+    <string name="after_call_overlay_later">後で</string>
+    <string name="after_call_overlay_open_settings">設定を開く</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">右スワイプ</string>
+    <string name="swipe_left_title">左スワイプ</string>
+    <string name="swipe_right_dialog_title">右スワイプ</string>
+    <string name="swipe_left_dialog_title">左スワイプ</string>
+    <string name="swipe_customize">カスタマイズ</string>
+    <string name="swipe_action_none">なし</string>
+    <string name="swipe_action_archive">アーカイブ</string>
+    <string name="swipe_action_delete">削除</string>
+    <string name="swipe_action_block">ブロック</string>
+    <string name="swipe_action_mark_read">既読にする</string>
+    <string name="swipe_action_mark_unread">未読にする</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">スター</string>
+    <string name="menu_unstar">スター解除</string>
+    <string name="menu_share">共有</string>
+    <string name="menu_forward">転送</string>
+    <string name="action_copy">コピー</string>
+    <string name="msg_starred">スターを付けました</string>
+    <string name="msg_unstarred">スターを解除しました</string>
+    <string name="msg_unstarred_plural">%1$d件のスターを解除しました</string>
+    <string name="msg_deleted">メッセージを削除しました</string>
+    <string name="msg_deleted_plural">%1$d件のメッセージを削除しました</string>
+    <string name="dialog_delete_message_title">メッセージを削除しますか？</string>
+    <string name="dialog_delete_message_body">選択したメッセージを削除しますか？</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">注意: 連絡先にない送信者です</string>
+    <string name="dialog_unknown_link_message">不明な送信者からのリンクです。開いてもよろしいですか？</string>
+    <string name="action_open_link">リンクを開く</string>
+    <string name="dialog_harmful_link_title">不審なリンク</string>
+    <string name="dialog_harmful_link_message">このリンクは危険な可能性があります。信頼できる送信者の場合のみ続行してください。\n\n%1$s</string>
+    <string name="action_open_anyway">開く</string>
+    <string name="msg_no_browser_found">このリンクを開けるアプリがありません</string>
+</resources>

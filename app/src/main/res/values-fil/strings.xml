@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Mga Mensahe</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Bumalik</string>
+    <string name="action_search">Maghanap</string>
+    <string name="action_more">Higit pang opsyon</string>
+    <string name="action_done">Tapos na</string>
+    <string name="action_cancel">Kanselahin</string>
+    <string name="action_save">I-save</string>
+    <string name="action_delete">Tanggalin</string>
+    <string name="action_archive">I-archive</string>
+    <string name="action_unarchive">I-unarchive</string>
+    <string name="action_share">Ibahagi</string>
+    <string name="action_block">I-block</string>
+    <string name="action_unblock">I-unblock</string>
+    <string name="action_call">Tawagan</string>
+    <string name="action_message">Mensahe</string>
+    <string name="action_edit">I-edit</string>
+    <string name="action_add">Idagdag</string>
+    <string name="action_delete_conversation">Tanggalin ang usapan</string>
+    <string name="action_new_message">Bagong mensahe</string>
+    <string name="action_agree_continue">Sumang-ayon at magpatuloy</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">Mga Mensahe</string>
+    <string name="title_select_language">Pumili ng Wika</string>
+    <string name="tap_to_continue">I-tap upang magpatuloy</string>
+    <string name="title_set_default_sms">Itakda bilang default na SMS app</string>
+    <string name="title_archived">Naka-archive</string>
+    <string name="title_starred">May bituin</string>
+    <string name="title_blocked">Naka-block</string>
+    <string name="title_blocked_numbers">Mga naka-block na numero</string>
+    <string name="title_blocked_messages">Mga naka-block na mensahe</string>
+    <string name="title_schedule_messages">I-schedule ang Mga Mensahe</string>
+    <string name="title_recycle_bin">Recycle bin</string>
+    <string name="title_backup_restore">Backup at Restore</string>
+    <string name="title_settings">Mga Setting</string>
+    <string name="title_theme_mode">Theme mode</string>
+    <string name="title_font_size">Laki ng font</string>
+    <string name="title_after_call">Mga feature pagkatapos ng tawag</string>
+    <string name="title_swipe_actions">Mga aksyon sa pag-swipe</string>
+    <string name="title_details">Mga Detalye</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">Lalabas dito ang iyong mga naka-archive na usapan</string>
+    <string name="empty_starred">Lalabas dito ang iyong mga may bituing mensahe</string>
+    <string name="empty_scheduled">Awtomatikong magpadala ng mensahe sa eksaktong oras na gusto mo</string>
+    <string name="empty_blocked_numbers">Walang naka-block na numero</string>
+    <string name="empty_recycle_bin">Walang tinanggal na usapan</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">Draft : </string>
+    <string name="label_failed_prefix">Hindi naipadala</string>
+    <string name="label_sending">Ipinapadala...</string>
+    <string name="label_failed_tap_retry">Nabigo %1$s</string>
+    <string name="label_copy_otp">Kopyahin ang “%1$s”</string>
+    <string name="label_write_message">Sumulat ng mensahe...</string>
+    <string name="label_to">Para kay:</string>
+    <string name="label_search_contacts_hint">Mag-type ng pangalan o numero...</string>
+    <string name="hint_type_name_or_number">Mag-type ng pangalan o numero...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">Itakda bilang default na SMS app</string>
+    <string name="desc_permission_default_sms">Upang magpadala at tumanggap ng mensahe, itakda bilang default na SMS app.</string>
+    <string name="action_set_default_sms">Itakda bilang default</string>
+
+    <string name="title_permission_overlay">Ipakita sa ibabaw ng ibang app</string>
+    <string name="desc_permission_overlay">Payagan ang Mga Mensahe na lumabas sa ibabaw ng ibang app upang awtomatikong mabuksan ang screen pagkatapos ng tawag.</string>
+    <string name="action_allow_overlay">Payagan</string>
+
+    <string name="title_permission_after_call">Ipakita ang Impormasyon\nPagkatapos ng Tawag</string>
+    <string name="label_show_notification">Ipakita ang notification</string>
+    <string name="desc_show_notification">Payagan ang app na magpadala ng notification.</string>
+    <string name="label_phone_permission">Pahintulot sa telepono</string>
+    <string name="desc_phone_permission">Ina-access namin ang status ng iyong papasok at palabas na tawag upang maipakita ang mga detalye pagkatapos ng tawag.</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">Naka-archive</string>
+    <string name="menu_schedule_sms">I-schedule ang SMS</string>
+    <string name="menu_starred">May bituin</string>
+    <string name="menu_backup_restore">Backup at Restore</string>
+    <string name="menu_blocked">Naka-block</string>
+    <string name="menu_mark_all_read">Markahan lahat bilang nabasa</string>
+    <string name="menu_recycle_bin">Recycle bin</string>
+    <string name="menu_settings">Mga Setting</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">%1$02d napili</string>
+    <string name="action_select_all">Piliin lahat</string>
+    <string name="action_close_selection">Isara ang pagpili</string>
+    <string name="bar_archived">I-archive</string>
+    <string name="bar_unarchive">I-unarchive</string>
+    <string name="bar_menu">Menu</string>
+    <string name="menu_pin_to_top">I-pin sa itaas</string>
+    <string name="menu_unpin_from_top">I-unpin</string>
+    <string name="menu_mark_as_read">Markahang nabasa</string>
+    <string name="menu_mark_as_unread">Markahang hindi nabasa</string>
+    <string name="menu_mute">I-mute</string>
+    <string name="menu_unmute">I-unmute</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">Oo</string>
+    <string name="dialog_no">Hindi</string>
+    <string name="dialog_archive_title">I-archive ang usapan?</string>
+    <string name="dialog_archive_message">Sigurado ka bang gusto mong i-archive ang usapang ito?</string>
+    <string name="dialog_unarchive_title">I-unarchive ang usapan?</string>
+    <string name="dialog_unarchive_message">Sigurado ka bang gusto mong i-unarchive ang usapang ito?</string>
+    <string name="dialog_bin_title">Ilipat sa bin?</string>
+    <string name="dialog_bin_message">Ililipat ang usapang ito sa recycle bin.</string>
+    <string name="dialog_bin_option">Permanenteng tanggalin?</string>
+    <string name="dialog_block_title">I-block ang numero?</string>
+    <string name="dialog_block_message">Hindi ka na makakatanggap ng mensahe mula sa numerong ito.</string>
+    <string name="dialog_block_option">Tanggalin din ang usapan</string>
+    <string name="dialog_unblock_title">I-unblock ang usapan?</string>
+    <string name="dialog_unblock_message">Sigurado ka bang gusto mong i-unblock ang usapang ito?</string>
+    <string name="dialog_unblock_number_title">I-unblock ang numero?</string>
+    <string name="dialog_unblock_number_message">Makakatanggap ka na ulit ng mensahe mula sa %1$s.</string>
+    <string name="dialog_add_blocked_title">I-block ang numero</string>
+    <string name="hint_enter_phone_number">Ilagay ang numero ng telepono</string>
+    <string name="dialog_try_again_title">Subukan Muli</string>
+    <string name="dialog_try_again_message">Hindi naipadala ang mensahe. I-tap upang subukan muli.</string>
+    <string name="action_try_again">Subukan Muli</string>
+    <string name="empty_contacts">Walang nahanap na contact</string>
+    <string name="msg_contacts_permission_required">Magbigay ng pahintulot sa contacts upang makita ang mga ito</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">Hindi ka na makakatanggap ng mensahe mula sa numerong ito</string>
+    <string name="empty_blocked_messages">Walang naka-block na mensahe</string>
+    <string name="empty_blocked_numbers_search">Walang tugmang naka-block na numero</string>
+    <string name="hint_search_blocked_numbers">Maghanap ng naka-block na numero...</string>
+    <string name="label_contact_is_blocked">Naka-block ang contact</string>
+    <string name="action_add_blocked_number">Magdagdag ng naka-block na numero</string>
+    <string name="action_remove_blocked_number">Alisin ang naka-block na numero</string>
+    <string name="msg_number_blocked">Na-block ang numero</string>
+    <string name="msg_number_unblocked">Na-unblock ang numero</string>
+    <string name="msg_number_already_blocked">Naka-block na ang numero</string>
+    <string name="msg_enter_valid_number">Mangyaring maglagay ng numero ng telepono</string>
+    <string name="msg_contact_unblocked">Na-unblock ang contact</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">Malapit na ang screen ng %1$s</string>
+    <string name="msg_all_marked_read">Minarkahang nabasa ang lahat ng usapan</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">Ipapadala: %1$s</string>
+    <string name="menu_send_now">Ipadala ngayon</string>
+    <string name="menu_copy">Kopyahin</string>
+    <string name="menu_edit">I-edit</string>
+    <string name="action_schedule_message">I-schedule ang mensahe</string>
+    <string name="label_schedule">I-schedule</string>
+    <string name="label_contacts">Mga Contact</string>
+    <string name="label_schedule_for">I-schedule para sa</string>
+    <string name="dialog_share_contact_title">Ibahagi ang contact bilang</string>
+    <string name="option_share_contact_file">File</string>
+    <string name="option_share_contact_text">Teksto</string>
+    <string name="title_edit_scheduled">I-edit ang naka-schedule na mensahe</string>
+    <string name="msg_message_scheduled">Naka-schedule para sa %1$s</string>
+    <string name="msg_schedule_future_required">Pumili ng petsa at oras sa hinaharap</string>
+    <string name="msg_enter_message_first">Sumulat muna ng mensahe</string>
+    <string name="msg_copied">Nakopya sa clipboard</string>
+    <string name="msg_scheduled_deleted">Tinanggal ang naka-schedule na mensahe</string>
+    <string name="msg_scheduled_updated">Na-update ang naka-schedule na mensahe</string>
+    <string name="label_scheduled_time">Naka-schedule na oras</string>
+    <string name="desc_schedule_options">Mga opsyon ng naka-schedule na mensahe</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">I-backup at I-restore ang Mga Mensahe</string>
+    <string name="desc_backup_restore_messages">Maaaring i-backup ang mga mensahe sa iyong device\nat ibalik anumang oras</string>
+    <string name="action_message_backup">Backup</string>
+    <string name="action_restore_now">I-restore ngayon</string>
+    <string name="msg_backup_in_progress">Nagba-backup…</string>
+    <string name="msg_backup_success">%1$d mensahe ang na-backup</string>
+    <string name="msg_backup_empty">Walang mensahe na iba-backup</string>
+    <string name="msg_backup_failed">Nabigo ang backup. Subukan muli</string>
+    <string name="msg_restore_in_progress">Nagre-restore…</string>
+    <string name="msg_restore_success">%1$d mensahe ang na-restore</string>
+    <string name="msg_restore_up_to_date">Nasa device na ang lahat ng naka-backup na mensahe</string>
+    <string name="msg_no_backup_found">Walang nahanap na backup</string>
+    <string name="msg_restore_failed">Nabigo ang restore. Subukan muli</string>
+    <string name="msg_default_sms_required_restore">Itakda bilang default na SMS app upang mag-restore</string>
+    <string name="msg_sms_permission_required_backup">Magbigay ng pahintulot sa SMS upang mag-backup</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">Lamanin</string>
+    <string name="action_empty">Alisin lahat</string>
+    <string name="action_restore">Ibalik</string>
+    <string name="dialog_empty_bin_title">Alisin lahat</string>
+    <string name="dialog_empty_bin_message">Permanenteng tanggalin ang usapang ito?</string>
+    <string name="dialog_delete_conversation_title">Tanggalin ang usapan?</string>
+    <string name="dialog_delete_conversation_message">Permanenteng tanggalin ang usapang ito?</string>
+    <string name="dialog_restore_conversation_title">Ibalik ang usapan?</string>
+    <string name="dialog_restore_conversation_message">Ibalik ang tinanggal na usapang ito?</string>
+    <string name="msg_moved_to_bin">Inilipat sa recycle bin</string>
+    <string name="msg_moved_to_bin_plural">%1$d usapan ang inilipat sa recycle bin</string>
+    <string name="msg_restored_from_bin">Naibalik ang usapan</string>
+    <string name="msg_restored_from_bin_plural">%1$d usapan ang naibalik</string>
+    <string name="msg_permanently_deleted">Tinanggal ang usapan</string>
+    <string name="msg_permanently_deleted_plural">%1$d usapan ang tinanggal</string>
+    <string name="msg_bin_emptied">Nilinis ang recycle bin</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">Pag-personalize</string>
+    <string name="settings_section_more_function">Iba pang feature</string>
+    <string name="settings_section_general">Pangkalahatan</string>
+    <string name="settings_select_language">Pumili ng wika</string>
+    <string name="settings_theme_mode">Theme mode</string>
+    <string name="settings_font_size">Laki ng font</string>
+    <string name="settings_after_call">Mga feature pagkatapos ng tawag</string>
+    <string name="settings_swipe_actions">Mga aksyon sa pag-swipe</string>
+    <string name="settings_rate_us">I-rate kami</string>
+    <string name="settings_share_with_friends">Ibahagi sa mga kaibigan</string>
+    <string name="settings_privacy_policy">Patakaran sa privacy</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">Light mode</string>
+    <string name="theme_dark_mode">Dark mode</string>
+    <string name="theme_system_default">System default</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">Maliit</string>
+    <string name="font_size_normal">Normal</string>
+    <string name="font_size_large">Malaki</string>
+    <string name="font_size_extra_large">Napakalaki</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">Missed call</string>
+    <string name="after_call_missed_desc">Impormasyon pagkatapos ng missed call</string>
+    <string name="after_call_no_answer_title">Walang sagot</string>
+    <string name="after_call_no_answer_desc">Impormasyon pagkatapos ng hindi nasagot na tawag</string>
+    <string name="after_call_complete_title">Natapos na tawag</string>
+    <string name="after_call_complete_desc">Impormasyon pagkatapos ng tawag</string>
+    <string name="after_call_unknown_number">Hindi kilalang numero</string>
+    <string name="after_call_duration_label">Tagal: %1$s</string>
+    <string name="after_call_quick_messages">Mabilis na mensahe</string>
+    <string name="after_call_quick_reply_1">Tatawagan kita ulit maya-maya.</string>
+    <string name="after_call_quick_reply_2">Hindi makapagsalita ngayon. Ano iyon?</string>
+    <string name="after_call_quick_reply_3">Mag-message ka na lang sa akin.</string>
+    <string name="after_call_channel_name">Impormasyon pagkatapos ng tawag</string>
+    <string name="after_call_channel_desc">Nagpapakita ng mga detalye pagkatapos ng tawag</string>
+    <string name="after_call_permission_title">Payagan ang telepono at call log</string>
+    <string name="after_call_permission_message">Magbigay ng pahintulot sa Telepono, Call log, at Notification.</string>
+    <string name="after_call_permission_allow">Payagan</string>
+    <string name="after_call_permission_required_msg">Hindi ibinigay ang kinakailangang pahintulot.</string>
+    <string name="after_call_overlay_title">Ipakita sa ibabaw ng ibang app</string>
+    <string name="after_call_overlay_message">Payagan upang awtomatikong mabuksan ang screen pagkatapos ng tawag.</string>
+    <string name="after_call_overlay_later">Mamaya</string>
+    <string name="after_call_overlay_open_settings">Buksan ang mga setting</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">Mag-swipe pakanan</string>
+    <string name="swipe_left_title">Mag-swipe pakaliwa</string>
+    <string name="swipe_right_dialog_title">Mag-swipe pakanan</string>
+    <string name="swipe_left_dialog_title">Mag-swipe pakaliwa</string>
+    <string name="swipe_customize">I-customize</string>
+    <string name="swipe_action_none">Wala</string>
+    <string name="swipe_action_archive">I-archive</string>
+    <string name="swipe_action_delete">Tanggalin</string>
+    <string name="swipe_action_block">I-block</string>
+    <string name="swipe_action_mark_read">Markahang nabasa</string>
+    <string name="swipe_action_mark_unread">Markahang hindi nabasa</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">Lagyan ng bituin</string>
+    <string name="menu_unstar">Alisin ang bituin</string>
+    <string name="menu_share">Ibahagi</string>
+    <string name="menu_forward">I-forward</string>
+    <string name="action_copy">Kopyahin</string>
+    <string name="msg_starred">Nilagyan ng bituin</string>
+    <string name="msg_unstarred">Inalis ang bituin</string>
+    <string name="msg_unstarred_plural">%1$d inalis ang bituin</string>
+    <string name="msg_deleted">Tinanggal ang mensahe</string>
+    <string name="msg_deleted_plural">%1$d mensahe ang tinanggal</string>
+    <string name="dialog_delete_message_title">Tanggalin ang mensahe?</string>
+    <string name="dialog_delete_message_body">Sigurado ka bang gusto mong tanggalin ang napiling mensahe?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">Babala: wala sa contacts ang nagpadala</string>
+    <string name="dialog_unknown_link_message">Galing sa hindi kilalang nagpadala ang link na ito. Bubuksan pa rin ba?</string>
+    <string name="action_open_link">Buksan ang link</string>
+    <string name="dialog_harmful_link_title">Kahina-hinalang link</string>
+    <string name="dialog_harmful_link_message">Maaaring mapanganib ang link na ito. Magpatuloy lamang kung pinagkakatiwalaan mo ang nagpadala.\n\n%1$s</string>
+    <string name="action_open_anyway">Buksan pa rin</string>
+    <string name="msg_no_browser_found">Walang app na makapagbubukas ng link na ito</string>
+</resources>

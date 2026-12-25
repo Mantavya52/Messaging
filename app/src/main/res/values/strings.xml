@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Messages</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Back</string>
+    <string name="action_search">Search</string>
+    <string name="action_more">More options</string>
+    <string name="action_done">Done</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_unarchive">Unarchive</string>
+    <string name="action_share">Share</string>
+    <string name="action_block">Block</string>
+    <string name="action_unblock">Unblock</string>
+    <string name="action_call">Call</string>
+    <string name="action_message">Message</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_add">Add</string>
+    <string name="action_delete_conversation">Delete conversation</string>
+    <string name="action_new_message">New message</string>
+    <string name="action_agree_continue">Agree &amp; continue</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">Messages</string>
+    <string name="title_select_language">Select Language</string>
+    <string name="tap_to_continue">Tap to continue</string>
+    <string name="title_set_default_sms">Set as default SMS app</string>
+    <string name="title_archived">Archived</string>
+    <string name="title_starred">Starred</string>
+    <string name="title_blocked">Blocked</string>
+    <string name="title_blocked_numbers">Blocked numbers</string>
+    <string name="title_blocked_messages">Blocked messages</string>
+    <string name="title_schedule_messages">Schedule Messages</string>
+    <string name="title_recycle_bin">Recycle bin</string>
+    <string name="title_backup_restore">Backup &amp; Restore</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_theme_mode">Theme mode</string>
+    <string name="title_font_size">Font size</string>
+    <string name="title_after_call">After call features</string>
+    <string name="title_swipe_actions">Swipe actions</string>
+    <string name="title_details">Details</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">Your archived conversation will appear here</string>
+    <string name="empty_starred">Your starred messages will appear here</string>
+    <string name="empty_scheduled">Automatically send a message, at the exact moment you’d like</string>
+    <string name="empty_blocked_numbers">No block numbers available</string>
+    <string name="empty_recycle_bin">No delete conversation available</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">Draft : </string>
+    <string name="label_failed_prefix">Failed to send</string>
+    <string name="label_sending">Sending...</string>
+    <string name="label_failed_tap_retry">Failed %1$s</string>
+    <string name="label_copy_otp">Copy “%1$s”</string>
+    <string name="label_write_message">Write a message...</string>
+    <string name="label_to">To:</string>
+    <string name="label_search_contacts_hint">Type name, phone number...</string>
+    <string name="hint_type_name_or_number">Type a name or number...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">Set SMS app as a default app</string>
+    <string name="desc_permission_default_sms">To send and receive a messages, set as your default SMS app.</string>
+    <string name="action_set_default_sms">Set as default SMS app</string>
+
+    <string name="title_permission_overlay">Display over other apps</string>
+    <string name="desc_permission_overlay">Allow Messages to display over other apps so the after-call screen can open automatically when a call ends.</string>
+    <string name="action_allow_overlay">Allow permission</string>
+
+    <string name="title_permission_after_call">Display After Call Screen\nInformation</string>
+    <string name="label_show_notification">Show notification</string>
+    <string name="desc_show_notification">Allow an app to post notifications.</string>
+    <string name="label_phone_permission">Phone permission</string>
+    <string name="desc_phone_permission">We access your call status during both incoming &amp; outgoing calls to monitor the calls activity &amp; display after call screen information. this feature improves call management by providing you with relevant call details after call ends.</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">Archived</string>
+    <string name="menu_schedule_sms">Schedule SMS</string>
+    <string name="menu_starred">Starred</string>
+    <string name="menu_backup_restore">Backup &amp; Restore</string>
+    <string name="menu_blocked">Blocked</string>
+    <string name="menu_mark_all_read">Mark all as read</string>
+    <string name="menu_recycle_bin">Recycle bin</string>
+    <string name="menu_settings">Settings</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">%1$02d selected</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_close_selection">Close selection</string>
+    <string name="bar_archived">Archived</string>
+    <string name="bar_unarchive">Unarchive</string>
+    <string name="bar_menu">Menu</string>
+    <string name="menu_pin_to_top">Pin to top</string>
+    <string name="menu_unpin_from_top">Unpin from top</string>
+    <string name="menu_mark_as_read">Mark as read</string>
+    <string name="menu_mark_as_unread">Mark as unread</string>
+    <string name="menu_mute">Mute</string>
+    <string name="menu_unmute">Unmute</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_no">No</string>
+    <string name="dialog_archive_title">Archive Conversation?</string>
+    <string name="dialog_archive_message">Are you sure you want to archive this conversation?</string>
+    <string name="dialog_unarchive_title">Unarchive Conversation?</string>
+    <string name="dialog_unarchive_message">Are you sure you want to unarchive this conversation?</string>
+    <string name="dialog_bin_title">Move to bin?</string>
+    <string name="dialog_bin_message">This conversation will be moved to the recycle bin.</string>
+    <string name="dialog_bin_option">Permanently delete?</string>
+    <string name="dialog_block_title">Block Numbers?</string>
+    <string name="dialog_block_message">You will no longer receive message from this numbers?</string>
+    <string name="dialog_block_option">Also delete conversation</string>
+    <string name="dialog_unblock_title">Unblock Conversation?</string>
+    <string name="dialog_unblock_message">Are you sure you want to unblock this conversation?</string>
+    <string name="dialog_unblock_number_title">Unblock Number?</string>
+    <string name="dialog_unblock_number_message">You will start receiving messages from %1$s again.</string>
+    <string name="dialog_add_blocked_title">Block number</string>
+    <string name="hint_enter_phone_number">Enter phone number</string>
+    <string name="dialog_try_again_title">Try Again</string>
+    <string name="dialog_try_again_message">Your message was not sent. Tap try again to send this message.</string>
+    <string name="action_try_again">Try Again</string>
+    <string name="empty_contacts">No contacts found</string>
+    <string name="msg_contacts_permission_required">Grant contacts permission to view your contacts</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">You will no longer receive message from this numbers</string>
+    <string name="empty_blocked_messages">No blocked messages available</string>
+    <string name="empty_blocked_numbers_search">No matching blocked numbers</string>
+    <string name="hint_search_blocked_numbers">Search blocked numbers...</string>
+    <string name="label_contact_is_blocked">Contact is blocked</string>
+    <string name="action_add_blocked_number">Add blocked number</string>
+    <string name="action_remove_blocked_number">Remove blocked number</string>
+    <string name="msg_number_blocked">Number blocked</string>
+    <string name="msg_number_unblocked">Number unblocked</string>
+    <string name="msg_number_already_blocked">Number is already blocked</string>
+    <string name="msg_enter_valid_number">Please enter a phone number</string>
+    <string name="msg_contact_unblocked">Contact unblocked</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">%1$s screen coming soon</string>
+    <string name="msg_all_marked_read">All conversations marked as read</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">Will be send: %1$s</string>
+    <string name="menu_send_now">Send now</string>
+    <string name="menu_copy">Copy</string>
+    <string name="menu_edit">Edit</string>
+    <string name="action_schedule_message">Schedule message</string>
+    <string name="label_schedule">Schedule</string>
+    <string name="label_contacts">Contacts</string>
+    <string name="label_schedule_for">Schedule for</string>
+    <string name="dialog_share_contact_title">Share contact as</string>
+    <string name="option_share_contact_file">File</string>
+    <string name="option_share_contact_text">Text</string>
+    <string name="title_edit_scheduled">Edit scheduled message</string>
+    <string name="msg_message_scheduled">Message scheduled for %1$s</string>
+    <string name="msg_schedule_future_required">Please choose a future date and time</string>
+    <string name="msg_enter_message_first">Write a message first to schedule</string>
+    <string name="msg_copied">Copied to clipboard</string>
+    <string name="msg_scheduled_deleted">Scheduled message deleted</string>
+    <string name="msg_scheduled_updated">Scheduled message updated</string>
+    <string name="label_scheduled_time">Scheduled time</string>
+    <string name="desc_schedule_options">Scheduled message options</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">Backup &amp; Restore Messages</string>
+    <string name="desc_backup_restore_messages">Messages can be backed up to your device\nand can be recovered any time</string>
+    <string name="action_message_backup">Message backup</string>
+    <string name="action_restore_now">Restore now</string>
+    <string name="msg_backup_in_progress">Backing up messages…</string>
+    <string name="msg_backup_success">Backed up %1$d messages</string>
+    <string name="msg_backup_empty">No messages available to back up</string>
+    <string name="msg_backup_failed">Backup failed. Please try again</string>
+    <string name="msg_restore_in_progress">Restoring messages…</string>
+    <string name="msg_restore_success">Restored %1$d messages</string>
+    <string name="msg_restore_up_to_date">All backed up messages are already on your device</string>
+    <string name="msg_no_backup_found">No backup found on this device</string>
+    <string name="msg_restore_failed">Restore failed. Please try again</string>
+    <string name="msg_default_sms_required_restore">Set Messages as your default SMS app to restore messages</string>
+    <string name="msg_sms_permission_required_backup">Grant SMS permission to back up messages</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">Empty</string>
+    <string name="action_empty">Empty</string>
+    <string name="action_restore">Restore</string>
+    <string name="dialog_empty_bin_title">Empty</string>
+    <string name="dialog_empty_bin_message">Are you sure you want to permanently delete this conversation?</string>
+    <string name="dialog_delete_conversation_title">Delete conversation?</string>
+    <string name="dialog_delete_conversation_message">Are you sure you want to permanently delete this conversation?</string>
+    <string name="dialog_restore_conversation_title">Restore conversation?</string>
+    <string name="dialog_restore_conversation_message">Are you sure you want to restore this conversation that was deleted?</string>
+    <string name="msg_moved_to_bin">Conversation moved to recycle bin</string>
+    <string name="msg_moved_to_bin_plural">%1$d conversations moved to recycle bin</string>
+    <string name="msg_restored_from_bin">Conversation restored</string>
+    <string name="msg_restored_from_bin_plural">%1$d conversations restored</string>
+    <string name="msg_permanently_deleted">Conversation deleted</string>
+    <string name="msg_permanently_deleted_plural">%1$d conversations deleted</string>
+    <string name="msg_bin_emptied">Recycle bin emptied</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">Personalization</string>
+    <string name="settings_section_more_function">More function</string>
+    <string name="settings_section_general">General</string>
+    <string name="settings_select_language">Select language</string>
+    <string name="settings_theme_mode">Theme mode</string>
+    <string name="settings_font_size">Fonts size</string>
+    <string name="settings_after_call">After call features</string>
+    <string name="settings_swipe_actions">Swipe actions</string>
+    <string name="settings_rate_us">Rate us</string>
+    <string name="settings_share_with_friends">Share with friends</string>
+    <string name="settings_privacy_policy">Privacy policy</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">Light mode</string>
+    <string name="theme_dark_mode">Dark mode</string>
+    <string name="theme_system_default">System default</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">Small</string>
+    <string name="font_size_normal">Normal</string>
+    <string name="font_size_large">Large</string>
+    <string name="font_size_extra_large">Extra large</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">Missed call</string>
+    <string name="after_call_missed_desc">Call information after missed call</string>
+    <string name="after_call_no_answer_title">No answer</string>
+    <string name="after_call_no_answer_desc">Call information after an unanswered call</string>
+    <string name="after_call_complete_title">Complete call</string>
+    <string name="after_call_complete_desc">Call information after the call is completed</string>
+    <string name="after_call_unknown_number">Unknown number</string>
+    <string name="after_call_duration_label">Duration: %1$s</string>
+    <string name="after_call_quick_messages">Quick message</string>
+    <string name="after_call_quick_reply_1">I\'ll call you back soon.</string>
+    <string name="after_call_quick_reply_2">Can\'t talk right now. What\'s up?</string>
+    <string name="after_call_quick_reply_3">Please send me a message.</string>
+    <string name="after_call_channel_name">After call information</string>
+    <string name="after_call_channel_desc">Shows call details and quick actions when a call ends</string>
+    <string name="after_call_permission_title">Allow phone &amp; call log access</string>
+    <string name="after_call_permission_message">To detect missed, unanswered, and completed calls and display the after-call screen, please grant Phone, Call log, and Notification permissions.</string>
+    <string name="after_call_permission_allow">Allow</string>
+    <string name="after_call_permission_required_msg">Required permissions were not granted. After-call feature could not be enabled.</string>
+    <string name="after_call_overlay_title">Display over other apps</string>
+    <string name="after_call_overlay_message">Allow Messages to display over other apps so the after-call screen can open automatically as soon as a call ends.</string>
+    <string name="after_call_overlay_later">Later</string>
+    <string name="after_call_overlay_open_settings">Open settings</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">Right swipe</string>
+    <string name="swipe_left_title">Left swipe</string>
+    <string name="swipe_right_dialog_title">Right Swipe</string>
+    <string name="swipe_left_dialog_title">Left Swipe</string>
+    <string name="swipe_customize">Customize</string>
+    <string name="swipe_action_none">None</string>
+    <string name="swipe_action_archive">Archive</string>
+    <string name="swipe_action_delete">Delete</string>
+    <string name="swipe_action_block">Block</string>
+    <string name="swipe_action_mark_read">Mark as read</string>
+    <string name="swipe_action_mark_unread">Mark as unread</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">Star</string>
+    <string name="menu_unstar">Unstar</string>
+    <string name="menu_share">Share</string>
+    <string name="menu_forward">Forward</string>
+    <string name="action_copy">Copy</string>
+    <string name="msg_starred">Message starred</string>
+    <string name="msg_unstarred">Message unstarred</string>
+    <string name="msg_unstarred_plural">%1$d messages unstarred</string>
+    <string name="msg_deleted">Message deleted</string>
+    <string name="msg_deleted_plural">%1$d messages deleted</string>
+    <string name="dialog_delete_message_title">Delete message?</string>
+    <string name="dialog_delete_message_body">Are you sure you want to delete the selected message?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">Caution: this sender isn\'t one of your contacts</string>
+    <string name="dialog_unknown_link_message">This link is from unknown sender. Are you sure you want to open it?</string>
+    <string name="action_open_link">Open Link</string>
+    <string name="dialog_harmful_link_title">Suspicious link</string>
+    <string name="dialog_harmful_link_message">This link might be harmful or try to steal your personal information. Only continue if you trust the sender.\n\n%1$s</string>
+    <string name="action_open_anyway">Open anyway</string>
+    <string name="msg_no_browser_found">No app available to open this link</string>
+</resources>

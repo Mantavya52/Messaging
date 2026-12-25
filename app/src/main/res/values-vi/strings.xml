@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Tin nhắn</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Quay lại</string>
+    <string name="action_search">Tìm kiếm</string>
+    <string name="action_more">Tùy chọn khác</string>
+    <string name="action_done">Xong</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_archive">Lưu trữ</string>
+    <string name="action_unarchive">Bỏ lưu trữ</string>
+    <string name="action_share">Chia sẻ</string>
+    <string name="action_block">Chặn</string>
+    <string name="action_unblock">Bỏ chặn</string>
+    <string name="action_call">Gọi</string>
+    <string name="action_message">Tin nhắn</string>
+    <string name="action_edit">Sửa</string>
+    <string name="action_add">Thêm</string>
+    <string name="action_delete_conversation">Xóa cuộc trò chuyện</string>
+    <string name="action_new_message">Tin nhắn mới</string>
+    <string name="action_agree_continue">Đồng ý &amp; tiếp tục</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">Tin nhắn</string>
+    <string name="title_select_language">Chọn ngôn ngữ</string>
+    <string name="tap_to_continue">Nhấn để tiếp tục</string>
+    <string name="title_set_default_sms">Đặt làm ứng dụng SMS mặc định</string>
+    <string name="title_archived">Đã lưu trữ</string>
+    <string name="title_starred">Có gắn sao</string>
+    <string name="title_blocked">Đã chặn</string>
+    <string name="title_blocked_numbers">Số đã chặn</string>
+    <string name="title_blocked_messages">Tin nhắn đã chặn</string>
+    <string name="title_schedule_messages">Hẹn giờ gửi tin</string>
+    <string name="title_recycle_bin">Thùng rác</string>
+    <string name="title_backup_restore">Sao lưu &amp; Khôi phục</string>
+    <string name="title_settings">Cài đặt</string>
+    <string name="title_theme_mode">Chế độ giao diện</string>
+    <string name="title_font_size">Cỡ chữ</string>
+    <string name="title_after_call">Tính năng sau cuộc gọi</string>
+    <string name="title_swipe_actions">Thao tác vuốt</string>
+    <string name="title_details">Chi tiết</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">Các cuộc trò chuyện đã lưu trữ sẽ hiển thị ở đây</string>
+    <string name="empty_starred">Các tin nhắn có gắn sao sẽ hiển thị ở đây</string>
+    <string name="empty_scheduled">Tự động gửi tin nhắn đúng thời điểm bạn muốn</string>
+    <string name="empty_blocked_numbers">Không có số nào bị chặn</string>
+    <string name="empty_recycle_bin">Không có cuộc trò chuyện nào đã xóa</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">Nháp : </string>
+    <string name="label_failed_prefix">Gửi thất bại</string>
+    <string name="label_sending">Đang gửi...</string>
+    <string name="label_failed_tap_retry">Lỗi %1$s</string>
+    <string name="label_copy_otp">Sao chép “%1$s”</string>
+    <string name="label_write_message">Nhập tin nhắn...</string>
+    <string name="label_to">Đến:</string>
+    <string name="label_search_contacts_hint">Nhập tên, số điện thoại...</string>
+    <string name="hint_type_name_or_number">Nhập tên hoặc số...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">Đặt làm ứng dụng SMS mặc định</string>
+    <string name="desc_permission_default_sms">Để gửi và nhận tin nhắn, hãy đặt làm ứng dụng SMS mặc định.</string>
+    <string name="action_set_default_sms">Đặt mặc định</string>
+
+    <string name="title_permission_overlay">Hiển thị trên ứng dụng khác</string>
+    <string name="desc_permission_overlay">Cho phép Tin nhắn hiển thị trên ứng dụng khác để tự động mở màn hình sau cuộc gọi.</string>
+    <string name="action_allow_overlay">Cho phép</string>
+
+    <string name="title_permission_after_call">Hiển thị thông tin\nsau cuộc gọi</string>
+    <string name="label_show_notification">Hiển thị thông báo</string>
+    <string name="desc_show_notification">Cho phép ứng dụng đăng thông báo.</string>
+    <string name="label_phone_permission">Quyền điện thoại</string>
+    <string name="desc_phone_permission">Chúng tôi truy cập trạng thái cuộc gọi đến và đi để hiển thị thông tin hữu ích sau khi kết thúc cuộc gọi.</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">Đã lưu trữ</string>
+    <string name="menu_schedule_sms">Hẹn giờ SMS</string>
+    <string name="menu_starred">Có gắn sao</string>
+    <string name="menu_backup_restore">Sao lưu &amp; Khôi phục</string>
+    <string name="menu_blocked">Đã chặn</string>
+    <string name="menu_mark_all_read">Đánh dấu tất cả đã đọc</string>
+    <string name="menu_recycle_bin">Thùng rác</string>
+    <string name="menu_settings">Cài đặt</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">Đã chọn %1$02d</string>
+    <string name="action_select_all">Chọn tất cả</string>
+    <string name="action_close_selection">Đóng chọn</string>
+    <string name="bar_archived">Lưu trữ</string>
+    <string name="bar_unarchive">Bỏ lưu trữ</string>
+    <string name="bar_menu">Menu</string>
+    <string name="menu_pin_to_top">Ghim lên đầu</string>
+    <string name="menu_unpin_from_top">Bỏ ghim</string>
+    <string name="menu_mark_as_read">Đánh dấu đã đọc</string>
+    <string name="menu_mark_as_unread">Đánh dấu chưa đọc</string>
+    <string name="menu_mute">Tắt tiếng</string>
+    <string name="menu_unmute">Bật tiếng</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">Có</string>
+    <string name="dialog_no">Không</string>
+    <string name="dialog_archive_title">Lưu trữ cuộc trò chuyện?</string>
+    <string name="dialog_archive_message">Bạn có chắc muốn lưu trữ cuộc trò chuyện này?</string>
+    <string name="dialog_unarchive_title">Bỏ lưu trữ cuộc trò chuyện?</string>
+    <string name="dialog_unarchive_message">Bạn có chắc muốn bỏ lưu trữ cuộc trò chuyện này?</string>
+    <string name="dialog_bin_title">Chuyển vào thùng rác?</string>
+    <string name="dialog_bin_message">Cuộc trò chuyện này sẽ được chuyển vào thùng rác.</string>
+    <string name="dialog_bin_option">Xóa vĩnh viễn?</string>
+    <string name="dialog_block_title">Chặn số?</string>
+    <string name="dialog_block_message">Bạn sẽ không nhận tin nhắn từ số này nữa.</string>
+    <string name="dialog_block_option">Xóa cả cuộc trò chuyện</string>
+    <string name="dialog_unblock_title">Bỏ chặn cuộc trò chuyện?</string>
+    <string name="dialog_unblock_message">Bạn có chắc muốn bỏ chặn cuộc trò chuyện này?</string>
+    <string name="dialog_unblock_number_title">Bỏ chặn số?</string>
+    <string name="dialog_unblock_number_message">Bạn sẽ nhận lại tin nhắn từ %1$s.</string>
+    <string name="dialog_add_blocked_title">Chặn số</string>
+    <string name="hint_enter_phone_number">Nhập số điện thoại</string>
+    <string name="dialog_try_again_title">Thử lại</string>
+    <string name="dialog_try_again_message">Không thể gửi tin nhắn. Nhấn thử lại để gửi lại.</string>
+    <string name="action_try_again">Thử lại</string>
+    <string name="empty_contacts">Không tìm thấy liên hệ</string>
+    <string name="msg_contacts_permission_required">Cấp quyền danh bạ để xem liên hệ</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">Bạn sẽ không nhận tin nhắn từ số này nữa</string>
+    <string name="empty_blocked_messages">Không có tin nhắn bị chặn</string>
+    <string name="empty_blocked_numbers_search">Không tìm thấy số phù hợp</string>
+    <string name="hint_search_blocked_numbers">Tìm số đã chặn...</string>
+    <string name="label_contact_is_blocked">Liên hệ đã bị chặn</string>
+    <string name="action_add_blocked_number">Thêm số chặn</string>
+    <string name="action_remove_blocked_number">Xóa số chặn</string>
+    <string name="msg_number_blocked">Đã chặn số</string>
+    <string name="msg_number_unblocked">Đã bỏ chặn số</string>
+    <string name="msg_number_already_blocked">Số đã bị chặn</string>
+    <string name="msg_enter_valid_number">Vui lòng nhập số điện thoại</string>
+    <string name="msg_contact_unblocked">Đã bỏ chặn liên hệ</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">Màn hình %1$s sắp ra mắt</string>
+    <string name="msg_all_marked_read">Đã đánh dấu tất cả là đã đọc</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">Sẽ gửi: %1$s</string>
+    <string name="menu_send_now">Gửi ngay</string>
+    <string name="menu_copy">Sao chép</string>
+    <string name="menu_edit">Sửa</string>
+    <string name="action_schedule_message">Hẹn giờ gửi tin</string>
+    <string name="label_schedule">Hẹn giờ</string>
+    <string name="label_contacts">Danh bạ</string>
+    <string name="label_schedule_for">Hẹn giờ cho</string>
+    <string name="dialog_share_contact_title">Chia sẻ liên hệ dưới dạng</string>
+    <string name="option_share_contact_file">Tệp</string>
+    <string name="option_share_contact_text">Văn bản</string>
+    <string name="title_edit_scheduled">Sửa tin nhắn hẹn giờ</string>
+    <string name="msg_message_scheduled">Đã hẹn giờ cho %1$s</string>
+    <string name="msg_schedule_future_required">Vui lòng chọn ngày giờ trong tương lai</string>
+    <string name="msg_enter_message_first">Hãy nhập tin nhắn trước khi hẹn giờ</string>
+    <string name="msg_copied">Đã sao chép</string>
+    <string name="msg_scheduled_deleted">Đã xóa tin hẹn giờ</string>
+    <string name="msg_scheduled_updated">Đã cập nhật tin hẹn giờ</string>
+    <string name="label_scheduled_time">Thời gian hẹn</string>
+    <string name="desc_schedule_options">Tùy chọn tin hẹn giờ</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">Sao lưu &amp; Khôi phục tin nhắn</string>
+    <string name="desc_backup_restore_messages">Tin nhắn có thể được sao lưu trên thiết bị\nvà khôi phục bất kỳ lúc nào</string>
+    <string name="action_message_backup">Sao lưu</string>
+    <string name="action_restore_now">Khôi phục ngay</string>
+    <string name="msg_backup_in_progress">Đang sao lưu…</string>
+    <string name="msg_backup_success">Đã sao lưu %1$d tin nhắn</string>
+    <string name="msg_backup_empty">Không có tin nhắn để sao lưu</string>
+    <string name="msg_backup_failed">Sao lưu thất bại. Vui lòng thử lại</string>
+    <string name="msg_restore_in_progress">Đang khôi phục…</string>
+    <string name="msg_restore_success">Đã khôi phục %1$d tin nhắn</string>
+    <string name="msg_restore_up_to_date">Tất cả tin nhắn đã có trên thiết bị</string>
+    <string name="msg_no_backup_found">Không tìm thấy bản sao lưu</string>
+    <string name="msg_restore_failed">Khôi phục thất bại. Vui lòng thử lại</string>
+    <string name="msg_default_sms_required_restore">Đặt làm ứng dụng SMS mặc định để khôi phục</string>
+    <string name="msg_sms_permission_required_backup">Cấp quyền SMS để sao lưu</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">Dọn trống</string>
+    <string name="action_empty">Dọn trống</string>
+    <string name="action_restore">Khôi phục</string>
+    <string name="dialog_empty_bin_title">Dọn trống</string>
+    <string name="dialog_empty_bin_message">Bạn có chắc muốn xóa vĩnh viễn cuộc trò chuyện này?</string>
+    <string name="dialog_delete_conversation_title">Xóa cuộc trò chuyện?</string>
+    <string name="dialog_delete_conversation_message">Bạn có chắc muốn xóa vĩnh viễn cuộc trò chuyện này?</string>
+    <string name="dialog_restore_conversation_title">Khôi phục cuộc trò chuyện?</string>
+    <string name="dialog_restore_conversation_message">Bạn có chắc muốn khôi phục cuộc trò chuyện này?</string>
+    <string name="msg_moved_to_bin">Đã chuyển vào thùng rác</string>
+    <string name="msg_moved_to_bin_plural">Đã chuyển %1$d cuộc trò chuyện vào thùng rác</string>
+    <string name="msg_restored_from_bin">Đã khôi phục</string>
+    <string name="msg_restored_from_bin_plural">Đã khôi phục %1$d cuộc trò chuyện</string>
+    <string name="msg_permanently_deleted">Đã xóa</string>
+    <string name="msg_permanently_deleted_plural">Đã xóa %1$d cuộc trò chuyện</string>
+    <string name="msg_bin_emptied">Đã dọn trống thùng rác</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">Cá nhân hóa</string>
+    <string name="settings_section_more_function">Chức năng khác</string>
+    <string name="settings_section_general">Chung</string>
+    <string name="settings_select_language">Chọn ngôn ngữ</string>
+    <string name="settings_theme_mode">Chế độ giao diện</string>
+    <string name="settings_font_size">Cỡ chữ</string>
+    <string name="settings_after_call">Tính năng sau cuộc gọi</string>
+    <string name="settings_swipe_actions">Thao tác vuốt</string>
+    <string name="settings_rate_us">Đánh giá</string>
+    <string name="settings_share_with_friends">Chia sẻ với bạn bè</string>
+    <string name="settings_privacy_policy">Chính sách bảo mật</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">Chế độ sáng</string>
+    <string name="theme_dark_mode">Chế độ tối</string>
+    <string name="theme_system_default">Mặc định hệ thống</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">Nhỏ</string>
+    <string name="font_size_normal">Bình thường</string>
+    <string name="font_size_large">Lớn</string>
+    <string name="font_size_extra_large">Rất lớn</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">Cuộc gọi nhỡ</string>
+    <string name="after_call_missed_desc">Thông tin sau cuộc gọi nhỡ</string>
+    <string name="after_call_no_answer_title">Không trả lời</string>
+    <string name="after_call_no_answer_desc">Thông tin sau cuộc gọi không nghe máy</string>
+    <string name="after_call_complete_title">Cuộc gọi hoàn tất</string>
+    <string name="after_call_complete_desc">Thông tin sau khi kết thúc cuộc gọi</string>
+    <string name="after_call_unknown_number">Số không xác định</string>
+    <string name="after_call_duration_label">Thời lượng: %1$s</string>
+    <string name="after_call_quick_messages">Tin nhắn nhanh</string>
+    <string name="after_call_quick_reply_1">Tôi sẽ gọi lại cho bạn sớm.</string>
+    <string name="after_call_quick_reply_2">Bây giờ không nói chuyện được. Có chuyện gì vậy?</string>
+    <string name="after_call_quick_reply_3">Vui lòng gửi tin nhắn cho tôi.</string>
+    <string name="after_call_channel_name">Thông tin sau cuộc gọi</string>
+    <string name="after_call_channel_desc">Hiển thị chi tiết và thao tác nhanh sau cuộc gọi</string>
+    <string name="after_call_permission_title">Cấp quyền điện thoại &amp; nhật ký</string>
+    <string name="after_call_permission_message">Cấp quyền Điện thoại, Nhật ký cuộc gọi và Thông báo để hiển thị màn hình sau cuộc gọi.</string>
+    <string name="after_call_permission_allow">Cho phép</string>
+    <string name="after_call_permission_required_msg">Chưa cấp quyền cần thiết.</string>
+    <string name="after_call_overlay_title">Hiển thị trên ứng dụng khác</string>
+    <string name="after_call_overlay_message">Cho phép Tin nhắn hiển thị trên ứng dụng khác để tự động mở màn hình sau cuộc gọi.</string>
+    <string name="after_call_overlay_later">Để sau</string>
+    <string name="after_call_overlay_open_settings">Mở cài đặt</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">Vuốt phải</string>
+    <string name="swipe_left_title">Vuốt trái</string>
+    <string name="swipe_right_dialog_title">Vuốt phải</string>
+    <string name="swipe_left_dialog_title">Vuốt trái</string>
+    <string name="swipe_customize">Tùy chỉnh</string>
+    <string name="swipe_action_none">Không</string>
+    <string name="swipe_action_archive">Lưu trữ</string>
+    <string name="swipe_action_delete">Xóa</string>
+    <string name="swipe_action_block">Chặn</string>
+    <string name="swipe_action_mark_read">Đánh dấu đã đọc</string>
+    <string name="swipe_action_mark_unread">Đánh dấu chưa đọc</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">Gắn sao</string>
+    <string name="menu_unstar">Bỏ sao</string>
+    <string name="menu_share">Chia sẻ</string>
+    <string name="menu_forward">Chuyển tiếp</string>
+    <string name="action_copy">Sao chép</string>
+    <string name="msg_starred">Đã gắn sao</string>
+    <string name="msg_unstarred">Đã bỏ sao</string>
+    <string name="msg_unstarred_plural">Đã bỏ sao %1$d tin nhắn</string>
+    <string name="msg_deleted">Đã xóa tin nhắn</string>
+    <string name="msg_deleted_plural">Đã xóa %1$d tin nhắn</string>
+    <string name="dialog_delete_message_title">Xóa tin nhắn?</string>
+    <string name="dialog_delete_message_body">Bạn có chắc muốn xóa tin nhắn đã chọn?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">Cảnh báo: người gửi không có trong danh bạ</string>
+    <string name="dialog_unknown_link_message">Liên kết từ người gửi không xác định. Bạn có chắc muốn mở?</string>
+    <string name="action_open_link">Mở liên kết</string>
+    <string name="dialog_harmful_link_title">Liên kết đáng ngờ</string>
+    <string name="dialog_harmful_link_message">Liên kết này có thể gây hại. Chỉ tiếp tục nếu bạn tin tưởng người gửi.\n\n%1$s</string>
+    <string name="action_open_anyway">Vẫn mở</string>
+    <string name="msg_no_browser_found">Không có ứng dụng để mở liên kết này</string>
+</resources>

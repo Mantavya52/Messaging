@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">الرسائل</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">رجوع</string>
+    <string name="action_search">بحث</string>
+    <string name="action_more">المزيد من الخيارات</string>
+    <string name="action_done">تم</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_archive">أرشفة</string>
+    <string name="action_unarchive">إلغاء الأرشفة</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_block">حظر</string>
+    <string name="action_unblock">إلغاء الحظر</string>
+    <string name="action_call">اتصال</string>
+    <string name="action_message">رسالة</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_add">إضافة</string>
+    <string name="action_delete_conversation">حذف المحادثة</string>
+    <string name="action_new_message">رسالة جديدة</string>
+    <string name="action_agree_continue">موافقة ومتابعة</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">الرسائل</string>
+    <string name="title_select_language">اختر اللغة</string>
+    <string name="tap_to_continue">اضغط للمتابعة</string>
+    <string name="title_set_default_sms">تعيين كتطبيق الرسائل الافتراضي</string>
+    <string name="title_archived">المؤرشفة</string>
+    <string name="title_starred">المميزة بنجمة</string>
+    <string name="title_blocked">المحظورة</string>
+    <string name="title_blocked_numbers">الأرقام المحظورة</string>
+    <string name="title_blocked_messages">الرسائل المحظورة</string>
+    <string name="title_schedule_messages">الرسائل المجدولة</string>
+    <string name="title_recycle_bin">سلة المحذوفات</string>
+    <string name="title_backup_restore">النسخ الاحتياطي والاستعادة</string>
+    <string name="title_settings">الإعدادات</string>
+    <string name="title_theme_mode">المظهر</string>
+    <string name="title_font_size">حجم الخط</string>
+    <string name="title_after_call">ميزات ما بعد المكالمة</string>
+    <string name="title_swipe_actions">إجراءات التمرير</string>
+    <string name="title_details">التفاصيل</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">ستظهر محادثاتك المؤرشفة هنا</string>
+    <string name="empty_starred">ستظهر رسائلك المميزة بنجمة هنا</string>
+    <string name="empty_scheduled">أرسل رسالة تلقائياً في الوقت المحدد الذي تريده</string>
+    <string name="empty_blocked_numbers">لا توجد أرقام محظورة</string>
+    <string name="empty_recycle_bin">لا توجد محادثات محذوفة</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">مسودة : </string>
+    <string name="label_failed_prefix">فشل الإرسال</string>
+    <string name="label_sending">جارٍ الإرسال...</string>
+    <string name="label_failed_tap_retry">فشل %1$s</string>
+    <string name="label_copy_otp">نسخ “%1$s”</string>
+    <string name="label_write_message">اكتب رسالة...</string>
+    <string name="label_to">إلى:</string>
+    <string name="label_search_contacts_hint">اكتب الاسم أو الرقم...</string>
+    <string name="hint_type_name_or_number">اكتب اسماً أو رقماً...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">تعيين كتطبيق SMS افتراضي</string>
+    <string name="desc_permission_default_sms">لإرسال الرسائل واستقبالها، عيّنه كتطبيق الرسائل الافتراضي.</string>
+    <string name="action_set_default_sms">تعيين كافتراضي</string>
+
+    <string name="title_permission_overlay">الظهور فوق التطبيقات الأخرى</string>
+    <string name="desc_permission_overlay">اسمح لتطبيق الرسائل بالظهور فوق التطبيقات الأخرى لفتح شاشة ما بعد المكالمة تلقائياً.</string>
+    <string name="action_allow_overlay">سماح</string>
+
+    <string name="title_permission_after_call">عرض معلومات شاشة\nما بعد المكالمة</string>
+    <string name="label_show_notification">عرض الإشعارات</string>
+    <string name="desc_show_notification">السماح للتطبيق بإرسال إشعارات.</string>
+    <string name="label_phone_permission">إذن الهاتف</string>
+    <string name="desc_phone_permission">نصل إلى حالة المكالمات الواردة والصادرة لعرض تفاصيل مفيدة بعد انتهاء المكالمة.</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">المؤرشفة</string>
+    <string name="menu_schedule_sms">جدولة رسالة</string>
+    <string name="menu_starred">المميزة بنجمة</string>
+    <string name="menu_backup_restore">النسخ الاحتياطي والاستعادة</string>
+    <string name="menu_blocked">المحظورة</string>
+    <string name="menu_mark_all_read">تعيين الكل كمقروء</string>
+    <string name="menu_recycle_bin">سلة المحذوفات</string>
+    <string name="menu_settings">الإعدادات</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">تم تحديد %1$02d</string>
+    <string name="action_select_all">تحديد الكل</string>
+    <string name="action_close_selection">إغلاق التحديد</string>
+    <string name="bar_archived">أرشفة</string>
+    <string name="bar_unarchive">إلغاء الأرشفة</string>
+    <string name="bar_menu">القائمة</string>
+    <string name="menu_pin_to_top">تثبيت بالأعلى</string>
+    <string name="menu_unpin_from_top">إلغاء التثبيت</string>
+    <string name="menu_mark_as_read">تعيين كمقروء</string>
+    <string name="menu_mark_as_unread">تعيين كغير مقروء</string>
+    <string name="menu_mute">كتم</string>
+    <string name="menu_unmute">إلغاء الكتم</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">نعم</string>
+    <string name="dialog_no">لا</string>
+    <string name="dialog_archive_title">أرشفة المحادثة؟</string>
+    <string name="dialog_archive_message">هل تريد بالتأكيد أرشفة هذه المحادثة؟</string>
+    <string name="dialog_unarchive_title">إلغاء أرشفة المحادثة؟</string>
+    <string name="dialog_unarchive_message">هل تريد بالتأكيد إلغاء أرشفة هذه المحادثة؟</string>
+    <string name="dialog_bin_title">نقل إلى السلة؟</string>
+    <string name="dialog_bin_message">سيتم نقل هذه المحادثة إلى سلة المحذوفات.</string>
+    <string name="dialog_bin_option">حذف نهائي؟</string>
+    <string name="dialog_block_title">حظر الأرقام؟</string>
+    <string name="dialog_block_message">لن تتلقى رسائل من هذه الأرقام بعد الآن.</string>
+    <string name="dialog_block_option">حذف المحادثة أيضاً</string>
+    <string name="dialog_unblock_title">إلغاء حظر المحادثة؟</string>
+    <string name="dialog_unblock_message">هل تريد بالتأكيد إلغاء حظر هذه المحادثة؟</string>
+    <string name="dialog_unblock_number_title">إلغاء حظر الرقم؟</string>
+    <string name="dialog_unblock_number_message">ستبدأ في تلقي الرسائل من %1$s مجدداً.</string>
+    <string name="dialog_add_blocked_title">حظر رقم</string>
+    <string name="hint_enter_phone_number">أدخل رقم الهاتف</string>
+    <string name="dialog_try_again_title">حاول مجدداً</string>
+    <string name="dialog_try_again_message">لم يتم إرسال رسالتك. اضغط لإعادة المحاولة.</string>
+    <string name="action_try_again">إعادة المحاولة</string>
+    <string name="empty_contacts">لم يتم العثور على جهات اتصال</string>
+    <string name="msg_contacts_permission_required">امنح إذن جهات الاتصال لعرضها</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">لن تتلقى رسائل من هذه الأرقام بعد الآن</string>
+    <string name="empty_blocked_messages">لا توجد رسائل محظورة</string>
+    <string name="empty_blocked_numbers_search">لا توجد أرقام مطابقة</string>
+    <string name="hint_search_blocked_numbers">البحث في الأرقام المحظورة...</string>
+    <string name="label_contact_is_blocked">جهة الاتصال محظورة</string>
+    <string name="action_add_blocked_number">إضافة رقم محظور</string>
+    <string name="action_remove_blocked_number">إزالة رقم محظور</string>
+    <string name="msg_number_blocked">تم حظر الرقم</string>
+    <string name="msg_number_unblocked">تم إلغاء حظر الرقم</string>
+    <string name="msg_number_already_blocked">الرقم محظور بالفعل</string>
+    <string name="msg_enter_valid_number">يرجى إدخال رقم هاتف</string>
+    <string name="msg_contact_unblocked">تم إلغاء حظر جهة الاتصال</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">شاشة %1$s قريباً</string>
+    <string name="msg_all_marked_read">تم تعيين جميع المحادثات كمقروءة</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">سيتم الإرسال: %1$s</string>
+    <string name="menu_send_now">إرسال الآن</string>
+    <string name="menu_copy">نسخ</string>
+    <string name="menu_edit">تعديل</string>
+    <string name="action_schedule_message">جدولة رسالة</string>
+    <string name="label_schedule">جدولة</string>
+    <string name="label_contacts">جهات الاتصال</string>
+    <string name="label_schedule_for">جدولة لـ</string>
+    <string name="dialog_share_contact_title">مشاركة جهة الاتصال كـ</string>
+    <string name="option_share_contact_file">ملف</string>
+    <string name="option_share_contact_text">نص</string>
+    <string name="title_edit_scheduled">تعديل الرسالة المجدولة</string>
+    <string name="msg_message_scheduled">تمت جدولة الرسالة في %1$s</string>
+    <string name="msg_schedule_future_required">يرجى اختيار تاريخ ووقت في المستقبل</string>
+    <string name="msg_enter_message_first">اكتب رسالة أولاً للجدولة</string>
+    <string name="msg_copied">تم النسخ إلى الحافظة</string>
+    <string name="msg_scheduled_deleted">تم حذف الرسالة المجدولة</string>
+    <string name="msg_scheduled_updated">تم تحديث الرسالة المجدولة</string>
+    <string name="label_scheduled_time">الوقت المجدول</string>
+    <string name="desc_schedule_options">خيارات الرسالة المجدولة</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">النسخ الاحتياطي والاستعادة</string>
+    <string name="desc_backup_restore_messages">يمكن نسخ الرسائل احتياطياً على جهازك\nواستعادتها في أي وقت</string>
+    <string name="action_message_backup">نسخ احتياطي</string>
+    <string name="action_restore_now">استعادة الآن</string>
+    <string name="msg_backup_in_progress">جارٍ النسخ الاحتياطي…</string>
+    <string name="msg_backup_success">تم نسخ %1$d رسالة احتياطياً</string>
+    <string name="msg_backup_empty">لا توجد رسائل للنسخ</string>
+    <string name="msg_backup_failed">فشل النسخ الاحتياطي. حاول مجدداً</string>
+    <string name="msg_restore_in_progress">جارٍ الاستعادة…</string>
+    <string name="msg_restore_success">تمت استعادة %1$d رسالة</string>
+    <string name="msg_restore_up_to_date">جميع الرسائل موجودة بالفعل على جهازك</string>
+    <string name="msg_no_backup_found">لم يتم العثور على نسخة احتياطية</string>
+    <string name="msg_restore_failed">فشلت الاستعادة. حاول مجدداً</string>
+    <string name="msg_default_sms_required_restore">عيّنه كتطبيق الرسائل الافتراضي للاستعادة</string>
+    <string name="msg_sms_permission_required_backup">امنح إذن الرسائل للنسخ الاحتياطي</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">إفراغ</string>
+    <string name="action_empty">إفراغ</string>
+    <string name="action_restore">استعادة</string>
+    <string name="dialog_empty_bin_title">إفراغ</string>
+    <string name="dialog_empty_bin_message">هل تريد حذف هذه المحادثة نهائياً؟</string>
+    <string name="dialog_delete_conversation_title">حذف المحادثة؟</string>
+    <string name="dialog_delete_conversation_message">هل تريد حذف هذه المحادثة نهائياً؟</string>
+    <string name="dialog_restore_conversation_title">استعادة المحادثة؟</string>
+    <string name="dialog_restore_conversation_message">هل تريد استعادة هذه المحادثة المحذوفة؟</string>
+    <string name="msg_moved_to_bin">تم النقل إلى السلة</string>
+    <string name="msg_moved_to_bin_plural">تم نقل %1$d محادثات إلى السلة</string>
+    <string name="msg_restored_from_bin">تمت استعادة المحادثة</string>
+    <string name="msg_restored_from_bin_plural">تمت استعادة %1$d محادثات</string>
+    <string name="msg_permanently_deleted">تم حذف المحادثة</string>
+    <string name="msg_permanently_deleted_plural">تم حذف %1$d محادثات</string>
+    <string name="msg_bin_emptied">تم إفراغ سلة المحذوفات</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">التخصيص</string>
+    <string name="settings_section_more_function">ميزات إضافية</string>
+    <string name="settings_section_general">عام</string>
+    <string name="settings_select_language">اختر اللغة</string>
+    <string name="settings_theme_mode">المظهر</string>
+    <string name="settings_font_size">حجم الخط</string>
+    <string name="settings_after_call">ميزات ما بعد المكالمة</string>
+    <string name="settings_swipe_actions">إجراءات التمرير</string>
+    <string name="settings_rate_us">قيّمنا</string>
+    <string name="settings_share_with_friends">مشاركة مع الأصدقاء</string>
+    <string name="settings_privacy_policy">سياسة الخصوصية</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">الوضع الفاتح</string>
+    <string name="theme_dark_mode">الوضع الداكن</string>
+    <string name="theme_system_default">افتراضي النظام</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">صغير</string>
+    <string name="font_size_normal">عادي</string>
+    <string name="font_size_large">كبير</string>
+    <string name="font_size_extra_large">كبير جداً</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">مكالمة فائتة</string>
+    <string name="after_call_missed_desc">معلومات بعد المكالمة الفائتة</string>
+    <string name="after_call_no_answer_title">لم يتم الرد</string>
+    <string name="after_call_no_answer_desc">معلومات بعد مكالمة لم يتم الرد عليها</string>
+    <string name="after_call_complete_title">مكالمة مكتملة</string>
+    <string name="after_call_complete_desc">معلومات بعد انتهاء المكالمة</string>
+    <string name="after_call_unknown_number">رقم غير معروف</string>
+    <string name="after_call_duration_label">المدة: %1$s</string>
+    <string name="after_call_quick_messages">رسالة سريعة</string>
+    <string name="after_call_quick_reply_1">سأعاود الاتصال بك قريباً.</string>
+    <string name="after_call_quick_reply_2">لا أستطيع التحدث الآن. ما الأمر؟</string>
+    <string name="after_call_quick_reply_3">يرجى إرسال رسالة لي.</string>
+    <string name="after_call_channel_name">معلومات ما بعد المكالمة</string>
+    <string name="after_call_channel_desc">يعرض تفاصيل المكالمة وإجراءات سريعة بعد انتهائها</string>
+    <string name="after_call_permission_title">السماح بالوصول إلى الهاتف وسجل المكالمات</string>
+    <string name="after_call_permission_message">امنح أذونات الهاتف وسجل المكالمات والإشعارات لعرض شاشة ما بعد المكالمة.</string>
+    <string name="after_call_permission_allow">سماح</string>
+    <string name="after_call_permission_required_msg">لم يتم منح الأذونات المطلوبة.</string>
+    <string name="after_call_overlay_title">الظهور فوق التطبيقات الأخرى</string>
+    <string name="after_call_overlay_message">اسمح للرسائل بالظهور فوق التطبيقات الأخرى لفتح الشاشة تلقائياً.</string>
+    <string name="after_call_overlay_later">لاحقاً</string>
+    <string name="after_call_overlay_open_settings">فتح الإعدادات</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">التمرير لليمين</string>
+    <string name="swipe_left_title">التمرير لليسار</string>
+    <string name="swipe_right_dialog_title">تمرير لليمين</string>
+    <string name="swipe_left_dialog_title">تمرير لليسار</string>
+    <string name="swipe_customize">تخصيص</string>
+    <string name="swipe_action_none">لا شيء</string>
+    <string name="swipe_action_archive">أرشفة</string>
+    <string name="swipe_action_delete">حذف</string>
+    <string name="swipe_action_block">حظر</string>
+    <string name="swipe_action_mark_read">تعيين كمقروء</string>
+    <string name="swipe_action_mark_unread">تعيين كغير مقروء</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">تمييز بنجمة</string>
+    <string name="menu_unstar">إزالة النجمة</string>
+    <string name="menu_share">مشاركة</string>
+    <string name="menu_forward">إعادة توجيه</string>
+    <string name="action_copy">نسخ</string>
+    <string name="msg_starred">تم تمييز الرسالة بنجمة</string>
+    <string name="msg_unstarred">تمت إزالة النجمة</string>
+    <string name="msg_unstarred_plural">تمت إزالة النجمة من %1$d رسائل</string>
+    <string name="msg_deleted">تم حذف الرسالة</string>
+    <string name="msg_deleted_plural">تم حذف %1$d رسائل</string>
+    <string name="dialog_delete_message_title">حذف الرسالة؟</string>
+    <string name="dialog_delete_message_body">هل تريد بالتأكيد حذف الرسالة المحددة؟</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">تنبيه: هذا المرسل ليس في جهات اتصالك</string>
+    <string name="dialog_unknown_link_message">هذا الرابط من مرسل غير معروف. هل تريد فتحه؟</string>
+    <string name="action_open_link">فتح الرابط</string>
+    <string name="dialog_harmful_link_title">رابط مشبوه</string>
+    <string name="dialog_harmful_link_message">قد يكون هذا الرابط ضاراً. تابع فقط إذا كنت تثق في المرسل.\n\n%1$s</string>
+    <string name="action_open_anyway">فتح على أي حال</string>
+    <string name="msg_no_browser_found">لا يوجد تطبيق متاح لفتح هذا الرابط</string>
+</resources>

@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">ข้อความ</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">ย้อนกลับ</string>
+    <string name="action_search">ค้นหา</string>
+    <string name="action_more">ตัวเลือกเพิ่มเติม</string>
+    <string name="action_done">เสร็จสิ้น</string>
+    <string name="action_cancel">ยกเลิก</string>
+    <string name="action_save">บันทึก</string>
+    <string name="action_delete">ลบ</string>
+    <string name="action_archive">เก็บถาวร</string>
+    <string name="action_unarchive">เลิกเก็บถาวร</string>
+    <string name="action_share">แชร์</string>
+    <string name="action_block">บล็อก</string>
+    <string name="action_unblock">เลิกบล็อก</string>
+    <string name="action_call">โทร</string>
+    <string name="action_message">ข้อความ</string>
+    <string name="action_edit">แก้ไข</string>
+    <string name="action_add">เพิ่ม</string>
+    <string name="action_delete_conversation">ลบการสนทนา</string>
+    <string name="action_new_message">ข้อความใหม่</string>
+    <string name="action_agree_continue">ยอมรับและดำเนินการต่อ</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">ข้อความ</string>
+    <string name="title_select_language">เลือกภาษา</string>
+    <string name="tap_to_continue">แตะเพื่อดำเนินการต่อ</string>
+    <string name="title_set_default_sms">ตั้งเป็นแอป SMS เริ่มต้น</string>
+    <string name="title_archived">เก็บถาวรแล้ว</string>
+    <string name="title_starred">ติดดาว</string>
+    <string name="title_blocked">บล็อกแล้ว</string>
+    <string name="title_blocked_numbers">หมายเลขที่บล็อก</string>
+    <string name="title_blocked_messages">ข้อความที่บล็อก</string>
+    <string name="title_schedule_messages">ตั้งเวลาส่งข้อความ</string>
+    <string name="title_recycle_bin">ถังขยะ</string>
+    <string name="title_backup_restore">สำรองและกู้คืน</string>
+    <string name="title_settings">การตั้งค่า</string>
+    <string name="title_theme_mode">โหมดธีม</string>
+    <string name="title_font_size">ขนาดตัวอักษร</string>
+    <string name="title_after_call">ฟีเจอร์หลังการโทร</string>
+    <string name="title_swipe_actions">การปัด</string>
+    <string name="title_details">รายละเอียด</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">การสนทนาที่เก็บถาวรจะแสดงที่นี่</string>
+    <string name="empty_starred">ข้อความที่ติดดาวจะแสดงที่นี่</string>
+    <string name="empty_scheduled">ส่งข้อความอัตโนมัติในเวลาที่คุณต้องการ</string>
+    <string name="empty_blocked_numbers">ไม่มีหมายเลขที่บล็อก</string>
+    <string name="empty_recycle_bin">ไม่มีการสนทนาที่ลบ</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">ร่าง : </string>
+    <string name="label_failed_prefix">ส่งไม่สำเร็จ</string>
+    <string name="label_sending">กำลังส่ง...</string>
+    <string name="label_failed_tap_retry">ล้มเหลว %1$s</string>
+    <string name="label_copy_otp">คัดลอก “%1$s”</string>
+    <string name="label_write_message">เขียนข้อความ...</string>
+    <string name="label_to">ถึง:</string>
+    <string name="label_search_contacts_hint">พิมพ์ชื่อ หรือหมายเลข...</string>
+    <string name="hint_type_name_or_number">พิมพ์ชื่อหรือหมายเลข...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">ตั้งเป็นแอป SMS เริ่มต้น</string>
+    <string name="desc_permission_default_sms">ตั้งเป็นแอป SMS เริ่มต้นเพื่อรับส่งข้อความ</string>
+    <string name="action_set_default_sms">ตั้งเป็นค่าเริ่มต้น</string>
+
+    <string name="title_permission_overlay">แสดงทับแอปอื่น</string>
+    <string name="desc_permission_overlay">อนุญาตให้ข้อความแสดงทับแอปอื่นเพื่อเปิดหน้าจอหลังการโทรอัตโนมัติ</string>
+    <string name="action_allow_overlay">อนุญาต</string>
+
+    <string name="title_permission_after_call">แสดงข้อมูลหน้าจอ\nหลังการโทร</string>
+    <string name="label_show_notification">แสดงการแจ้งเตือน</string>
+    <string name="desc_show_notification">อนุญาตให้แอปส่งการแจ้งเตือน</string>
+    <string name="label_phone_permission">สิทธิ์โทรศัพท์</string>
+    <string name="desc_phone_permission">เราเข้าถึงสถานะการโทรเข้าและโทรออกเพื่อแสดงรายละเอียดที่เป็นประโยชน์หลังวางสาย</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">เก็บถาวร</string>
+    <string name="menu_schedule_sms">ตั้งเวลาส่ง SMS</string>
+    <string name="menu_starred">ติดดาว</string>
+    <string name="menu_backup_restore">สำรองและกู้คืน</string>
+    <string name="menu_blocked">บล็อกแล้ว</string>
+    <string name="menu_mark_all_read">ทำเครื่องหมายว่าอ่านแล้วทั้งหมด</string>
+    <string name="menu_recycle_bin">ถังขยะ</string>
+    <string name="menu_settings">การตั้งค่า</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">เลือก %1$02d รายการ</string>
+    <string name="action_select_all">เลือกทั้งหมด</string>
+    <string name="action_close_selection">ปิดการเลือก</string>
+    <string name="bar_archived">เก็บถาวร</string>
+    <string name="bar_unarchive">เลิกเก็บ</string>
+    <string name="bar_menu">เมนู</string>
+    <string name="menu_pin_to_top">ปักหมุดไว้ด้านบน</string>
+    <string name="menu_unpin_from_top">เลิกปักหมุด</string>
+    <string name="menu_mark_as_read">อ่านแล้ว</string>
+    <string name="menu_mark_as_unread">ยังไม่ได้อ่าน</string>
+    <string name="menu_mute">ปิดเสียง</string>
+    <string name="menu_unmute">เปิดเสียง</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">ใช่</string>
+    <string name="dialog_no">ไม่</string>
+    <string name="dialog_archive_title">เก็บถาวรการสนทนา?</string>
+    <string name="dialog_archive_message">ต้องการเก็บถาวรการสนทนานี้หรือไม่?</string>
+    <string name="dialog_unarchive_title">เลิกเก็บถาวรการสนทนา?</string>
+    <string name="dialog_unarchive_message">ต้องการเลิกเก็บถาวรการสนทนานี้หรือไม่?</string>
+    <string name="dialog_bin_title">ย้ายไปถังขยะ?</string>
+    <string name="dialog_bin_message">การสนทนานี้จะถูกย้ายไปที่ถังขยะ</string>
+    <string name="dialog_bin_option">ลบถาวร?</string>
+    <string name="dialog_block_title">บล็อกหมายเลข?</string>
+    <string name="dialog_block_message">คุณจะไม่ได้รับข้อความจากหมายเลขเหล่านี้อีก</string>
+    <string name="dialog_block_option">ลบการสนทนาด้วย</string>
+    <string name="dialog_unblock_title">เลิกบล็อกการสนทนา?</string>
+    <string name="dialog_unblock_message">ต้องการเลิกบล็อกการสนทนานี้หรือไม่?</string>
+    <string name="dialog_unblock_number_title">เลิกบล็อกหมายเลข?</string>
+    <string name="dialog_unblock_number_message">คุณจะกลับมาได้รับข้อความจาก %1$s</string>
+    <string name="dialog_add_blocked_title">บล็อกหมายเลข</string>
+    <string name="hint_enter_phone_number">กรอกหมายเลขโทรศัพท์</string>
+    <string name="dialog_try_again_title">ลองอีกครั้ง</string>
+    <string name="dialog_try_again_message">ไม่สามารถส่งข้อความได้ แตะเพื่อลองอีกครั้ง</string>
+    <string name="action_try_again">ลองอีกครั้ง</string>
+    <string name="empty_contacts">ไม่พบรายชื่อ</string>
+    <string name="msg_contacts_permission_required">อนุญาตสิทธิ์รายชื่อเพื่อดูรายชื่อของคุณ</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">คุณจะไม่ได้รับข้อความจากหมายเลขเหล่านี้อีก</string>
+    <string name="empty_blocked_messages">ไม่มีข้อความที่บล็อก</string>
+    <string name="empty_blocked_numbers_search">ไม่พบหมายเลขที่ตรงกัน</string>
+    <string name="hint_search_blocked_numbers">ค้นหาหมายเลขที่บล็อก...</string>
+    <string name="label_contact_is_blocked">รายชื่อนี้ถูกบล็อก</string>
+    <string name="action_add_blocked_number">เพิ่มหมายเลข</string>
+    <string name="action_remove_blocked_number">ลบหมายเลข</string>
+    <string name="msg_number_blocked">บล็อกหมายเลขแล้ว</string>
+    <string name="msg_number_unblocked">เลิกบล็อกหมายเลขแล้ว</string>
+    <string name="msg_number_already_blocked">หมายเลขนี้ถูกบล็อกแล้ว</string>
+    <string name="msg_enter_valid_number">กรุณากรอกหมายเลขโทรศัพท์</string>
+    <string name="msg_contact_unblocked">เลิกบล็อกรายชื่อแล้ว</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">หน้าจอ %1$s เร็วๆ นี้</string>
+    <string name="msg_all_marked_read">ทำเครื่องหมายว่าอ่านแล้วทั้งหมด</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">จะส่งเมื่อ: %1$s</string>
+    <string name="menu_send_now">ส่งทันที</string>
+    <string name="menu_copy">คัดลอก</string>
+    <string name="menu_edit">แก้ไข</string>
+    <string name="action_schedule_message">ตั้งเวลาส่งข้อความ</string>
+    <string name="label_schedule">ตั้งเวลา</string>
+    <string name="label_contacts">รายชื่อ</string>
+    <string name="label_schedule_for">ตั้งเวลาสำหรับ</string>
+    <string name="dialog_share_contact_title">แชร์รายชื่อเป็น</string>
+    <string name="option_share_contact_file">ไฟล์</string>
+    <string name="option_share_contact_text">ข้อความ</string>
+    <string name="title_edit_scheduled">แก้ไขข้อความที่ตั้งเวลา</string>
+    <string name="msg_message_scheduled">ตั้งเวลาส่งเมื่อ %1$s</string>
+    <string name="msg_schedule_future_required">กรุณาเลือกวันและเวลาในอนาคต</string>
+    <string name="msg_enter_message_first">กรุณาเขียนข้อความก่อน</string>
+    <string name="msg_copied">คัดลอกแล้ว</string>
+    <string name="msg_scheduled_deleted">ลบข้อความที่ตั้งเวลาแล้ว</string>
+    <string name="msg_scheduled_updated">อัปเดตข้อความที่ตั้งเวลาแล้ว</string>
+    <string name="label_scheduled_time">เวลาที่ตั้งไว้</string>
+    <string name="desc_schedule_options">ตัวเลือกข้อความที่ตั้งเวลา</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">สำรองและกู้คืนข้อความ</string>
+    <string name="desc_backup_restore_messages">สามารถสำรองข้อความไว้ในอุปกรณ์ของคุณ\nและกู้คืนได้ทุกเมื่อ</string>
+    <string name="action_message_backup">สำรองข้อมูล</string>
+    <string name="action_restore_now">กู้คืนทันที</string>
+    <string name="msg_backup_in_progress">กำลังสำรองข้อมูล…</string>
+    <string name="msg_backup_success">สำรองแล้ว %1$d ข้อความ</string>
+    <string name="msg_backup_empty">ไม่มีข้อความให้สำรอง</string>
+    <string name="msg_backup_failed">การสำรองล้มเหลว</string>
+    <string name="msg_restore_in_progress">กำลังกู้คืน…</string>
+    <string name="msg_restore_success">กู้คืนแล้ว %1$d ข้อความ</string>
+    <string name="msg_restore_up_to_date">ข้อความทั้งหมดอยู่ในอุปกรณ์แล้ว</string>
+    <string name="msg_no_backup_found">ไม่พบข้อมูลสำรอง</string>
+    <string name="msg_restore_failed">การกู้คืนล้มเหลว</string>
+    <string name="msg_default_sms_required_restore">ตั้งเป็นแอป SMS เริ่มต้นเพื่อกู้คืน</string>
+    <string name="msg_sms_permission_required_backup">อนุญาตสิทธิ์ SMS เพื่อสำรองข้อมูล</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">ล้างข้อมูล</string>
+    <string name="action_empty">ล้างข้อมูล</string>
+    <string name="action_restore">กู้คืน</string>
+    <string name="dialog_empty_bin_title">ล้างข้อมูล</string>
+    <string name="dialog_empty_bin_message">ลบการสนทนานี้อย่างถาวรหรือไม่?</string>
+    <string name="dialog_delete_conversation_title">ลบการสนทนา?</string>
+    <string name="dialog_delete_conversation_message">ลบการสนทนานี้อย่างถาวรหรือไม่?</string>
+    <string name="dialog_restore_conversation_title">กู้คืนการสนทนา?</string>
+    <string name="dialog_restore_conversation_message">กู้คืนการสนทนาที่ลบนี้หรือไม่?</string>
+    <string name="msg_moved_to_bin">ย้ายไปถังขยะแล้ว</string>
+    <string name="msg_moved_to_bin_plural">ย้าย %1$d การสนทนาไปถังขยะแล้ว</string>
+    <string name="msg_restored_from_bin">กู้คืนการสนทนาแล้ว</string>
+    <string name="msg_restored_from_bin_plural">กู้คืน %1$d การสนทนาแล้ว</string>
+    <string name="msg_permanently_deleted">ลบการสนทนาแล้ว</string>
+    <string name="msg_permanently_deleted_plural">ลบ %1$d การสนทนาแล้ว</string>
+    <string name="msg_bin_emptied">ล้างถังขยะแล้ว</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">ปรับแต่ง</string>
+    <string name="settings_section_more_function">ฟังก์ชันเพิ่มเติม</string>
+    <string name="settings_section_general">ทั่วไป</string>
+    <string name="settings_select_language">เลือกภาษา</string>
+    <string name="settings_theme_mode">โหมดธีม</string>
+    <string name="settings_font_size">ขนาดตัวอักษร</string>
+    <string name="settings_after_call">ฟีเจอร์หลังการโทร</string>
+    <string name="settings_swipe_actions">การปัด</string>
+    <string name="settings_rate_us">ให้คะแนนเรา</string>
+    <string name="settings_share_with_friends">แชร์กับเพื่อน</string>
+    <string name="settings_privacy_policy">นโยบายความเป็นส่วนตัว</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">โหมดสว่าง</string>
+    <string name="theme_dark_mode">โหมดมืด</string>
+    <string name="theme_system_default">ค่าเริ่มต้นระบบ</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">เล็ก</string>
+    <string name="font_size_normal">ปกติ</string>
+    <string name="font_size_large">ใหญ่</string>
+    <string name="font_size_extra_large">ใหญ่พิเศษ</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">สายที่ไม่ได้รับ</string>
+    <string name="after_call_missed_desc">ข้อมูลหลังสายที่ไม่ได้รับ</string>
+    <string name="after_call_no_answer_title">ไม่มีผู้รับสาย</string>
+    <string name="after_call_no_answer_desc">ข้อมูลหลังสายที่ไม่มีผู้รับ</string>
+    <string name="after_call_complete_title">การโทรเสร็จสิ้น</string>
+    <string name="after_call_complete_desc">ข้อมูลหลังวางสาย</string>
+    <string name="after_call_unknown_number">หมายเลขไม่รู้จัก</string>
+    <string name="after_call_duration_label">ระยะเวลา: %1$s</string>
+    <string name="after_call_quick_messages">ข้อความด่วน</string>
+    <string name="after_call_quick_reply_1">เดี๋ยวโทรกลับนะครับ/คะ</string>
+    <string name="after_call_quick_reply_2">ตอนนี้ไม่สะดวกรับสาย มีอะไรหรือเปล่า?</string>
+    <string name="after_call_quick_reply_3">กรุณาส่งข้อความมานะครับ/คะ</string>
+    <string name="after_call_channel_name">ข้อมูลหลังการโทร</string>
+    <string name="after_call_channel_desc">แสดงรายละเอียดและการดำเนินการด่วนหลังวางสาย</string>
+    <string name="after_call_permission_title">อนุญาตโทรศัพท์และประวัติการโทร</string>
+    <string name="after_call_permission_message">อนุญาตสิทธิ์โทรศัพท์ ประวัติการโทร และการแจ้งเตือน</string>
+    <string name="after_call_permission_allow">อนุญาต</string>
+    <string name="after_call_permission_required_msg">ไม่ได้รับสิทธิ์ที่จำเป็น</string>
+    <string name="after_call_overlay_title">แสดงทับแอปอื่น</string>
+    <string name="after_call_overlay_message">อนุญาตให้ข้อความแสดงทับแอปอื่นเพื่อเปิดหน้าจออัตโนมัติ</string>
+    <string name="after_call_overlay_later">ภายหลัง</string>
+    <string name="after_call_overlay_open_settings">เปิดการตั้งค่า</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">ปัดขวา</string>
+    <string name="swipe_left_title">ปัดซ้าย</string>
+    <string name="swipe_right_dialog_title">ปัดขวา</string>
+    <string name="swipe_left_dialog_title">ปัดซ้าย</string>
+    <string name="swipe_customize">ปรับแต่ง</string>
+    <string name="swipe_action_none">ไม่มี</string>
+    <string name="swipe_action_archive">เก็บถาวร</string>
+    <string name="swipe_action_delete">ลบ</string>
+    <string name="swipe_action_block">บล็อก</string>
+    <string name="swipe_action_mark_read">อ่านแล้ว</string>
+    <string name="swipe_action_mark_unread">ยังไม่ได้อ่าน</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">ติดดาว</string>
+    <string name="menu_unstar">เอาดาวออก</string>
+    <string name="menu_share">แชร์</string>
+    <string name="menu_forward">ส่งต่อ</string>
+    <string name="action_copy">คัดลอก</string>
+    <string name="msg_starred">ติดดาวแล้ว</string>
+    <string name="msg_unstarred">เอาดาวออกแล้ว</string>
+    <string name="msg_unstarred_plural">เอาดาวออก %1$d รายการ</string>
+    <string name="msg_deleted">ลบข้อความแล้ว</string>
+    <string name="msg_deleted_plural">ลบ %1$d ข้อความแล้ว</string>
+    <string name="dialog_delete_message_title">ลบข้อความ?</string>
+    <string name="dialog_delete_message_body">ต้องการลบข้อความที่เลือกหรือไม่?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">คำเตือน: ผู้ส่งไม่อยู่ในรายชื่อ</string>
+    <string name="dialog_unknown_link_message">ลิงก์จากผู้ส่งที่ไม่รู้จัก ต้องการเปิดหรือไม่?</string>
+    <string name="action_open_link">เปิดลิงก์</string>
+    <string name="dialog_harmful_link_title">ลิงก์ที่น่าสงสัย</string>
+    <string name="dialog_harmful_link_message">ลิงก์นี้อาจเป็นอันตราย ดำเนินการต่อเฉพาะเมื่อเชื่อถือผู้ส่ง\n\n%1$s</string>
+    <string name="action_open_anyway">เปิดต่อไป</string>
+    <string name="msg_no_browser_found">ไม่มีแอปสำหรับเปิดลิงก์นี้</string>
+</resources>

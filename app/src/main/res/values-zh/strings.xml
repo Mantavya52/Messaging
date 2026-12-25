@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">信息</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">返回</string>
+    <string name="action_search">搜索</string>
+    <string name="action_more">更多选项</string>
+    <string name="action_done">完成</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_delete">删除</string>
+    <string name="action_archive">归档</string>
+    <string name="action_unarchive">取消归档</string>
+    <string name="action_share">分享</string>
+    <string name="action_block">屏蔽</string>
+    <string name="action_unblock">取消屏蔽</string>
+    <string name="action_call">拨打</string>
+    <string name="action_message">信息</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_add">添加</string>
+    <string name="action_delete_conversation">删除对话</string>
+    <string name="action_new_message">新信息</string>
+    <string name="action_agree_continue">同意并继续</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">信息</string>
+    <string name="title_select_language">选择语言</string>
+    <string name="tap_to_continue">点击继续</string>
+    <string name="title_set_default_sms">设为默认短信应用</string>
+    <string name="title_archived">已归档</string>
+    <string name="title_starred">已加星标</string>
+    <string name="title_blocked">已屏蔽</string>
+    <string name="title_blocked_numbers">已屏蔽号码</string>
+    <string name="title_blocked_messages">已屏蔽信息</string>
+    <string name="title_schedule_messages">定时信息</string>
+    <string name="title_recycle_bin">回收站</string>
+    <string name="title_backup_restore">备份与恢复</string>
+    <string name="title_settings">设置</string>
+    <string name="title_theme_mode">主题模式</string>
+    <string name="title_font_size">字体大小</string>
+    <string name="title_after_call">通话后功能</string>
+    <string name="title_swipe_actions">滑动操作</string>
+    <string name="title_details">详情</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">已归档的对话将显示在这里</string>
+    <string name="empty_starred">已加星标的信息将显示在这里</string>
+    <string name="empty_scheduled">在您指定的准确时间自动发送信息</string>
+    <string name="empty_blocked_numbers">没有已屏蔽的号码</string>
+    <string name="empty_recycle_bin">没有已删除的对话</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">草稿 : </string>
+    <string name="label_failed_prefix">发送失败</string>
+    <string name="label_sending">正在发送...</string>
+    <string name="label_failed_tap_retry">失败 %1$s</string>
+    <string name="label_copy_otp">复制 “%1$s”</string>
+    <string name="label_write_message">输入信息...</string>
+    <string name="label_to">收件人:</string>
+    <string name="label_search_contacts_hint">输入姓名、电话号码...</string>
+    <string name="hint_type_name_or_number">输入姓名或号码...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">设为默认短信应用</string>
+    <string name="desc_permission_default_sms">如需收发信息，请将其设为默认短信应用。</string>
+    <string name="action_set_default_sms">设为默认</string>
+
+    <string name="title_permission_overlay">显示在其他应用上层</string>
+    <string name="desc_permission_overlay">允许“信息”显示在其他应用上层，以便通话结束后自动打开通话后界面。</string>
+    <string name="action_allow_overlay">允许权限</string>
+
+    <string name="title_permission_after_call">显示通话后\n屏幕信息</string>
+    <string name="label_show_notification">显示通知</string>
+    <string name="desc_show_notification">允许应用发送通知。</string>
+    <string name="label_phone_permission">电话权限</string>
+    <string name="desc_phone_permission">我们会访问您的来电和去电状态，以便在通话结束后显示相关通话详情。</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">已归档</string>
+    <string name="menu_schedule_sms">定时短信</string>
+    <string name="menu_starred">已加星标</string>
+    <string name="menu_backup_restore">备份与恢复</string>
+    <string name="menu_blocked">已屏蔽</string>
+    <string name="menu_mark_all_read">全部标为已读</string>
+    <string name="menu_recycle_bin">回收站</string>
+    <string name="menu_settings">设置</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">已选择 %1$02d 项</string>
+    <string name="action_select_all">全选</string>
+    <string name="action_close_selection">关闭选择</string>
+    <string name="bar_archived">归档</string>
+    <string name="bar_unarchive">取消归档</string>
+    <string name="bar_menu">菜单</string>
+    <string name="menu_pin_to_top">置顶</string>
+    <string name="menu_unpin_from_top">取消置顶</string>
+    <string name="menu_mark_as_read">标为已读</string>
+    <string name="menu_mark_as_unread">标为未读</string>
+    <string name="menu_mute">静音</string>
+    <string name="menu_unmute">取消静音</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">是</string>
+    <string name="dialog_no">否</string>
+    <string name="dialog_archive_title">归档对话？</string>
+    <string name="dialog_archive_message">确定要归档此对话吗？</string>
+    <string name="dialog_unarchive_title">取消归档对话？</string>
+    <string name="dialog_unarchive_message">确定要取消归档此对话吗？</string>
+    <string name="dialog_bin_title">移至回收站？</string>
+    <string name="dialog_bin_message">此对话将被移至回收站。</string>
+    <string name="dialog_bin_option">永久删除？</string>
+    <string name="dialog_block_title">屏蔽号码？</string>
+    <string name="dialog_block_message">您将不再收到这些号码发来的信息。</string>
+    <string name="dialog_block_option">同时删除对话</string>
+    <string name="dialog_unblock_title">取消屏蔽对话？</string>
+    <string name="dialog_unblock_message">确定要取消屏蔽此对话吗？</string>
+    <string name="dialog_unblock_number_title">取消屏蔽号码？</string>
+    <string name="dialog_unblock_number_message">您将重新收到 %1$s 发来的信息。</string>
+    <string name="dialog_add_blocked_title">屏蔽号码</string>
+    <string name="hint_enter_phone_number">输入电话号码</string>
+    <string name="dialog_try_again_title">重试</string>
+    <string name="dialog_try_again_message">信息发送失败，请点击重试。</string>
+    <string name="action_try_again">重试</string>
+    <string name="empty_contacts">未找到联系人</string>
+    <string name="msg_contacts_permission_required">请授予通讯录权限以查看联系人</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">您将不再收到此号码发来的信息</string>
+    <string name="empty_blocked_messages">没有已屏蔽的信息</string>
+    <string name="empty_blocked_numbers_search">没有匹配的已屏蔽号码</string>
+    <string name="hint_search_blocked_numbers">搜索已屏蔽号码...</string>
+    <string name="label_contact_is_blocked">联系人已屏蔽</string>
+    <string name="action_add_blocked_number">添加屏蔽号码</string>
+    <string name="action_remove_blocked_number">移除屏蔽号码</string>
+    <string name="msg_number_blocked">号码已屏蔽</string>
+    <string name="msg_number_unblocked">已取消屏蔽</string>
+    <string name="msg_number_already_blocked">该号码已被屏蔽</string>
+    <string name="msg_enter_valid_number">请输入电话号码</string>
+    <string name="msg_contact_unblocked">已取消屏蔽联系人</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">%1$s 页面即将上线</string>
+    <string name="msg_all_marked_read">所有对话已标为已读</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">将发送于: %1$s</string>
+    <string name="menu_send_now">立即发送</string>
+    <string name="menu_copy">复制</string>
+    <string name="menu_edit">编辑</string>
+    <string name="action_schedule_message">定时发送</string>
+    <string name="label_schedule">定时</string>
+    <string name="label_contacts">联系人</string>
+    <string name="label_schedule_for">定时于</string>
+    <string name="dialog_share_contact_title">分享联系人方式</string>
+    <string name="option_share_contact_file">文件</string>
+    <string name="option_share_contact_text">文本</string>
+    <string name="title_edit_scheduled">编辑定时信息</string>
+    <string name="msg_message_scheduled">信息已定时于 %1$s</string>
+    <string name="msg_schedule_future_required">请选择未来的日期和时间</string>
+    <string name="msg_enter_message_first">请先输入要定时发送的信息</string>
+    <string name="msg_copied">已复制到剪贴板</string>
+    <string name="msg_scheduled_deleted">定时信息已删除</string>
+    <string name="msg_scheduled_updated">定时信息已更新</string>
+    <string name="label_scheduled_time">定时时间</string>
+    <string name="desc_schedule_options">定时信息选项</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">备份与恢复信息</string>
+    <string name="desc_backup_restore_messages">信息可以备份到您的设备\n并随时恢复</string>
+    <string name="action_message_backup">备份信息</string>
+    <string name="action_restore_now">立即恢复</string>
+    <string name="msg_backup_in_progress">正在备份…</string>
+    <string name="msg_backup_success">已备份 %1$d 条信息</string>
+    <string name="msg_backup_empty">没有可备份的信息</string>
+    <string name="msg_backup_failed">备份失败，请重试</string>
+    <string name="msg_restore_in_progress">正在恢复…</string>
+    <string name="msg_restore_success">已恢复 %1$d 条信息</string>
+    <string name="msg_restore_up_to_date">所有备份信息均已在设备中</string>
+    <string name="msg_no_backup_found">未找到备份</string>
+    <string name="msg_restore_failed">恢复失败，请重试</string>
+    <string name="msg_default_sms_required_restore">请设为默认短信应用以恢复信息</string>
+    <string name="msg_sms_permission_required_backup">请授予短信权限以备份</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">清空</string>
+    <string name="action_empty">清空</string>
+    <string name="action_restore">恢复</string>
+    <string name="dialog_empty_bin_title">清空</string>
+    <string name="dialog_empty_bin_message">确定要永久删除此对话吗？</string>
+    <string name="dialog_delete_conversation_title">删除对话？</string>
+    <string name="dialog_delete_conversation_message">确定要永久删除此对话吗？</string>
+    <string name="dialog_restore_conversation_title">恢复对话？</string>
+    <string name="dialog_restore_conversation_message">确定要恢复此已删除的对话吗？</string>
+    <string name="msg_moved_to_bin">对话已移至回收站</string>
+    <string name="msg_moved_to_bin_plural">%1$d 个对话已移至回收站</string>
+    <string name="msg_restored_from_bin">对话已恢复</string>
+    <string name="msg_restored_from_bin_plural">%1$d 个对话已恢复</string>
+    <string name="msg_permanently_deleted">对话已删除</string>
+    <string name="msg_permanently_deleted_plural">%1$d 个对话已删除</string>
+    <string name="msg_bin_emptied">回收站已清空</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">个性化</string>
+    <string name="settings_section_more_function">更多功能</string>
+    <string name="settings_section_general">通用</string>
+    <string name="settings_select_language">选择语言</string>
+    <string name="settings_theme_mode">主题模式</string>
+    <string name="settings_font_size">字体大小</string>
+    <string name="settings_after_call">通话后功能</string>
+    <string name="settings_swipe_actions">滑动操作</string>
+    <string name="settings_rate_us">给我们评分</string>
+    <string name="settings_share_with_friends">分享给好友</string>
+    <string name="settings_privacy_policy">隐私政策</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">浅色模式</string>
+    <string name="theme_dark_mode">深色模式</string>
+    <string name="theme_system_default">跟随系统</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">小</string>
+    <string name="font_size_normal">正常</string>
+    <string name="font_size_large">大</string>
+    <string name="font_size_extra_large">超大</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">未接来电</string>
+    <string name="after_call_missed_desc">未接来电后的信息</string>
+    <string name="after_call_no_answer_title">无人接听</string>
+    <string name="after_call_no_answer_desc">无人接听后的信息</string>
+    <string name="after_call_complete_title">通话完成</string>
+    <string name="after_call_complete_desc">通话结束后的信息</string>
+    <string name="after_call_unknown_number">未知号码</string>
+    <string name="after_call_duration_label">时长: %1$s</string>
+    <string name="after_call_quick_messages">快捷回复</string>
+    <string name="after_call_quick_reply_1">我稍后回电给您。</string>
+    <string name="after_call_quick_reply_2">现在不方便接听，有事吗？</string>
+    <string name="after_call_quick_reply_3">请给我发信息。</string>
+    <string name="after_call_channel_name">通话后信息</string>
+    <string name="after_call_channel_desc">通话结束后显示详情与快捷操作</string>
+    <string name="after_call_permission_title">允许访问电话和通话记录</string>
+    <string name="after_call_permission_message">请授予电话、通话记录和通知权限以显示通话后界面。</string>
+    <string name="after_call_permission_allow">允许</string>
+    <string name="after_call_permission_required_msg">未授予必要权限，无法启用通话后功能。</string>
+    <string name="after_call_overlay_title">显示在其他应用上层</string>
+    <string name="after_call_overlay_message">允许“信息”显示在其他应用上层，以便通话结束后自动打开通话后界面。</string>
+    <string name="after_call_overlay_later">稍后</string>
+    <string name="after_call_overlay_open_settings">打开设置</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">向右滑动</string>
+    <string name="swipe_left_title">向左滑动</string>
+    <string name="swipe_right_dialog_title">向右滑动</string>
+    <string name="swipe_left_dialog_title">向左滑动</string>
+    <string name="swipe_customize">自定义</string>
+    <string name="swipe_action_none">无</string>
+    <string name="swipe_action_archive">归档</string>
+    <string name="swipe_action_delete">删除</string>
+    <string name="swipe_action_block">屏蔽</string>
+    <string name="swipe_action_mark_read">标为已读</string>
+    <string name="swipe_action_mark_unread">标为未读</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">星标</string>
+    <string name="menu_unstar">取消星标</string>
+    <string name="menu_share">分享</string>
+    <string name="menu_forward">转发</string>
+    <string name="action_copy">复制</string>
+    <string name="msg_starred">已加星标</string>
+    <string name="msg_unstarred">已取消星标</string>
+    <string name="msg_unstarred_plural">已取消 %1$d 条星标</string>
+    <string name="msg_deleted">信息已删除</string>
+    <string name="msg_deleted_plural">已删除 %1$d 条信息</string>
+    <string name="dialog_delete_message_title">删除信息？</string>
+    <string name="dialog_delete_message_body">确定要删除所选信息吗？</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">注意：此发件人不在您的通讯录中</string>
+    <string name="dialog_unknown_link_message">此链接来自未知发件人，确定要打开吗？</string>
+    <string name="action_open_link">打开链接</string>
+    <string name="dialog_harmful_link_title">可疑链接</string>
+    <string name="dialog_harmful_link_message">此链接可能有害或尝试窃取个人信息。仅在信任发件人时继续。\n\n%1$s</string>
+    <string name="action_open_anyway">仍然打开</string>
+    <string name="msg_no_browser_found">没有可用于打开此链接的应用</string>
+</resources>

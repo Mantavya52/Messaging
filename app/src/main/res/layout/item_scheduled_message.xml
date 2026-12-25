@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:paddingStart="@dimen/screen_padding_horizontal"
+    android:paddingTop="12dp"
+    android:paddingEnd="@dimen/screen_padding_horizontal"
+    android:paddingBottom="12dp">
+
+    <FrameLayout
+        android:id="@+id/avatarContainer"
+        android:layout_width="@dimen/avatar_size_list"
+        android:layout_height="@dimen/avatar_size_list"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ivAvatar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_avatar_placeholder" />
+
+        <TextView
+            android:id="@+id/tvAvatarInitial"
+            style="@style/TextAppearance.Messaging.AvatarInitial"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_avatar_circle"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:visibility="gone"
+            tools:text="K" />
+
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutContent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="8dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnScheduleClock"
+        app:layout_constraintStart_toEndOf="@id/avatarContainer"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvRecipientName"
+            style="@style/TextAppearance.Messaging.ItemTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            tools:text="Kathryn Murphy" />
+
+        <TextView
+            android:id="@+id/tvMessagePreview"
+            style="@style/TextAppearance.Messaging.Preview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="@color/color_text_primary"
+            tools:text="Happy Birthday.........." />
+
+        <TextView
+            android:id="@+id/tvScheduledTime"
+            style="@style/TextAppearance.Messaging.Timestamp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:textColor="@color/color_error"
+            tools:text="Will be send: Jan 24, 2025 12:40 PM" />
+
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/btnScheduleClock"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/desc_schedule_options"
+        android:padding="6dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_schedule_clock"
+        app:tint="@color/color_icon_tint"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

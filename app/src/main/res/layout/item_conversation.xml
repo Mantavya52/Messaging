@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/color_background"
+    android:orientation="vertical">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:paddingStart="@dimen/screen_padding_horizontal"
+        android:paddingTop="14dp"
+        android:paddingEnd="@dimen/screen_padding_horizontal"
+        android:paddingBottom="14dp">
+
+        <!-- Avatar container (keeps sender name anchored regardless of visible avatar mode) -->
+        <FrameLayout
+            android:id="@+id/avatarContainer"
+            android:layout_width="@dimen/avatar_size_list"
+            android:layout_height="@dimen/avatar_size_list"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- Avatar placeholder / photo -->
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivAvatar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@null"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_avatar_placeholder"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Messaging.Circle" />
+
+            <!-- Initial letter avatar (e.g. G for Guy Hawkins) -->
+            <TextView
+                android:id="@+id/tvAvatarInitial"
+                style="@style/TextAppearance.Messaging.AvatarInitial"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_avatar_circle"
+                android:gravity="center"
+                android:visibility="gone"
+                tools:text="G" />
+
+            <!-- Selection check (replaces avatar when row is selected) -->
+            <ImageView
+                android:id="@+id/ivSelected"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/color_background"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_radio_selected"
+                android:visibility="gone" />
+
+        </FrameLayout>
+
+        <!-- Sender name -->
+        <TextView
+            android:id="@+id/tvSenderName"
+            style="@style/TextAppearance.Messaging.ItemTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="@dimen/spacing_sm"
+            android:ellipsize="end"
+            android:maxLines="1"
+
+            app:layout_constraintEnd_toStartOf="@id/tvTimestamp"
+            app:layout_constraintStart_toEndOf="@id/avatarContainer"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Guy Hawkins" />
+
+        <!-- Timestamp -->
+        <TextView
+            android:id="@+id/tvTimestamp"
+            style="@style/TextAppearance.Messaging.Timestamp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBaseline_toBaselineOf="@id/tvSenderName"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="Yesterday" />
+
+        <!-- Preview text -->
+        <TextView
+            android:id="@+id/tvPreview"
+            style="@style/TextAppearance.Messaging.Preview"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="@dimen/spacing_md"
+            android:ellipsize="end"
+            android:maxLines="2"
+            app:layout_constraintEnd_toStartOf="@id/layoutMetaIcons"
+            app:layout_constraintStart_toStartOf="@id/tvSenderName"
+            app:layout_constraintTop_toBottomOf="@id/tvSenderName"
+            tools:text="Hi Sophia, Have you got the project report PDF?" />
+
+        <!-- Status icons (mute, pin, unread badge) -->
+        <LinearLayout
+            android:id="@+id/layoutMetaIcons"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvTimestamp">
+
+            <ImageView
+                android:id="@+id/ivMuted"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginEnd="6dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_mute"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <ImageView
+                android:id="@+id/ivPinned"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginEnd="6dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_pin"
+                android:visibility="gone"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/tvUnreadBadge"
+                style="@style/TextAppearance.Messaging.Badge"
+                android:layout_width="@dimen/unread_badge_size"
+                android:layout_height="@dimen/unread_badge_size"
+                android:background="@drawable/bg_unread_badge"
+                android:gravity="center"
+                android:visibility="gone"
+                tools:text="2"
+                tools:visibility="visible" />
+
+        </LinearLayout>
+
+        <!-- OTP Copy Chip -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCopyOtp"
+            style="@style/Widget.Messaging.Button.Outlined.Otp"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/otp_chip_height"
+            android:layout_marginTop="10dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="14dp"
+            android:visibility="gone"
+            app:icon="@drawable/ic_copy"
+            app:iconGravity="textStart"
+            app:iconSize="16dp"
+            app:iconTint="@null"
+            app:layout_constraintStart_toStartOf="@id/tvSenderName"
+            app:layout_constraintTop_toBottomOf="@id/tvPreview"
+            tools:text="Copy “4584”"
+            tools:visibility="visible" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View style="@style/Widget.Messaging.Divider" />
+
+</LinearLayout>

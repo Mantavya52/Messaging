@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:padding="@dimen/spacing_sm">
+
+    <LinearLayout
+        android:layout_width="@dimen/popup_menu_width"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_popup_card"
+        android:elevation="@dimen/popup_menu_elevation"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/spacing_sm"
+        android:paddingBottom="@dimen/spacing_sm">
+
+        <LinearLayout
+            android:id="@+id/menuUnstar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/popup_menu_item_height"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/spacing_lg"
+            android:paddingEnd="@dimen/spacing_lg">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_action_star"
+                app:tint="@color/color_accent_amber" />
+
+            <TextView
+                style="@style/TextAppearance.Messaging.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:text="@string/menu_unstar"
+                android:textColor="@color/color_text_primary"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/menuShare"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/popup_menu_item_height"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/spacing_lg"
+            android:paddingEnd="@dimen/spacing_lg">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_share"
+                app:tint="@color/color_icon_tint" />
+
+            <TextView
+                style="@style/TextAppearance.Messaging.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:text="@string/menu_share"
+                android:textColor="@color/color_text_primary"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+        <!-- Placeholder icon: using ic_share until ic_forward is exported from Figma -->
+        <LinearLayout
+            android:id="@+id/menuForward"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/popup_menu_item_height"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/spacing_lg"
+            android:paddingEnd="@dimen/spacing_lg">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_forward"
+                app:tint="@color/color_icon_tint" />
+
+            <TextView
+                style="@style/TextAppearance.Messaging.Body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:text="@string/menu_forward"
+                android:textColor="@color/color_text_primary"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

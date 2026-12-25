@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Boodskappe</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Terug</string>
+    <string name="action_search">Soek</string>
+    <string name="action_more">Meer opsies</string>
+    <string name="action_done">Klaar</string>
+    <string name="action_cancel">Kanselleer</string>
+    <string name="action_save">Stoor</string>
+    <string name="action_delete">Verwyder</string>
+    <string name="action_archive">Argiveer</string>
+    <string name="action_unarchive">Ontargiveer</string>
+    <string name="action_share">Deel</string>
+    <string name="action_block">Blokkeer</string>
+    <string name="action_unblock">Ontblokkeer</string>
+    <string name="action_call">Bel</string>
+    <string name="action_message">Boodskap</string>
+    <string name="action_edit">Wysig</string>
+    <string name="action_add">Voeg by</string>
+    <string name="action_delete_conversation">Verwyder gesprek</string>
+    <string name="action_new_message">Nuwe boodskap</string>
+    <string name="action_agree_continue">Stem saam &amp; gaan voort</string>
+
+    <!-- Screen Titles -->
+    <string name="title_messages">Boodskappe</string>
+    <string name="title_select_language">Kies Taal</string>
+    <string name="tap_to_continue">Tik om voort te gaan</string>
+    <string name="title_set_default_sms">Stel as verstek SMS-app</string>
+    <string name="title_archived">Geargiveer</string>
+    <string name="title_starred">Met ster</string>
+    <string name="title_blocked">Geblokkeer</string>
+    <string name="title_blocked_numbers">Geblokkeerde nommers</string>
+    <string name="title_blocked_messages">Geblokkeerde boodskappe</string>
+    <string name="title_schedule_messages">Skeduleer boodskappe</string>
+    <string name="title_recycle_bin">Asblik</string>
+    <string name="title_backup_restore">Rugsteun &amp; Herstel</string>
+    <string name="title_settings">Instellings</string>
+    <string name="title_theme_mode">Temamodus</string>
+    <string name="title_font_size">Lettergrootte</string>
+    <string name="title_after_call">Na-oproep funksies</string>
+    <string name="title_swipe_actions">Swiep-aksies</string>
+    <string name="title_details">Besonderhede</string>
+
+    <!-- Empty States -->
+    <string name="empty_archived">Jou geargiveerde gesprekke sal hier verskyn</string>
+    <string name="empty_starred">Jou boodskappe met ster sal hier verskyn</string>
+    <string name="empty_scheduled">Stuur outomaties \'n boodskap presies wanneer jy wil</string>
+    <string name="empty_blocked_numbers">Geen geblokkeerde nommers nie</string>
+    <string name="empty_recycle_bin">Geen verwyderde gesprekke nie</string>
+
+    <!-- Message Labels -->
+    <string name="label_draft_prefix">Konsep : </string>
+    <string name="label_failed_prefix">Kon nie stuur nie</string>
+    <string name="label_sending">Stuur tans...</string>
+    <string name="label_failed_tap_retry">Misluk %1$s</string>
+    <string name="label_copy_otp">Kopieer “%1$s”</string>
+    <string name="label_write_message">Skryf \'n boodskap...</string>
+    <string name="label_to">Aan:</string>
+    <string name="label_search_contacts_hint">Tik naam, telefoonnommer...</string>
+    <string name="hint_type_name_or_number">Tik \'n naam of nommer...</string>
+
+    <!-- Permission Screens -->
+    <string name="title_permission_default_sms">Stel SMS-app as verstek</string>
+    <string name="desc_permission_default_sms">Om boodskappe te stuur en ontvang, stel dit as jou verstek SMS-app.</string>
+    <string name="action_set_default_sms">Stel as verstek</string>
+
+    <string name="title_permission_overlay">Wys oor ander apps</string>
+    <string name="desc_permission_overlay">Laat Boodskappe toe om oor ander apps te wys sodat die na-oproep skerm outomaties oopmaak.</string>
+    <string name="action_allow_overlay">Laat toe</string>
+
+    <string name="title_permission_after_call">Wys Na-Oproep\nInligting</string>
+    <string name="label_show_notification">Wys kennisgewings</string>
+    <string name="desc_show_notification">Laat die app toe om kennisgewings te stuur.</string>
+    <string name="label_phone_permission">Foon-toestemming</string>
+    <string name="desc_phone_permission">Ons kry toegang tot jou oproepstatus om nuttige besonderhede na \'n oproep te wys.</string>
+
+    <!-- Home overflow menu -->
+    <string name="menu_archived">Geargiveer</string>
+    <string name="menu_schedule_sms">Skeduleer SMS</string>
+    <string name="menu_starred">Met ster</string>
+    <string name="menu_backup_restore">Rugsteun &amp; Herstel</string>
+    <string name="menu_blocked">Geblokkeer</string>
+    <string name="menu_mark_all_read">Merk alles as gelees</string>
+    <string name="menu_recycle_bin">Asblik</string>
+    <string name="menu_settings">Instellings</string>
+
+    <!-- Selection mode -->
+    <string name="label_selected_count">%1$02d gekies</string>
+    <string name="action_select_all">Kies alles</string>
+    <string name="action_close_selection">Sluit keuse</string>
+    <string name="bar_archived">Argiveer</string>
+    <string name="bar_unarchive">Ontargiveer</string>
+    <string name="bar_menu">Kieslys</string>
+    <string name="menu_pin_to_top">Speld bo vas</string>
+    <string name="menu_unpin_from_top">Losmaak</string>
+    <string name="menu_mark_as_read">Merk as gelees</string>
+    <string name="menu_mark_as_unread">Merk as ongelees</string>
+    <string name="menu_mute">Demp</string>
+    <string name="menu_unmute">Ontdemp</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_yes">Ja</string>
+    <string name="dialog_no">Nee</string>
+    <string name="dialog_archive_title">Argiveer gesprek?</string>
+    <string name="dialog_archive_message">Is jy seker jy wil hierdie gesprek argiveer?</string>
+    <string name="dialog_unarchive_title">Ontargiveer gesprek?</string>
+    <string name="dialog_unarchive_message">Is jy seker jy wil hierdie gesprek ontargiveer?</string>
+    <string name="dialog_bin_title">Skuif na asblik?</string>
+    <string name="dialog_bin_message">Hierdie gesprek sal na die asblik geskuif word.</string>
+    <string name="dialog_bin_option">Permanent verwyder?</string>
+    <string name="dialog_block_title">Blokkeer nommers?</string>
+    <string name="dialog_block_message">Jy sal nie meer boodskappe van hierdie nommers ontvang nie.</string>
+    <string name="dialog_block_option">Verwyder ook gesprek</string>
+    <string name="dialog_unblock_title">Ontblokkeer gesprek?</string>
+    <string name="dialog_unblock_message">Is jy seker jy wil hierdie gesprek ontblokkeer?</string>
+    <string name="dialog_unblock_number_title">Ontblokkeer nommer?</string>
+    <string name="dialog_unblock_number_message">Jy sal weer boodskappe van %1$s ontvang.</string>
+    <string name="dialog_add_blocked_title">Blokkeer nommer</string>
+    <string name="hint_enter_phone_number">Voer telefoonnommer in</string>
+    <string name="dialog_try_again_title">Probeer Weer</string>
+    <string name="dialog_try_again_message">Jou boodskap is nie gestuur nie. Tik om weer te probeer.</string>
+    <string name="action_try_again">Probeer Weer</string>
+    <string name="empty_contacts">Geen kontakte gevind nie</string>
+    <string name="msg_contacts_permission_required">Gee kontaktoestemming om jou kontakte te sien</string>
+
+    <!-- Blocked Screens -->
+    <string name="desc_blocked_numbers">Jy sal nie meer boodskappe van hierdie nommers ontvang nie</string>
+    <string name="empty_blocked_messages">Geen geblokkeerde boodskappe nie</string>
+    <string name="empty_blocked_numbers_search">Geen bypassende nommers nie</string>
+    <string name="hint_search_blocked_numbers">Soek geblokkeerde nommers...</string>
+    <string name="label_contact_is_blocked">Kontak is geblokkeer</string>
+    <string name="action_add_blocked_number">Voeg nommer by</string>
+    <string name="action_remove_blocked_number">Verwyder nommer</string>
+    <string name="msg_number_blocked">Nommer geblokkeer</string>
+    <string name="msg_number_unblocked">Nommer ontblokkeer</string>
+    <string name="msg_number_already_blocked">Nommer is reeds geblokkeer</string>
+    <string name="msg_enter_valid_number">Voer \'n telefoonnommer in</string>
+    <string name="msg_contact_unblocked">Kontak ontblokkeer</string>
+
+    <!-- Placeholder for screens built later -->
+    <string name="msg_coming_soon">%1$s-skerm kom binnekort</string>
+    <string name="msg_all_marked_read">Alle gesprekke as gelees gemerk</string>
+
+    <!-- Scheduled Messages -->
+    <string name="label_will_be_sent">Sal gestuur word: %1$s</string>
+    <string name="menu_send_now">Stuur nou</string>
+    <string name="menu_copy">Kopieer</string>
+    <string name="menu_edit">Wysig</string>
+    <string name="action_schedule_message">Skeduleer boodskap</string>
+    <string name="label_schedule">Skeduleer</string>
+    <string name="label_contacts">Kontakte</string>
+    <string name="label_schedule_for">Skeduleer vir</string>
+    <string name="dialog_share_contact_title">Deel kontak as</string>
+    <string name="option_share_contact_file">Lêer</string>
+    <string name="option_share_contact_text">Teks</string>
+    <string name="title_edit_scheduled">Wysig geskeduleerde boodskap</string>
+    <string name="msg_message_scheduled">Geskeduleer vir %1$s</string>
+    <string name="msg_schedule_future_required">Kies \'n toekomstige datum en tyd</string>
+    <string name="msg_enter_message_first">Skryf eers \'n boodskap</string>
+    <string name="msg_copied">Gekopieer</string>
+    <string name="msg_scheduled_deleted">Geskeduleerde boodskap verwyder</string>
+    <string name="msg_scheduled_updated">Geskeduleerde boodskap opgedateer</string>
+    <string name="label_scheduled_time">Geskeduleerde tyd</string>
+    <string name="desc_schedule_options">Opsies</string>
+
+    <!-- Backup & Restore -->
+    <string name="title_backup_restore_messages">Rugsteun &amp; Herstel Boodskappe</string>
+    <string name="desc_backup_restore_messages">Boodskappe kan op jou toestel gerugsteun\nen enige tyd herstel word</string>
+    <string name="action_message_backup">Rugsteun</string>
+    <string name="action_restore_now">Herstel nou</string>
+    <string name="msg_backup_in_progress">Rugsteun tans…</string>
+    <string name="msg_backup_success">%1$d boodskappe gerugsteun</string>
+    <string name="msg_backup_empty">Geen boodskappe om te rugsteun nie</string>
+    <string name="msg_backup_failed">Rugsteun het misluk</string>
+    <string name="msg_restore_in_progress">Herstel tans…</string>
+    <string name="msg_restore_success">%1$d boodskappe herstel</string>
+    <string name="msg_restore_up_to_date">Alle boodskappe is reeds op jou toestel</string>
+    <string name="msg_no_backup_found">Geen rugsteun gevind nie</string>
+    <string name="msg_restore_failed">Herstel het misluk</string>
+    <string name="msg_default_sms_required_restore">Stel as verstek SMS-app om te herstel</string>
+    <string name="msg_sms_permission_required_backup">Gee SMS-toestemming om te rugsteun</string>
+
+    <!-- Recycle Bin -->
+    <string name="menu_empty">Maak leeg</string>
+    <string name="action_empty">Maak leeg</string>
+    <string name="action_restore">Herstel</string>
+    <string name="dialog_empty_bin_title">Maak leeg</string>
+    <string name="dialog_empty_bin_message">Verwyder hierdie gesprek permanent?</string>
+    <string name="dialog_delete_conversation_title">Verwyder gesprek?</string>
+    <string name="dialog_delete_conversation_message">Verwyder hierdie gesprek permanent?</string>
+    <string name="dialog_restore_conversation_title">Herstel gesprek?</string>
+    <string name="dialog_restore_conversation_message">Herstel hierdie verwyderde gesprek?</string>
+    <string name="msg_moved_to_bin">Na asblik geskuif</string>
+    <string name="msg_moved_to_bin_plural">%1$d gesprekke na asblik geskuif</string>
+    <string name="msg_restored_from_bin">Gesprek herstel</string>
+    <string name="msg_restored_from_bin_plural">%1$d gesprekke herstel</string>
+    <string name="msg_permanently_deleted">Gesprek verwyder</string>
+    <string name="msg_permanently_deleted_plural">%1$d gesprekke verwyder</string>
+    <string name="msg_bin_emptied">Asblik leeggemaak</string>
+
+    <!-- Settings -->
+    <string name="settings_section_personalization">Personalisering</string>
+    <string name="settings_section_more_function">Meer funksies</string>
+    <string name="settings_section_general">Algemeen</string>
+    <string name="settings_select_language">Kies taal</string>
+    <string name="settings_theme_mode">Temamodus</string>
+    <string name="settings_font_size">Lettergrootte</string>
+    <string name="settings_after_call">Na-oproep funksies</string>
+    <string name="settings_swipe_actions">Swiep-aksies</string>
+    <string name="settings_rate_us">Beoordeel ons</string>
+    <string name="settings_share_with_friends">Deel met vriende</string>
+    <string name="settings_privacy_policy">Privaatheidsbeleid</string>
+    <string name="settings_version_format">V%1$s</string>
+
+    <!-- Theme Mode -->
+    <string name="theme_light_mode">Ligmodus</string>
+    <string name="theme_dark_mode">Donkermodus</string>
+    <string name="theme_system_default">Stelselverstek</string>
+
+    <!-- Font Size -->
+    <string name="font_size_small">Klein</string>
+    <string name="font_size_normal">Normaal</string>
+    <string name="font_size_large">Groot</string>
+    <string name="font_size_extra_large">Ekstra groot</string>
+
+    <!-- After Call Features -->
+    <string name="after_call_missed_title">Gemiste oproep</string>
+    <string name="after_call_missed_desc">Inligting na gemiste oproep</string>
+    <string name="after_call_no_answer_title">Geen antwoord</string>
+    <string name="after_call_no_answer_desc">Inligting na onbeantwoorde oproep</string>
+    <string name="after_call_complete_title">Voltooide oproep</string>
+    <string name="after_call_complete_desc">Inligting na \'n oproep</string>
+    <string name="after_call_unknown_number">Onbekende nommer</string>
+    <string name="after_call_duration_label">Duur: %1$s</string>
+    <string name="after_call_quick_messages">Vinnige boodskap</string>
+    <string name="after_call_quick_reply_1">Ek bel jou binnekort terug.</string>
+    <string name="after_call_quick_reply_2">Kan nie nou praat nie. Wat\'s fout?</string>
+    <string name="after_call_quick_reply_3">Stuur asseblief \'n boodskap.</string>
+    <string name="after_call_channel_name">Na-oproep inligting</string>
+    <string name="after_call_channel_desc">Wys oproepbesonderhede en vinnige aksies</string>
+    <string name="after_call_permission_title">Foon- en oproeplogtoegang</string>
+    <string name="after_call_permission_message">Gee Foon, Oproeplog en Kennisgewing toestemmings.</string>
+    <string name="after_call_permission_allow">Laat toe</string>
+    <string name="after_call_permission_required_msg">Vereiste toestemmings is nie gegee nie.</string>
+    <string name="after_call_overlay_title">Wys oor ander apps</string>
+    <string name="after_call_overlay_message">Laat toe om outomaties oop te maak na \'n oproep.</string>
+    <string name="after_call_overlay_later">Later</string>
+    <string name="after_call_overlay_open_settings">Maak instellings oop</string>
+
+    <!-- Swipe Actions -->
+    <string name="swipe_right_title">Swiep regs</string>
+    <string name="swipe_left_title">Swiep links</string>
+    <string name="swipe_right_dialog_title">Swiep Regs</string>
+    <string name="swipe_left_dialog_title">Swiep Links</string>
+    <string name="swipe_customize">Pasmaak</string>
+    <string name="swipe_action_none">Geen</string>
+    <string name="swipe_action_archive">Argiveer</string>
+    <string name="swipe_action_delete">Verwyder</string>
+    <string name="swipe_action_block">Blokkeer</string>
+    <string name="swipe_action_mark_read">Merk as gelees</string>
+    <string name="swipe_action_mark_unread">Merk as ongelees</string>
+
+    <!-- Starred Messages -->
+    <string name="menu_star">Ster</string>
+    <string name="menu_unstar">Verwyder ster</string>
+    <string name="menu_share">Deel</string>
+    <string name="menu_forward">Stuur aan</string>
+    <string name="action_copy">Kopieer</string>
+    <string name="msg_starred">Met ster gemerk</string>
+    <string name="msg_unstarred">Ster verwyder</string>
+    <string name="msg_unstarred_plural">%1$d sterre verwyder</string>
+    <string name="msg_deleted">Boodskap verwyder</string>
+    <string name="msg_deleted_plural">%1$d boodskappe verwyder</string>
+    <string name="dialog_delete_message_title">Verwyder boodskap?</string>
+    <string name="dialog_delete_message_body">Verwyder die gekose boodskap?</string>
+
+    <!-- Link Safety Popups -->
+    <string name="dialog_unknown_link_title">Waarskuwing: sender nie in kontakte nie</string>
+    <string name="dialog_unknown_link_message">Skakel van onbekende sender. Maak oop?</string>
+    <string name="action_open_link">Maak skakel oop</string>
+    <string name="dialog_harmful_link_title">Verdagte skakel</string>
+    <string name="dialog_harmful_link_message">Hierdie skakel kan skadelik wees. Gaan net voort as jy die sender vertrou.\n\n%1$s</string>
+    <string name="action_open_anyway">Maak in elk geval oop</string>
+    <string name="msg_no_browser_found">Geen app om hierdie skakel oop te maak nie</string>
+</resources>

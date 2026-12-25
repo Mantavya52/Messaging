@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootSwipeActions"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background"
+    tools:context=".SwipeActionsActivity">
+
+    <!-- Header: Back | Swipe actions -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/headerSwipeActions"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/toolbar_height"
+        android:paddingStart="@dimen/spacing_xs"
+        android:paddingEnd="@dimen/screen_padding_horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="@dimen/touch_target_min"
+            android:layout_height="@dimen/touch_target_min"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/action_back"
+            android:padding="13dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_back"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/color_icon_tint" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/TextAppearance.Messaging.ToolbarTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_xs"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/title_swipe_actions"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/btnBack"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerSwipeActions">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_padding_horizontal"
+            android:paddingTop="@dimen/spacing_lg"
+            android:paddingEnd="@dimen/screen_padding_horizontal"
+            android:paddingBottom="@dimen/spacing_xxl">
+
+            <!-- Right swipe header row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/TextAppearance.Messaging.ItemTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/swipe_right_title" />
+
+                    <TextView
+                        android:id="@+id/tvRightActionLabel"
+                        style="@style/TextAppearance.Messaging.Preview"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        tools:text="Delete" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnCustomizeRight"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:fontFamily="@font/poppins_medium"
+                    android:paddingStart="@dimen/spacing_sm"
+                    android:paddingTop="@dimen/spacing_sm"
+                    android:paddingEnd="0dp"
+                    android:paddingBottom="@dimen/spacing_sm"
+                    android:text="@string/swipe_customize"
+                    android:textColor="@color/color_primary"
+                    android:textSize="@dimen/text_size_chip" />
+
+            </LinearLayout>
+
+            <!-- Right swipe preview card -->
+            <LinearLayout
+                android:id="@+id/cardRightPreview"
+                android:layout_width="match_parent"
+                android:layout_height="76dp"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/bg_swipe_preview_card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <FrameLayout
+                    android:id="@+id/rightActionPanel"
+                    android:layout_width="86dp"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_swipe_action_left">
+
+                    <ImageView
+                        android:id="@+id/ivRightActionIcon"
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="@null"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_swipe_delete"/>
+
+                </FrameLayout>
+
+                <ImageView
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:layout_marginStart="@dimen/spacing_md"
+                    android:background="@drawable/bg_avatar_circle"
+                    android:backgroundTint="@color/color_avatar_bg_alt"
+                    android:contentDescription="@null"
+                    android:padding="10dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_avatar_placeholder"
+                    app:tint="@color/color_icon_secondary" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_md"
+                    android:layout_marginEnd="@dimen/spacing_md"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="9dp"
+                        android:background="@drawable/bg_skeleton_bar" />
+
+                    <View
+                        android:layout_width="110dp"
+                        android:layout_height="9dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_skeleton_bar" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Left swipe header row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_xxl"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/TextAppearance.Messaging.ItemTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/swipe_left_title" />
+
+                    <TextView
+                        android:id="@+id/tvLeftActionLabel"
+                        style="@style/TextAppearance.Messaging.Preview"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        tools:text="Archive" />
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnCustomizeLeft"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:fontFamily="@font/poppins_medium"
+                    android:paddingStart="@dimen/spacing_sm"
+                    android:paddingTop="@dimen/spacing_sm"
+                    android:paddingEnd="0dp"
+                    android:paddingBottom="@dimen/spacing_sm"
+                    android:text="@string/swipe_customize"
+                    android:textColor="@color/color_primary"
+                    android:textSize="@dimen/text_size_chip" />
+
+            </LinearLayout>
+
+            <!-- Left swipe preview card -->
+            <LinearLayout
+                android:id="@+id/cardLeftPreview"
+                android:layout_width="match_parent"
+                android:layout_height="76dp"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:background="@drawable/bg_swipe_preview_card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:layout_marginStart="@dimen/spacing_md"
+                    android:background="@drawable/bg_avatar_circle"
+                    android:backgroundTint="@color/color_avatar_bg_alt"
+                    android:contentDescription="@null"
+                    android:padding="10dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_avatar_placeholder"
+                    app:tint="@color/color_icon_secondary" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_md"
+                    android:layout_marginEnd="@dimen/spacing_md"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="9dp"
+                        android:background="@drawable/bg_skeleton_bar" />
+
+                    <View
+                        android:layout_width="110dp"
+                        android:layout_height="9dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_skeleton_bar" />
+
+                </LinearLayout>
+
+                <FrameLayout
+                    android:id="@+id/leftActionPanel"
+                    android:layout_width="86dp"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_swipe_action_right">
+
+                    <ImageView
+                        android:id="@+id/ivLeftActionIcon"
+                        android:layout_width="34dp"
+                        android:layout_height="34dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="@null"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_swipe_archive"/>
+
+                </FrameLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
