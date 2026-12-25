@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">このリンクは危険な可能性があります。信頼できる送信者の場合のみ続行してください。\n\n%1$s</string>
     <string name="action_open_anyway">開く</string>
     <string name="msg_no_browser_found">このリンクを開けるアプリがありません</string>
+    <string name="splash_tagline">高速でプライベートなメッセージ</string>
 </resources>

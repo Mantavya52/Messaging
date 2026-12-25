@@ -231,7 +231,7 @@ public class ConversationAdapter extends RecyclerView.Adapter<ConversationAdapte
             int primaryColor = ContextCompat.getColor(ctx, R.color.color_primary);
             int errorColor = ContextCompat.getColor(ctx, R.color.color_error);
             Typeface regularFont = Typeface.create("sans-serif-medium", Typeface.NORMAL);
-            Typeface mediumFont = Typeface.create("sans-serif", Typeface.BOLD);
+            Typeface mediumFont = com.example.messaging.ui.DialogFonts.semibold();
 
             if (item.getStatus() == ConversationItem.Status.DRAFT) {
                 String prefix = ctx.getString(R.string.label_draft_prefix);

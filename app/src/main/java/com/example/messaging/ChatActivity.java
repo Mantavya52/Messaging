@@ -61,6 +61,7 @@ import com.example.messaging.model.ContactItem;
 import com.example.messaging.model.MessageItem;
 import com.example.messaging.model.ScheduledMessage;
 import com.example.messaging.ui.ConfirmDialog;
+import com.example.messaging.ui.DialogSizer;
 import com.example.messaging.ui.MenuPopup;
 import com.example.messaging.ui.ScheduledMessageUiHelper;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
@@ -535,6 +536,7 @@ public class ChatActivity extends BaseActivity {
     private void showCustomContactPicker() {
         BottomSheetDialog dialog = new BottomSheetDialog(this);
         View sheet = LayoutInflater.from(this).inflate(R.layout.dialog_pick_contact, null, false);
+        DialogSizer.clearFitsSystemWindows(sheet);
         dialog.setContentView(sheet);
 
         View btnClose = sheet.findViewById(R.id.btnCloseContactPicker);
@@ -905,7 +907,7 @@ public class ChatActivity extends BaseActivity {
                 true
         );
         popup.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
-        popup.setElevation(getResources().getDimension(R.dimen.popup_menu_elevation));
+        popup.setElevation(0f); // card in the layout draws its own rounded shadow
 
         content.findViewById(R.id.menuStar).setOnClickListener(v -> {
             popup.dismiss();
@@ -930,7 +932,7 @@ public class ChatActivity extends BaseActivity {
             forwardSelectedMessages(selected);
         });
 
-        popup.showAsDropDown(binding.btnSelectionMore, 0, 0, Gravity.END);
+        MenuPopup.showFitted(popup, binding.btnSelectionMore, false);
 
         // Apply subtle dim backdrop behind the popup card to match design.
         View container = popup.getContentView().getRootView();

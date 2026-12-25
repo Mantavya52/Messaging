@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">Ten link może być szkodliwy. Kontynuuj tylko jeśli ufasz nadawcy.\n\n%1$s</string>
     <string name="action_open_anyway">Otwórz mimo to</string>
     <string name="msg_no_browser_found">Brak aplikacji do otwarcia tego linku</string>
+    <string name="splash_tagline">Szybkie, prywatne wiadomości</string>
 </resources>

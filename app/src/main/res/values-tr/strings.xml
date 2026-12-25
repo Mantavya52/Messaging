@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">Bu bağlantı zararlı olabilir. Yalnızca güveniyorsanız devam edin.\n\n%1$s</string>
     <string name="action_open_anyway">Yine de aç</string>
     <string name="msg_no_browser_found">Bu bağlantıyı açacak uygulama yok</string>
+    <string name="splash_tagline">Hızlı ve gizli mesajlaşma</string>
 </resources>

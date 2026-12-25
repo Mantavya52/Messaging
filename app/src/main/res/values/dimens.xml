@@ -66,5 +66,14 @@
     <dimen name="popup_menu_item_height">44dp</dimen>
     <dimen name="popup_menu_elevation">8dp</dimen>
     <dimen name="dialog_outer_margin">24dp</dimen>
+    <!-- Max dialog width so dialogs do not stretch on tablets / landscape -->
+    <dimen name="dialog_max_width">480dp</dimen>
     <dimen name="selection_bar_height">64dp</dimen>
+
+    <!-- Animated splash -->
+    <dimen name="splash_logo_size">116dp</dimen>
+    <dimen name="splash_logo_radius">20dp</dimen>
+    <dimen name="splash_shine_width">40dp</dimen>
+    <dimen name="splash_shine_height">220dp</dimen>
+    <dimen name="splash_progress_width">120dp</dimen>
 </resources>

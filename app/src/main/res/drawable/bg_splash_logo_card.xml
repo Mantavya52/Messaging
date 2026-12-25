@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo backing: matches the logo's base blue and rounded corners; provides the
+     outline used for the elevation shadow and for clipping the shine. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/color_primary" />
+    <corners android:radius="@dimen/splash_logo_radius" />
+</shape>

@@ -27,6 +27,8 @@ public final class AppPreferences {
     private static final String KEY_MUTED_THREADS = "muted_thread_ids";
     private static final String KEY_BLOCKED_THREADS = "blocked_thread_ids";
     private static final String KEY_BLOCKED_NUMBERS = "blocked_numbers";
+    private static final String KEY_BLOCKED_THREAD_TIME_PREFIX = "blocked_thread_time_";
+    private static final String KEY_BLOCKED_NUMBER_TIME_PREFIX = "blocked_number_time_";
     private static final String KEY_BIN_THREADS = "recycle_bin_thread_ids";
     private static final String KEY_STARRED_MESSAGES = "starred_message_ids";
 
@@ -151,12 +153,33 @@ public final class AppPreferences {
 
     public void setThreadBlocked(@NonNull String threadId, boolean blocked) {
         Set<String> set = getBlockedThreadIds();
+        SharedPreferences.Editor editor = prefs.edit();
+        String timeKey = KEY_BLOCKED_THREAD_TIME_PREFIX + threadId;
         if (blocked) {
-            set.add(threadId);
+            // Keep the original block time if the thread is already blocked.
+            if (set.add(threadId)) {
+                editor.putLong(timeKey, currentTimeToSecond());
+            }
         } else {
             set.remove(threadId);
+            editor.remove(timeKey);
         }
-        prefs.edit().putStringSet(KEY_BLOCKED_THREADS, set).apply();
+        editor.putStringSet(KEY_BLOCKED_THREADS, set).apply();
+    }
+
+    /** Time the thread was blocked, or 0 if unknown (blocked before times were recorded). */
+    public long getThreadBlockedAt(@NonNull String threadId) {
+        return prefs.getLong(KEY_BLOCKED_THREAD_TIME_PREFIX + threadId, 0L);
+    }
+
+    /** Time the number was blocked, or 0 if unknown (blocked before times were recorded). */
+    public long getNumberBlockedAt(@NonNull String number) {
+        return prefs.getLong(KEY_BLOCKED_NUMBER_TIME_PREFIX + normalizeNumber(number), 0L);
+    }
+
+    /** SMS timestamps only have second precision, so block times are rounded down to match. */
+    private static long currentTimeToSecond() {
+        return System.currentTimeMillis() / 1000L * 1000L;
     }
 
     @NonNull
@@ -247,7 +270,10 @@ public final class AppPreferences {
             }
         }
         set.add(trimmed);
-        prefs.edit().putStringSet(KEY_BLOCKED_NUMBERS, set).apply();
+        prefs.edit()
+                .putStringSet(KEY_BLOCKED_NUMBERS, set)
+                .putLong(KEY_BLOCKED_NUMBER_TIME_PREFIX + target, currentTimeToSecond())
+                .apply();
         return true;
     }
 
@@ -260,7 +286,10 @@ public final class AppPreferences {
                 updated.add(existing);
             }
         }
-        prefs.edit().putStringSet(KEY_BLOCKED_NUMBERS, updated).apply();
+        prefs.edit()
+                .putStringSet(KEY_BLOCKED_NUMBERS, updated)
+                .remove(KEY_BLOCKED_NUMBER_TIME_PREFIX + target)
+                .apply();
     }
 
     @NonNull

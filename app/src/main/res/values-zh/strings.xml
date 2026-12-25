@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">此链接可能有害或尝试窃取个人信息。仅在信任发件人时继续。\n\n%1$s</string>
     <string name="action_open_anyway">仍然打开</string>
     <string name="msg_no_browser_found">没有可用于打开此链接的应用</string>
+    <string name="splash_tagline">快速、私密的消息</string>
 </resources>

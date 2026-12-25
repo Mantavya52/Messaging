@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">यह लिंक हानिकारक हो सकता है या आपकी व्यक्तिगत जानकारी चुराने का प्रयास कर सकता है। तभी जारी रखें जब आप प्रेषक पर भरोसा करते हों।\n\n%1$s</string>
     <string name="action_open_anyway">फिर भी खोलें</string>
     <string name="msg_no_browser_found">इस लिंक को खोलने के लिए कोई ऐप उपलब्ध नहीं है</string>
+    <string name="splash_tagline">तेज़ और निजी मैसेजिंग</string>
 </resources>

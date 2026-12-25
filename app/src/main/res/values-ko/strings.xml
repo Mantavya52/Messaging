@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">유해할 수 있는 링크입니다. 신뢰할 수 있는 경우에만 계속하세요.\n\n%1$s</string>
     <string name="action_open_anyway">계속 열기</string>
     <string name="msg_no_browser_found">링크를 열 수 있는 앱이 없습니다</string>
+    <string name="splash_tagline">빠르고 안전한 메시지</string>
 </resources>

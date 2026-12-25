@@ -20,4 +20,12 @@
     <color name="color_text_avatar_initial">#FFCCCCCC</color>
     <color name="color_icon_tint">#FFF2F2F2</color>
     <color name="color_icon_secondary">#FFA0A0A0</color>
+
+    <!-- Splash gradient (dark navy so the blue logo still stands out) -->
+    <color name="splash_gradient_start">#FF121212</color>
+    <color name="splash_gradient_center">#FF0F1724</color>
+    <color name="splash_gradient_end">#FF0A1C38</color>
+    <color name="splash_orb_tint">#38007BFF</color>
+    <color name="splash_orb_edge">#00007BFF</color>
+    <color name="splash_progress_track">#33FFFFFF</color>
 </resources>

@@ -1,0 +1,11 @@
+<resources>
+    <!-- Android 12+ shows a system splash first: make it a plain frame in the splash background colour
+         frame (no icon) so it hands off seamlessly to the animated splash. -->
+    <style name="Theme.Messaging.Splash" parent="Theme.Messaging">
+        <item name="android:windowBackground">@drawable/bg_splash_gradient</item>
+        <item name="android:fitsSystemWindows">false</item>
+        <item name="android:windowSplashScreenBackground">@color/splash_gradient_start</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+    </style>
+</resources>

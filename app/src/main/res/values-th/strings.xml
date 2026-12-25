@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">ลิงก์นี้อาจเป็นอันตราย ดำเนินการต่อเฉพาะเมื่อเชื่อถือผู้ส่ง\n\n%1$s</string>
     <string name="action_open_anyway">เปิดต่อไป</string>
     <string name="msg_no_browser_found">ไม่มีแอปสำหรับเปิดลิงก์นี้</string>
+    <string name="splash_tagline">ส่งข้อความรวดเร็วและเป็นส่วนตัว</string>
 </resources>

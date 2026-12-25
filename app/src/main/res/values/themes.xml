@@ -28,4 +28,11 @@
     </style>
 
     <style name="Theme.Messaging" parent="Base.Theme.Messaging" />
+
+    <!-- Edge-to-edge theme for the animated splash; the gradient is the window
+         background so there is no blank frame before the layout inflates. -->
+    <style name="Theme.Messaging.Splash" parent="Theme.Messaging">
+        <item name="android:windowBackground">@drawable/bg_splash_gradient</item>
+        <item name="android:fitsSystemWindows">false</item>
+    </style>
 </resources>

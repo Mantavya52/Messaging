@@ -8,7 +8,8 @@
     android:padding="@dimen/spacing_sm">
 
     <LinearLayout
-        android:layout_width="@dimen/popup_menu_width"
+        android:layout_width="wrap_content"
+        android:minWidth="@dimen/popup_menu_width"
         android:layout_height="wrap_content"
         android:background="@drawable/bg_popup_card"
         android:elevation="@dimen/popup_menu_elevation"
@@ -19,12 +20,12 @@
         <LinearLayout
             android:id="@+id/menuUnstar"
             android:layout_width="match_parent"
-            android:layout_height="@dimen/popup_menu_item_height"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/popup_menu_item_height"
             android:background="?attr/selectableItemBackground"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="@dimen/spacing_lg"
-            android:paddingEnd="@dimen/spacing_lg">
+            android:paddingHorizontal="@dimen/spacing_lg">
 
             <ImageView
                 android:layout_width="20dp"
@@ -47,12 +48,12 @@
         <LinearLayout
             android:id="@+id/menuShare"
             android:layout_width="match_parent"
-            android:layout_height="@dimen/popup_menu_item_height"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/popup_menu_item_height"
             android:background="?attr/selectableItemBackground"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="@dimen/spacing_lg"
-            android:paddingEnd="@dimen/spacing_lg">
+            android:paddingHorizontal="@dimen/spacing_lg">
 
             <ImageView
                 android:layout_width="20dp"
@@ -76,12 +77,12 @@
         <LinearLayout
             android:id="@+id/menuForward"
             android:layout_width="match_parent"
-            android:layout_height="@dimen/popup_menu_item_height"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/popup_menu_item_height"
             android:background="?attr/selectableItemBackground"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="@dimen/spacing_lg"
-            android:paddingEnd="@dimen/spacing_lg">
+            android:paddingHorizontal="@dimen/spacing_lg">
 
             <ImageView
                 android:layout_width="20dp"

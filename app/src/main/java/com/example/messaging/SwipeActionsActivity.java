@@ -1,5 +1,6 @@
 package com.example.messaging;
 
+import com.example.messaging.ui.DialogSizer;
 import android.app.Dialog;
 import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
@@ -133,7 +134,7 @@ public class SwipeActionsActivity extends BaseActivity {
         Window window = dialog.getWindow();
         if (window != null) {
             window.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
-            window.setLayout(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            DialogSizer.apply(window);
             window.setGravity(Gravity.BOTTOM);
         }
         dialog.show();

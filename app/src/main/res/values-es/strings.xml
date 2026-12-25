@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">Este enlace podría ser dañino o intentar robar tu información personal. Continúa solo si confías en el remitente.\n\n%1$s</string>
     <string name="action_open_anyway">Abrir de todos modos</string>
     <string name="msg_no_browser_found">No hay ninguna app disponible para abrir este enlace</string>
+    <string name="splash_tagline">Mensajería rápida y privada</string>
 </resources>

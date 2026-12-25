@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">Hierdie skakel kan skadelik wees. Gaan net voort as jy die sender vertrou.\n\n%1$s</string>
     <string name="action_open_anyway">Maak in elk geval oop</string>
     <string name="msg_no_browser_found">Geen app om hierdie skakel oop te maak nie</string>
+    <string name="splash_tagline">Vinnige, private boodskappe</string>
 </resources>

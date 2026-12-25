@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">Liên kết này có thể gây hại. Chỉ tiếp tục nếu bạn tin tưởng người gửi.\n\n%1$s</string>
     <string name="action_open_anyway">Vẫn mở</string>
     <string name="msg_no_browser_found">Không có ứng dụng để mở liên kết này</string>
+    <string name="splash_tagline">Nhắn tin nhanh và riêng tư</string>
 </resources>

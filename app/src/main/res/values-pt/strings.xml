@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">Este link pode ser prejudicial. Continue apenas se confiar no remetente.\n\n%1$s</string>
     <string name="action_open_anyway">Abrir mesmo assim</string>
     <string name="msg_no_browser_found">Nenhum app disponível para abrir este link</string>
+    <string name="splash_tagline">Mensagens rápidas e privadas</string>
 </resources>

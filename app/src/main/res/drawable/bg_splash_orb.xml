@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soft decorative orb; alpha is set per view in the layout. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:endColor="@color/splash_orb_edge"
+        android:gradientRadius="50%p"
+        android:startColor="@color/splash_orb_tint"
+        android:type="radial" />
+</shape>

@@ -151,7 +151,7 @@ public final class ConfirmDialog {
         Window window = dialog.getWindow();
         if (window != null) {
             window.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
-            window.setLayout(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            DialogSizer.apply(window);
             window.setGravity(Gravity.BOTTOM);
         }
         dialog.show();

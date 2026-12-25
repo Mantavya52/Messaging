@@ -1,23 +1,205 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<!--
+    Animated, interactive splash screen.
+    - Floating orbs drift in the background and follow the user's finger (parallax).
+    - Logo pops in, a light sweep crosses it and rings pulse outward.
+    - Tapping the logo bounces it; tapping anywhere else skips once the intro has played.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/rootSplash"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/color_background"
+    android:background="@drawable/bg_splash_gradient"
+    android:clipChildren="false"
+    android:fitsSystemWindows="false"
     tools:context=".SplashActivity">
 
-    <ImageView
-        android:id="@+id/ivSplashIcon"
-        android:layout_width="@dimen/splash_icon_size"
-        android:layout_height="@dimen/splash_icon_size"
-        android:contentDescription="@string/app_name"
-        android:scaleType="fitCenter"
-        android:src="@drawable/bg_splash_icon"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+    <!-- Background orbs (decorative) -->
+    <View
+        android:id="@+id/orbTopStart"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="-90dp"
+        android:layout_marginTop="-60dp"
+        android:alpha="0.55"
+        android:background="@drawable/bg_splash_orb"
+        android:importantForAccessibility="no" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <View
+        android:id="@+id/orbTopEnd"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="140dp"
+        android:layout_marginEnd="-30dp"
+        android:alpha="0.4"
+        android:background="@drawable/bg_splash_orb"
+        android:importantForAccessibility="no" />
+
+    <View
+        android:id="@+id/orbBottomStart"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="24dp"
+        android:layout_marginBottom="170dp"
+        android:alpha="0.35"
+        android:background="@drawable/bg_splash_orb"
+        android:importantForAccessibility="no" />
+
+    <View
+        android:id="@+id/orbBottomEnd"
+        android:layout_width="320dp"
+        android:layout_height="320dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="-120dp"
+        android:layout_marginBottom="-110dp"
+        android:alpha="0.5"
+        android:background="@drawable/bg_splash_orb"
+        android:importantForAccessibility="no" />
+
+    <!-- Centre content -->
+    <LinearLayout
+        android:id="@+id/contentGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:id="@+id/logoContainer"
+            android:layout_width="@dimen/splash_logo_size"
+            android:layout_height="@dimen/splash_logo_size"
+            android:clipChildren="false">
+
+            <View
+                android:id="@+id/ringOuter"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:alpha="0"
+                android:background="@drawable/bg_splash_ring"
+                android:importantForAccessibility="no" />
+
+            <View
+                android:id="@+id/ringInner"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:alpha="0"
+                android:background="@drawable/bg_splash_ring"
+                android:importantForAccessibility="no" />
+
+            <!-- Extra ring fired when the logo is tapped. -->
+            <View
+                android:id="@+id/ringTap"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:alpha="0"
+                android:background="@drawable/bg_splash_ring"
+                android:importantForAccessibility="no" />
+
+            <!-- App logo. Clipped to its rounded outline so the shine stays inside. -->
+            <FrameLayout
+                android:id="@+id/logoCard"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_splash_logo_card"
+                android:clickable="true"
+                android:clipToOutline="true"
+                android:contentDescription="@string/app_name"
+                android:elevation="18dp"
+                android:focusable="true"
+                android:outlineAmbientShadowColor="@color/color_primary"
+                android:outlineSpotShadowColor="@color/color_primary">
+
+                <ImageView
+                    android:id="@+id/ivLogo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/img_app_logo" />
+
+                <!-- Diagonal light sweep played once after the logo lands. -->
+                <View
+                    android:id="@+id/logoShine"
+                    android:layout_width="@dimen/splash_shine_width"
+                    android:layout_height="@dimen/splash_shine_height"
+                    android:layout_gravity="center"
+                    android:alpha="0"
+                    android:background="@drawable/bg_splash_shine"
+                    android:importantForAccessibility="no"
+                    android:rotation="20" />
+            </FrameLayout>
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.02"
+            android:text="@string/app_name"
+            android:textColor="@color/color_text_primary"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:alpha="1"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:paddingHorizontal="32dp"
+            android:text="@string/splash_tagline"
+            android:textColor="@color/color_text_secondary"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <!-- Bottom: progress + version -->
+    <LinearLayout
+        android:id="@+id/bottomGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingBottom="40dp">
+
+        <FrameLayout
+            android:layout_width="@dimen/splash_progress_width"
+            android:layout_height="4dp">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_splash_progress_track" />
+
+            <View
+                android:id="@+id/progressFill"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_splash_progress_fill"
+                android:scaleX="0" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvVersion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:alpha="1"
+            android:fontFamily="sans-serif"
+            android:textColor="@color/color_text_secondary"
+            android:textSize="12sp"
+            tools:text="v1.0" />
+    </LinearLayout>
+
+</FrameLayout>

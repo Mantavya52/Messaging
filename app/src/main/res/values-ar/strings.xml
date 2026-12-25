@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">قد يكون هذا الرابط ضاراً. تابع فقط إذا كنت تثق في المرسل.\n\n%1$s</string>
     <string name="action_open_anyway">فتح على أي حال</string>
     <string name="msg_no_browser_found">لا يوجد تطبيق متاح لفتح هذا الرابط</string>
+    <string name="splash_tagline">مراسلة سريعة وخاصة</string>
 </resources>

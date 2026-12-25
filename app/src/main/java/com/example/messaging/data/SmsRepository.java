@@ -163,8 +163,13 @@ public final class SmsRepository {
                 }
 
                 ThreadAccumulator acc = threads.get(threadId);
+                // Older messages of a blocked thread that predate the block are ignored.
+                if (acc != null && cursor.getLong(idxDate) < acc.blockedAt) {
+                    continue;
+                }
                 if (acc == null) {
                     String address = cursor.getString(idxAddress);
+                    long blockedAt = 0L;
                     String normalizedAddr = address != null ? AppPreferences.normalizeNumber(address) : "";
                     boolean isInBin = binIds.contains(threadId);
                     boolean skip;
@@ -173,11 +178,21 @@ public final class SmsRepository {
                     } else if (isInBin) {
                         skip = true;
                     } else {
-                        boolean isBlocked = blockedIds.contains(threadId)
-                                || (!normalizedAddr.isEmpty() && blockedNumbersNormalized.contains(normalizedAddr));
+                        boolean threadBlocked = blockedIds.contains(threadId);
+                        boolean numberBlocked = !normalizedAddr.isEmpty()
+                                && blockedNumbersNormalized.contains(normalizedAddr);
+                        boolean isBlocked = threadBlocked || numberBlocked;
                         boolean isArchived = archivedIds.contains(threadId);
                         if (blockedOnly) {
-                            skip = !isBlocked;
+                            if (isBlocked) {
+                                long threadTime = threadBlocked
+                                        ? prefs.getThreadBlockedAt(threadId) : Long.MAX_VALUE;
+                                long numberTime = numberBlocked
+                                        ? prefs.getNumberBlockedAt(normalizedAddr) : Long.MAX_VALUE;
+                                blockedAt = Math.min(threadTime, numberTime);
+                            }
+                            // Rows are newest first: if this one predates the block, they all do.
+                            skip = !isBlocked || cursor.getLong(idxDate) < blockedAt;
                         } else {
                             skip = isBlocked || (archivedOnly ? !isArchived : isArchived);
                         }
@@ -198,6 +213,7 @@ public final class SmsRepository {
                             dateMillis,
                             type
                     );
+                    acc.blockedAt = blockedAt;
                     threads.put(threadId, acc);
 
                     if (type == Telephony.Sms.MESSAGE_TYPE_INBOX && cursor.getInt(idxRead) == 0) {
@@ -1040,6 +1056,7 @@ public final class SmsRepository {
         final long latestDateMillis;
         final int latestType;
         int unreadCount;
+        long blockedAt;
 
         ThreadAccumulator(
                 String threadId,

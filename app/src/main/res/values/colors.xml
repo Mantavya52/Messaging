@@ -47,4 +47,12 @@
     <color name="color_accent_pink">#FFF83495</color>
     <color name="color_accent_orange">#FFFF5B2D</color>
     <color name="color_accent_amber">#FFFF9F1D</color>
+
+    <!-- Splash gradient -->
+    <color name="splash_gradient_start">#FFFFFFFF</color>
+    <color name="splash_gradient_center">#FFF4F8FF</color>
+    <color name="splash_gradient_end">#FFE2EDFF</color>
+    <color name="splash_orb_tint">#40007BFF</color>
+    <color name="splash_orb_edge">#00007BFF</color>
+    <color name="splash_progress_track">#26007BFF</color>
 </resources>

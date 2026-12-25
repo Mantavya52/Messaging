@@ -25,6 +25,7 @@ import com.example.messaging.databinding.ActivityStarredChatBinding;
 import com.example.messaging.helper.AppPreferences;
 import com.example.messaging.model.MessageItem;
 import com.example.messaging.ui.ConfirmDialog;
+import com.example.messaging.ui.MenuPopup;
 import com.google.android.material.snackbar.Snackbar;
 
 import java.util.ArrayList;
@@ -242,7 +243,7 @@ public class StarredChatActivity extends BaseActivity {
                 true
         );
         popup.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
-        popup.setElevation(getResources().getDimension(R.dimen.popup_menu_elevation));
+        popup.setElevation(0f); // card in the layout draws its own rounded shadow
 
         content.findViewById(R.id.menuUnstar).setOnClickListener(v -> {
             popup.dismiss();
@@ -257,7 +258,7 @@ public class StarredChatActivity extends BaseActivity {
             forwardSelectedMessages(selected);
         });
 
-        popup.showAsDropDown(binding.btnMoreSelection, 0, 0, Gravity.END);
+        MenuPopup.showFitted(popup, binding.btnMoreSelection, false);
 
         // Apply subtle dim backdrop behind the popup card to match Figma.
         View container = popup.getContentView().getRootView();

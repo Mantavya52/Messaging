@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">Tautan ini mungkin berbahaya. Lanjutkan hanya jika Anda mempercayai pengirim.\n\n%1$s</string>
     <string name="action_open_anyway">Tetap buka</string>
     <string name="msg_no_browser_found">Tidak ada aplikasi untuk membuka tautan ini</string>
+    <string name="splash_tagline">Perpesanan cepat dan pribadi</string>
 </resources>

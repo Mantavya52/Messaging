@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">Це посилання може бути шкідливим. Продовжуйте, лише якщо довіряєте відправнику.\n\n%1$s</string>
     <string name="action_open_anyway">Усе одно відкрити</string>
     <string name="msg_no_browser_found">Немає додатка для відкриття цього посилання</string>
+    <string name="splash_tagline">Швидкі та приватні повідомлення</string>
 </resources>

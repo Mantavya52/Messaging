@@ -23,6 +23,7 @@ import com.example.messaging.adapter.BlockedNumberAdapter;
 import com.example.messaging.databinding.ActivityBlockedNumbersBinding;
 import com.example.messaging.helper.AppPreferences;
 import com.example.messaging.ui.ConfirmDialog;
+import com.example.messaging.ui.DialogSizer;
 import com.google.android.material.snackbar.Snackbar;
 
 import java.util.ArrayList;
@@ -180,7 +181,7 @@ public class BlockedNumbersActivity extends BaseActivity {
         Window window = dialog.getWindow();
         if (window != null) {
             window.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
-            window.setLayout(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+            DialogSizer.apply(window);
         }
 
         EditText etNumber = view.findViewById(R.id.etPhoneNumber);

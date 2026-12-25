@@ -6,8 +6,16 @@
     android:clipToPadding="false"
     android:padding="@dimen/spacing_md">
 
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
     <LinearLayout
-        android:layout_width="@dimen/popup_menu_width"
+        android:layout_width="wrap_content"
+        android:minWidth="@dimen/popup_menu_width"
         android:layout_height="wrap_content"
         android:background="@drawable/bg_popup_card"
         android:elevation="@dimen/popup_menu_elevation"
@@ -55,4 +63,5 @@
             style="@style/Widget.Messaging.MenuItem"
             android:text="@string/menu_settings" />
     </LinearLayout>
+    </ScrollView>
 </FrameLayout>

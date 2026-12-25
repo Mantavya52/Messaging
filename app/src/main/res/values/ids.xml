@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- View tag keys used by the splash parallax / float animations. -->
+    <item name="tag_splash_float_y" type="id" />
+    <item name="tag_splash_parallax_x" type="id" />
+    <item name="tag_splash_parallax_y" type="id" />
+</resources>

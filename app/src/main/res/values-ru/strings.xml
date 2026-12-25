@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">Эта ссылка может быть опасной. Продолжайте только если доверяете отправителю.\n\n%1$s</string>
     <string name="action_open_anyway">Всё равно открыть</string>
     <string name="msg_no_browser_found">Нет приложения для открытия этой ссылки</string>
+    <string name="splash_tagline">Быстрые и приватные сообщения</string>
 </resources>

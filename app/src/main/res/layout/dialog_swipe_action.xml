@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:padding="@dimen/dialog_outer_margin">
+    android:overScrollMode="never"
+    android:padding="@dimen/dialog_outer_margin"
+    android:scrollbars="none">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -18,21 +20,20 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="@dimen/spacing_sm"
-            android:paddingStart="@dimen/spacing_xl"
-            android:paddingEnd="@dimen/spacing_xl" />
+            android:paddingHorizontal="@dimen/spacing_xl" />
 
         <!-- None -->
         <LinearLayout
             android:id="@+id/optionNone"
             android:layout_width="match_parent"
-            android:layout_height="48dp"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
             android:background="?attr/selectableItemBackground"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="@dimen/spacing_xl"
-            android:paddingEnd="@dimen/spacing_xl">
+            android:paddingHorizontal="@dimen/spacing_xl">
 
             <ImageView
                 android:id="@+id/ivRadioNone"
@@ -55,14 +56,14 @@
         <LinearLayout
             android:id="@+id/optionArchive"
             android:layout_width="match_parent"
-            android:layout_height="48dp"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
             android:background="?attr/selectableItemBackground"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="@dimen/spacing_xl"
-            android:paddingEnd="@dimen/spacing_xl">
+            android:paddingHorizontal="@dimen/spacing_xl">
 
             <ImageView
                 android:id="@+id/ivRadioArchive"
@@ -85,14 +86,14 @@
         <LinearLayout
             android:id="@+id/optionDelete"
             android:layout_width="match_parent"
-            android:layout_height="48dp"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
             android:background="?attr/selectableItemBackground"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="@dimen/spacing_xl"
-            android:paddingEnd="@dimen/spacing_xl">
+            android:paddingHorizontal="@dimen/spacing_xl">
 
             <ImageView
                 android:id="@+id/ivRadioDelete"
@@ -115,14 +116,14 @@
         <LinearLayout
             android:id="@+id/optionBlock"
             android:layout_width="match_parent"
-            android:layout_height="48dp"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
             android:background="?attr/selectableItemBackground"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="@dimen/spacing_xl"
-            android:paddingEnd="@dimen/spacing_xl">
+            android:paddingHorizontal="@dimen/spacing_xl">
 
             <ImageView
                 android:id="@+id/ivRadioBlock"
@@ -145,14 +146,14 @@
         <LinearLayout
             android:id="@+id/optionMarkRead"
             android:layout_width="match_parent"
-            android:layout_height="48dp"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
             android:background="?attr/selectableItemBackground"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="@dimen/spacing_xl"
-            android:paddingEnd="@dimen/spacing_xl">
+            android:paddingHorizontal="@dimen/spacing_xl">
 
             <ImageView
                 android:id="@+id/ivRadioMarkRead"
@@ -175,14 +176,14 @@
         <LinearLayout
             android:id="@+id/optionMarkUnread"
             android:layout_width="match_parent"
-            android:layout_height="48dp"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
             android:background="?attr/selectableItemBackground"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="@dimen/spacing_xl"
-            android:paddingEnd="@dimen/spacing_xl">
+            android:paddingHorizontal="@dimen/spacing_xl">
 
             <ImageView
                 android:id="@+id/ivRadioMarkUnread"
@@ -213,7 +214,8 @@
                 android:id="@+id/btnCancel"
                 style="@style/Widget.Messaging.DialogButton"
                 android:layout_width="0dp"
-                android:layout_height="@dimen/button_height_primary"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/button_height_primary"
                 android:layout_weight="1"
                 android:text="@string/action_cancel" />
 
@@ -226,7 +228,8 @@
                 android:id="@+id/btnDone"
                 style="@style/Widget.Messaging.DialogButton"
                 android:layout_width="0dp"
-                android:layout_height="@dimen/button_height_primary"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/button_height_primary"
                 android:layout_weight="1"
                 android:text="@string/action_done" />
 
@@ -234,4 +237,4 @@
 
     </LinearLayout>
 
-</FrameLayout>
+</ScrollView>

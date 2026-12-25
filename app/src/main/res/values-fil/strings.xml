@@ -285,4 +285,5 @@
     <string name="dialog_harmful_link_message">Maaaring mapanganib ang link na ito. Magpatuloy lamang kung pinagkakatiwalaan mo ang nagpadala.\n\n%1$s</string>
     <string name="action_open_anyway">Buksan pa rin</string>
     <string name="msg_no_browser_found">Walang app na makapagbubukas ng link na ito</string>
+    <string name="splash_tagline">Mabilis at pribadong pagmemensahe</string>
 </resources>
